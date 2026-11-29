@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.297`](#v-0-0-0-develop-297) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.296`](#v-0-0-0-develop-296) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.295`](#v-0-0-0-develop-295) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.294`](#v-0-0-0-develop-294) | 2026-11-26 | develop |  |
@@ -36,7 +37,6 @@ _Published automatically._
 | [`0.0.0-develop.273`](#v-0-0-0-develop-273) | 2026-10-07 | develop |  |
 | [`0.0.0-develop.272`](#v-0-0-0-develop-272) | 2026-10-07 | develop |  |
 | [`0.0.0-develop.271`](#v-0-0-0-develop-271) | 2026-10-05 | develop |  |
-| [`0.0.0-develop.221`](#v-0-0-0-develop-221) | 2026-10-03 | develop |  |
 | [`1.3.0`](#v-1-3-0) | 2026-08-06 | release |  |
 | [`1.2.0`](#v-1-2-0) | 2026-07-25 | release |  |
 
@@ -711,6 +711,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-297"></a>
+
+## farmer-registry — develop 0.0.0-develop.297 (2026-11-29)
+
+_commit `7003f98` · changes since 0.0.0-develop.296_
+<!-- build:0.0.0-develop.297 revision:7003f98d198c1da546acd52be0a96c8f52776f5e ts:1795944471 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.297](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.297.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.861 (agent portal and beneficiary API images with the notification connector; staff UI without the unused npm package) ([`7003f98`](https://github.com/OpenG2P/farmer-registry/commit/7003f98d198c1da546acd52be0a96c8f52776f5e))
+
 <a id="v-0-0-0-develop-296"></a>
 
 ## farmer-registry — develop 0.0.0-develop.296 (2026-11-29)
@@ -1036,27 +1049,6 @@ _commit `d67f189` · changes since 0.0.0-develop.221_
 - [G2P-5402](https://openg2p.atlassian.net/browse/G2P-5402) update: modify SQL insert statements for g2p_register_sections and registry_languages ([`37c1731`](https://github.com/OpenG2P/farmer-registry/commit/37c17318828fbcb4274b33e2eb7b649ee77f5f15))
 - [G2P-5402](https://openg2p.atlassian.net/browse/G2P-5402) update: enhance SQL insert statements for g2p_register_sections with additional metadata and widget configurations for livestock and household member sections ([`ab6c0db`](https://github.com/OpenG2P/farmer-registry/commit/ab6c0db73d01620066ba6d3c745b219f42cb230b))
 - [G2P-5335](https://openg2p.atlassian.net/browse/G2P-5335) Switch CI to GitLab (.gitlab-ci.yml); drop GitHub Actions build/publish ([`1062700`](https://github.com/OpenG2P/farmer-registry/commit/1062700737b8129d66fcc363c7d3809863d0cefb))
-
-<a id="v-0-0-0-develop-221"></a>
-
-## farmer-registry — develop 0.0.0-develop.221 (2026-10-03)
-
-_commit `2b3cb0e` · changes since 0.0.0-develop.218_
-<!-- build:0.0.0-develop.221 revision:2b3cb0e6f5d4c2f4432bb81b44e303b5d5524f0c ts:1791021149 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.221](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.221.tgz)
-
-### Summary
-
-- **Major:** Transitioned registries to exclusively interact with MDS via its API, removing direct database access and eliminating loadGeoData/syncGeoWidgets functions.
-- Reporting enhancement: Large reports over 500 KB are now compressed into a zip file with a summary page for GitBook integration.
-- Version bump to RP 0.0.0-develop.599, indicating ongoing development updates.
-
-### Changes
-
-- Bumped up RP version to 0.0.0-develop.599 ([`2b3cb0e`](https://github.com/OpenG2P/farmer-registry/commit/2b3cb0e6f5d4c2f4432bb81b44e303b5d5524f0c))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registries never touch MDS's database: drop loadGeoData/syncGeoWidgets, seed scripts and analytics Jobs read MDS via its API (mds_client) ([`f44d04b`](https://github.com/OpenG2P/farmer-registry/commit/f44d04b94681efc19c4182f27675e23ed37ba080))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) create_raw_report.py: reports over 500 KB go to a zip with a short summary page for GitBook ([`74be0a9`](https://github.com/OpenG2P/farmer-registry/commit/74be0a94c8c0237b39a98a6cf032e6dee7d6f9f4))
 
 ---
 
