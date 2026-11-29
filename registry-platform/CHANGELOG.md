@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.861`](#v-0-0-0-develop-861) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.860`](#v-0-0-0-develop-860) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.859`](#v-0-0-0-develop-859) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.858`](#v-0-0-0-develop-858) | 2026-11-28 | develop |  |
@@ -37,7 +38,6 @@ _Published automatically._
 | [`0.0.0-develop.611`](#v-0-0-0-develop-611) | 2026-10-07 | develop |  |
 | [`0.0.0-develop.608`](#v-0-0-0-develop-608) | 2026-10-07 | develop |  |
 | [`0.0.0-develop.606`](#v-0-0-0-develop-606) | 2026-10-07 | develop |  |
-| [`0.0.0-develop.605`](#v-0-0-0-develop-605) | 2026-10-05 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-09-07 | release |  |
 | [`1.2.1-rc.462`](#v-1-2-1-rc-462) | 2026-09-04 | release candidate |  |
 | [`1.2.1-rc.447`](#v-1-2-1-rc-447) | 2026-09-04 | release candidate |  |
@@ -1186,6 +1186,19 @@ _commit `9b41f96` · changes since v1.0.0_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-861"></a>
+
+## registry-platform — develop 0.0.0-develop.861 (2026-11-29)
+
+_commit `62f95c4` · changes since 0.0.0-develop.860_
+<!-- build:0.0.0-develop.861 revision:62f95c4fb3c9596df2383891bbd35d2fe2ff69b1 ts:1795919177 -->
+
+**Chart:** [openg2p-registry 0.0.0-develop.861](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.861.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff UI: drop the unused npm package dependency (its bundled sigstore and picomatch could not be patched by Dependabot) ([`62f95c4`](https://github.com/OpenG2P/registry-platform/commit/62f95c4fb3c9596df2383891bbd35d2fe2ff69b1))
+
 <a id="v-0-0-0-develop-860"></a>
 
 ## registry-platform — develop 0.0.0-develop.860 (2026-11-29)
@@ -1691,19 +1704,6 @@ _commit `cd8021f` · changes since 0.0.0-develop.605_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Activity registers from configuration (step 1): per-register config file (meta_data/activity-config/&lt;mnemonic&gt;.json) for context fields, subject, UI hints, search fields and final aggregates; output record templates per format (DCI as one format, rendered after data-scope filtering, or_null/pick filters); JSON Logic plausibility rules (warn/block, latest activity per type, missing value = not applicable) with a built-in evaluator; code overrides win; tests ([`cd8021f`](https://github.com/OpenG2P/registry-platform/commit/cd8021fdbcc27be63f15c1f8559712bc3367d37e))
-
-<a id="v-0-0-0-develop-605"></a>
-
-## registry-platform — develop 0.0.0-develop.605 (2026-10-05)
-
-_commit `17bd3b7` · changes since 0.0.0-develop.604_
-<!-- build:0.0.0-develop.605 revision:17bd3b7177f5e15ede5a6d35aa9cc76c13fed6c0 ts:1791175492 -->
-
-**Chart:** [openg2p-registry 0.0.0-develop.605](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.605.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Audit middleware (staff, partner, agent portal): take the route FastAPI matched from the request scope, so events get the endpoint's action and type instead of "unknown" (FastAPI 0.142's _IncludedRouter wrappers broke the manual route scan) ([`17bd3b7`](https://github.com/OpenG2P/registry-platform/commit/17bd3b7177f5e15ede5a6d35aa9cc76c13fed6c0))
 
 ---
 
