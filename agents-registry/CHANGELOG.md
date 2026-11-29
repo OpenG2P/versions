@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.15`](#v-0-0-0-develop-15) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.14`](#v-0-0-0-develop-14) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.13`](#v-0-0-0-develop-13) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-11-26 | develop |  |
@@ -19,6 +20,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-15"></a>
+
+## agents-registry — develop 0.0.0-develop.15 (2026-11-29)
+
+_commit `d7763e1` · changes since 0.0.0-develop.14_
+<!-- build:0.0.0-develop.15 revision:d7763e16e2d49dd86e0da48a96f99fb487b374bc ts:1795944529 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.15](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.15.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.861 (agent portal and beneficiary API images with the notification connector; staff UI without the unused npm package) ([`d7763e1`](https://github.com/OpenG2P/agents-registry/commit/d7763e16e2d49dd86e0da48a96f99fb487b374bc))
 
 <a id="v-0-0-0-develop-14"></a>
 
