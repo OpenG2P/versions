@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.860`](#v-0-0-0-develop-860) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.859`](#v-0-0-0-develop-859) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.858`](#v-0-0-0-develop-858) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.856`](#v-0-0-0-develop-856) | 2026-11-26 | develop |  |
@@ -37,7 +38,6 @@ _Published automatically._
 | [`0.0.0-develop.608`](#v-0-0-0-develop-608) | 2026-10-07 | develop |  |
 | [`0.0.0-develop.606`](#v-0-0-0-develop-606) | 2026-10-07 | develop |  |
 | [`0.0.0-develop.605`](#v-0-0-0-develop-605) | 2026-10-05 | develop |  |
-| [`0.0.0-develop.604`](#v-0-0-0-develop-604) | 2026-10-05 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-09-07 | release |  |
 | [`1.2.1-rc.462`](#v-1-2-1-rc-462) | 2026-09-04 | release candidate |  |
 | [`1.2.1-rc.447`](#v-1-2-1-rc-447) | 2026-09-04 | release candidate |  |
@@ -1186,6 +1186,19 @@ _commit `9b41f96` · changes since v1.0.0_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-860"></a>
+
+## registry-platform — develop 0.0.0-develop.860 (2026-11-29)
+
+_commit `19a4d05` · changes since 0.0.0-develop.859_
+<!-- build:0.0.0-develop.860 revision:19a4d059dd20f0af5e4e13d31bb65bf2b5214e1c ts:1795918636 -->
+
+**Chart:** [openg2p-registry 0.0.0-develop.860](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.860.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Agent portal and beneficiary API images install the notification connector (core imports it since the 1.2 merge); CI pins NOTIFICATION_REF for partner-api, bene-api and agent-portal-api ([`19a4d05`](https://github.com/OpenG2P/registry-platform/commit/19a4d059dd20f0af5e4e13d31bb65bf2b5214e1c))
+
 <a id="v-0-0-0-develop-859"></a>
 
 ## registry-platform — develop 0.0.0-develop.859 (2026-11-29)
@@ -1691,29 +1704,6 @@ _commit `17bd3b7` · changes since 0.0.0-develop.604_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Audit middleware (staff, partner, agent portal): take the route FastAPI matched from the request scope, so events get the endpoint's action and type instead of "unknown" (FastAPI 0.142's _IncludedRouter wrappers broke the manual route scan) ([`17bd3b7`](https://github.com/OpenG2P/registry-platform/commit/17bd3b7177f5e15ede5a6d35aa9cc76c13fed6c0))
-
-<a id="v-0-0-0-develop-604"></a>
-
-## registry-platform — develop 0.0.0-develop.604 (2026-10-05)
-
-_commit `b6e46bc` · changes since 0.0.0-develop.599_
-<!-- build:0.0.0-develop.604 revision:b6e46bcd649f08c597ed955f29d3a2920deb6df1 ts:1791164523 -->
-
-**Chart:** [openg2p-registry 0.0.0-develop.604](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.604.tgz)
-
-### Summary
-
-- **Major:** Introduction of versioned groups of standard-neutral consent scopes for data management, enhancing registry field organization.
-- Activity samples now load at install time with strict error handling, including per-register failures and advisory locks, supported by a new CLI command and post-install hooks.
-- Helm configuration updated to use the in-cluster commons Garage for object storage, with default settings for global.minioHost and minioSecure adjustments.
-- UI widgets version synchronized for npm development, aligning with staff-ui version 1.1.9-dev.8.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Data scopes: standard-neutral consent scopes as versioned groups of registry fields ([`abb81f8`](https://github.com/OpenG2P/registry-platform/commit/abb81f8ee902157b1a5e285b8df2c067cb3281d5))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Activity samples load at install time and fail the release on error: strict load_all with per-register failures, per-register advisory lock (hook Job vs beat task), load_activity_samples CLI, post-install/upgrade activity-samples hook Job using the worker image and env; tests ([`7234831`](https://github.com/OpenG2P/registry-platform/commit/7234831e03b985661d9afa0c3a57cb61a18162b9))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: object store is the in-cluster commons Garage — global.minioHost defaults to commons-garage:3900, minioSecure false (names unchanged); Rancher questions and CSP scheme follow minioSecure ([`b15b8c4`](https://github.com/OpenG2P/registry-platform/commit/b15b8c425e95ba73869dda2a62e4a1eddfa3f9e7))
-- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.8 [skip ci] ([`7a869fe`](https://github.com/OpenG2P/registry-platform/commit/7a869fed98dc77b459296c2e745d913eb3a6ea7b))
 
 ---
 
