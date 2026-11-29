@@ -6,11 +6,25 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.6`](#v-0-0-0-develop-6) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.5`](#v-0-0-0-develop-5) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.4`](#v-0-0-0-develop-4) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-26 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-6"></a>
+
+## live-stock-registry — develop 0.0.0-develop.6 (2026-11-29)
+
+_commit `08a794d` · changes since 0.0.0-develop.5_
+<!-- build:0.0.0-develop.6 revision:08a794d9f29fd496bce07a1169fa9de53f081421 ts:1795917609 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.6](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.6.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry Connector on by default (Redis DB 4); registry platform develop.859 ([`08a794d`](https://github.com/OpenG2P/live-stock-registry/commit/08a794d9f29fd496bce07a1169fa9de53f081421))
 
 <a id="v-0-0-0-develop-5"></a>
 
