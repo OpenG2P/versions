@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.66`](#v-0-0-0-develop-66) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.65`](#v-0-0-0-develop-65) | 2026-09-01 | develop |  |
 | [`1.2.0`](#v-1-2-0) | 2026-09-01 | release |  |
 | [`1.2.0-rc.64`](#v-1-2-0-rc-64) | 2026-09-01 | release candidate |  |
@@ -83,6 +84,19 @@ _commit `feb830c` · changes since 0.0.0-develop.63_
 _No new commits since 0.0.0-develop.63._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-66"></a>
+
+## staff-portal — develop 0.0.0-develop.66 (2026-11-29)
+
+_commit `5747354` · changes since 0.0.0-develop.65_
+<!-- build:0.0.0-develop.66 revision:5747354f14c0bc6418c963e0f64f604d2f642400 ts:1795919198 -->
+
+**Chart:** [openg2p-staff-portal-ui 0.0.0-develop.66](https://openg2p.github.io/openg2p-helm/openg2p-staff-portal-ui-0.0.0-develop.66.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Drop the unused npm package dependency (its bundled sigstore and picomatch could not be patched by Dependabot) ([`5747354`](https://github.com/OpenG2P/staff-portal/commit/5747354f14c0bc6418c963e0f64f604d2f642400))
 
 <a id="v-0-0-0-develop-65"></a>
 
