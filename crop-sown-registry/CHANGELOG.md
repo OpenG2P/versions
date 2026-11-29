@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.57`](#v-0-0-0-develop-57) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.56`](#v-0-0-0-develop-56) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.55`](#v-0-0-0-develop-55) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-11-26 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.35`](#v-0-0-0-develop-35) | 2026-10-08 | develop |  |
 | [`0.0.0-develop.34`](#v-0-0-0-develop-34) | 2026-10-08 | develop |  |
 | [`0.0.0-develop.32`](#v-0-0-0-develop-32) | 2026-10-07 | develop |  |
-| [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-10-07 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-57"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.57 (2026-11-29)
+
+_commit `d0122f0` · changes since 0.0.0-develop.56_
+<!-- build:0.0.0-develop.57 revision:d0122f02870b822e53dc940c80f00eb762de6965 ts:1795944513 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.57](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.57.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.861 (agent portal and beneficiary API images with the notification connector; staff UI without the unused npm package) ([`d0122f0`](https://github.com/OpenG2P/crop-sown-registry/commit/d0122f02870b822e53dc940c80f00eb762de6965))
 
 <a id="v-0-0-0-develop-56"></a>
 
@@ -308,27 +321,6 @@ _commit `7c04176` · changes since 0.0.0-develop.31_
 ### Changes
 
 - Bumped up RP version to 0.0.0-develop.611 ([`7c04176`](https://github.com/OpenG2P/crop-sown-registry/commit/7c04176227472563c261eb75b4fadb2d019bf492))
-
-<a id="v-0-0-0-develop-31"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.31 (2026-10-07)
-
-_commit `b612a69` · changes since 0.0.0-develop.28_
-<!-- build:0.0.0-develop.31 revision:b612a6975ff280add5acfcfe0a3fd7d99913ec55 ts:1791338034 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.31](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.31.tgz)
-
-### Summary
-
-- **Major:** Refactored Crop Sown declarations and DCI record templates, relocating them to `meta_data/activity-config/CropSown.json` while maintaining output consistency.
-- Updated Rancher form by removing the ODK Central URL question and correcting the commons-services address.
-- Bumped version to 0.0.0-develop.608 for ongoing development.
-
-### Changes
-
-- Bumped up RP to 0.0.0-develop.608 ([`b612a69`](https://github.com/OpenG2P/crop-sown-registry/commit/b612a6975ff280add5acfcfe0a3fd7d99913ec55))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Rancher form: drop ODK Central URL question (fixed commons-services address; YAML only) ([`db544e2`](https://github.com/OpenG2P/crop-sown-registry/commit/db544e21b269dd2f1daf95d9c57224e368b3f4a3))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Crop Sown declarations, DCI record templates and plausibility rules moved to meta_data/activity-config/CropSown.json; domain service keeps the context, derived values, projection, season summary and samples (outputs unchanged) ([`ae27df5`](https://github.com/OpenG2P/crop-sown-registry/commit/ae27df58403894bfe8a8517b6c1154efd446f2e9))
 
 ---
 
