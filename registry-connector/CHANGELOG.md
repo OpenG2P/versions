@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-11-29 | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-11-18 | release |  |
 | [`1.0.0-rc.12`](#v-1-0-0-rc-12) | 2026-11-17 | release candidate |  |
 | [`1.0.0-rc.11`](#v-1-0-0-rc-11) | 2026-11-17 | release candidate |  |
@@ -87,6 +88,19 @@ _commit `c535ba0` · changes since 0.0.0-develop.11_
 _No new commits since 0.0.0-develop.11._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-12"></a>
+
+## registry-connector — develop 0.0.0-develop.12 (2026-11-29)
+
+_commit `218da91` · changes since 0.0.0-develop.11_
+<!-- build:0.0.0-develop.12 revision:218da916a0b692549f7186472813868d76aea892 ts:1795917114 -->
+
+**Chart:** [registry-connector 0.0.0-develop.12](https://openg2p.github.io/openg2p-helm/registry-connector-0.0.0-develop.12.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Chart: connector hostname and partner API service may be templates (e.g. &lt;release&gt;-connector.&lt;domain&gt;, &lt;release&gt;-partner-api) ([`218da91`](https://github.com/OpenG2P/registry-connector/commit/218da916a0b692549f7186472813868d76aea892))
 
 <a id="v-0-0-0-develop-11"></a>
 
