@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.296`](#v-0-0-0-develop-296) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.295`](#v-0-0-0-develop-295) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.294`](#v-0-0-0-develop-294) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.293`](#v-0-0-0-develop-293) | 2026-11-26 | develop |  |
@@ -36,7 +37,6 @@ _Published automatically._
 | [`0.0.0-develop.272`](#v-0-0-0-develop-272) | 2026-10-07 | develop |  |
 | [`0.0.0-develop.271`](#v-0-0-0-develop-271) | 2026-10-05 | develop |  |
 | [`0.0.0-develop.221`](#v-0-0-0-develop-221) | 2026-10-03 | develop |  |
-| [`0.0.0-develop.218`](#v-0-0-0-develop-218) | 2026-10-02 | develop |  |
 | [`1.3.0`](#v-1-3-0) | 2026-08-06 | release |  |
 | [`1.2.0`](#v-1-2-0) | 2026-07-25 | release |  |
 
@@ -711,6 +711,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-296"></a>
+
+## farmer-registry — develop 0.0.0-develop.296 (2026-11-29)
+
+_commit `2c14086` · changes since 0.0.0-develop.295_
+<!-- build:0.0.0-develop.296 revision:2c14086f250b10ca9f566e2f419879844f44bb22 ts:1795917554 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.296](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.296.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry Connector on by default (Redis DB 1); registry platform develop.859 ([`2c14086`](https://github.com/OpenG2P/farmer-registry/commit/2c14086f250b10ca9f566e2f419879844f44bb22))
+
 <a id="v-0-0-0-develop-295"></a>
 
 ## farmer-registry — develop 0.0.0-develop.295 (2026-11-28)
@@ -1044,27 +1057,6 @@ _commit `2b3cb0e` · changes since 0.0.0-develop.218_
 - Bumped up RP version to 0.0.0-develop.599 ([`2b3cb0e`](https://github.com/OpenG2P/farmer-registry/commit/2b3cb0e6f5d4c2f4432bb81b44e303b5d5524f0c))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registries never touch MDS's database: drop loadGeoData/syncGeoWidgets, seed scripts and analytics Jobs read MDS via its API (mds_client) ([`f44d04b`](https://github.com/OpenG2P/farmer-registry/commit/f44d04b94681efc19c4182f27675e23ed37ba080))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) create_raw_report.py: reports over 500 KB go to a zip with a short summary page for GitBook ([`74be0a9`](https://github.com/OpenG2P/farmer-registry/commit/74be0a94c8c0237b39a98a6cf032e6dee7d6f9f4))
-
-<a id="v-0-0-0-develop-218"></a>
-
-## farmer-registry — develop 0.0.0-develop.218 (2026-10-02)
-
-_commit `ed73955` · changes since 0.0.0-develop.215_
-<!-- build:0.0.0-develop.218 revision:ed73955e7f6e0706bdcbcbd819d169935f032161 ts:1790900606 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.218](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.218.tgz)
-
-### Summary
-
-- **Major:** Replaced the Crops tab with a new CROP_COMMODITY multi-select for declared main crops on the farmer, retiring crop register metadata and updating related sample data, DCI, reporting, and dashboards.
-- Data model updates: Introduced platform-neutral naming conventions for sanity overlay, including RECORD_* and record_seeded identifiers.
-- Version bump: Updated RP version to 0.0.0-develop.453.
-
-### Changes
-
-- Bumped up RP version to 0.0.0-develop.453 ([`ed73955`](https://github.com/OpenG2P/farmer-registry/commit/ed73955e7f6e0706bdcbcbd819d169935f032161))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sanity overlay: use the platform's neutral names (RECORD_*, record_seeded, cfg.register_id, sanity.registerId); ([`8eeb6c5`](https://github.com/OpenG2P/farmer-registry/commit/8eeb6c59ace1748f0830806b28987c276d6fa3c1))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Replace Crops tab with declared main crops on the farmer (CROP_COMMODITY multi-select); retire crop register metadata on upgrade; main-crop sample data, DCI, reporting and dashboards ([`ee93733`](https://github.com/OpenG2P/farmer-registry/commit/ee93733bcc0b5e39b75eda1e8b5bd36209ff0191))
 
 ---
 
