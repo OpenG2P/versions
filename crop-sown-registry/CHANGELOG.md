@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.56`](#v-0-0-0-develop-56) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.55`](#v-0-0-0-develop-55) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.52`](#v-0-0-0-develop-52) | 2026-11-24 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.34`](#v-0-0-0-develop-34) | 2026-10-08 | develop |  |
 | [`0.0.0-develop.32`](#v-0-0-0-develop-32) | 2026-10-07 | develop |  |
 | [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-10-07 | develop |  |
-| [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-10-05 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-56"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.56 (2026-11-29)
+
+_commit `52cd835` · changes since 0.0.0-develop.55_
+<!-- build:0.0.0-develop.56 revision:52cd835afc9a65095b10d20ac83b304329e8488b ts:1795917572 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.56](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.56.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry Connector on by default (Redis DB 2); registry platform develop.859 ([`52cd835`](https://github.com/OpenG2P/crop-sown-registry/commit/52cd835afc9a65095b10d20ac83b304329e8488b))
 
 <a id="v-0-0-0-develop-55"></a>
 
@@ -316,29 +329,6 @@ _commit `b612a69` · changes since 0.0.0-develop.28_
 - Bumped up RP to 0.0.0-develop.608 ([`b612a69`](https://github.com/OpenG2P/crop-sown-registry/commit/b612a6975ff280add5acfcfe0a3fd7d99913ec55))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Rancher form: drop ODK Central URL question (fixed commons-services address; YAML only) ([`db544e2`](https://github.com/OpenG2P/crop-sown-registry/commit/db544e21b269dd2f1daf95d9c57224e368b3f4a3))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Crop Sown declarations, DCI record templates and plausibility rules moved to meta_data/activity-config/CropSown.json; domain service keeps the context, derived values, projection, season summary and samples (outputs unchanged) ([`ae27df5`](https://github.com/OpenG2P/crop-sown-registry/commit/ae27df58403894bfe8a8517b6c1154efd446f2e9))
-
-<a id="v-0-0-0-develop-28"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.28 (2026-10-05)
-
-_commit `623272c` · changes since 0.0.0-develop.24_
-<!-- build:0.0.0-develop.28 revision:623272c0bc425c7ce4c1c771889f610cf745fb2d ts:1791165931 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.28](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.28.tgz)
-
-### Summary
-
-- **Major:** Data scopes enhancement for CropSown and Cluster, introducing new fields (crop_season, measures, etc.) and improving consent handling; activity details streamlined.
-- Cluster register improvements: functional IDs generated with a new prefix, searchable programme codes, and enhanced sample cluster mapping; error handling for missing sources now raises exceptions.
-- Helm configuration updated to direct the object store to the in-cluster commons Garage, with adjustments for security settings.
-- Version bump to RP 0.0.0-develop.604, indicating ongoing development progress.
-
-### Changes
-
-- Bumped up RP version to 0.0.0-develop.604 ([`623272c`](https://github.com/OpenG2P/crop-sown-registry/commit/623272c0bc425c7ce4c1c771889f610cf745fb2d))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Data scopes: catalogue for CropSown (crop_season, measures, farmer_reference, location, activity over activity/context/aggregate fields) and Cluster (section scopes relabelled, cluster_profile); DCI state/summary groups render null when not consented, is_final null not false; activity details no longer repeat farmer/location keys; tests ([`a1ca372`](https://github.com/OpenG2P/crop-sown-registry/commit/a1ca372af8f99a7972a7b85d87fe7c3f196d6da9))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Cluster register: functional ID from the ID generator (pool "cluster", CL- prefix), programme code moved to new searchable programme_cluster_code; chart enables idgenerator; zz-upgrades for existing installs; sample clusters with generated-style IDs, crop-season samples map clusters by woreda; missing sample sources (Master Data people, sample clusters) now raise instead of loading nothing; "Load sample crop seasons" question notes install failure; tests ([`f8b4d05`](https://github.com/OpenG2P/crop-sown-registry/commit/f8b4d05b7e1b8360eee74f90a68a87b90c2247dd))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: point the object store at the in-cluster commons Garage (global.minioHost commons-garage:3900, minioSecure false) ([`24d8060`](https://github.com/OpenG2P/crop-sown-registry/commit/24d8060fd8d160432edaf1b19b1be3db496437bf))
 
 ---
 
