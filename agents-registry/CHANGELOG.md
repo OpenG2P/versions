@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.14`](#v-0-0-0-develop-14) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.13`](#v-0-0-0-develop-13) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.10`](#v-0-0-0-develop-10) | 2026-11-24 | develop |  |
@@ -18,6 +19,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-14"></a>
+
+## agents-registry — develop 0.0.0-develop.14 (2026-11-29)
+
+_commit `5dd3a77` · changes since 0.0.0-develop.13_
+<!-- build:0.0.0-develop.14 revision:5dd3a77010204b9c855f0b9825980e302c945947 ts:1795917590 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.14](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.14.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry Connector on by default (Redis DB 3; hostname and partner API service from the platform defaults); registry platform develop.859 ([`5dd3a77`](https://github.com/OpenG2P/agents-registry/commit/5dd3a77010204b9c855f0b9825980e302c945947))
 
 <a id="v-0-0-0-develop-13"></a>
 
