@@ -6,12 +6,26 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.7`](#v-0-0-0-develop-7) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.6`](#v-0-0-0-develop-6) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.5`](#v-0-0-0-develop-5) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.4`](#v-0-0-0-develop-4) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-26 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-7"></a>
+
+## live-stock-registry — develop 0.0.0-develop.7 (2026-11-29)
+
+_commit `f14da87` · changes since 0.0.0-develop.6_
+<!-- build:0.0.0-develop.7 revision:f14da876e4e5d62cac944a747e44dfdd03fbdaf5 ts:1795944520 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.7](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.7.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.861 (agent portal and beneficiary API images with the notification connector; staff UI without the unused npm package) ([`f14da87`](https://github.com/OpenG2P/live-stock-registry/commit/f14da876e4e5d62cac944a747e44dfdd03fbdaf5))
 
 <a id="v-0-0-0-develop-6"></a>
 
