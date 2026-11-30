@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.58`](#v-0-0-0-develop-58) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.57`](#v-0-0-0-develop-57) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.56`](#v-0-0-0-develop-56) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.55`](#v-0-0-0-develop-55) | 2026-11-28 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.36`](#v-0-0-0-develop-36) | 2026-10-11 | develop |  |
 | [`0.0.0-develop.35`](#v-0-0-0-develop-35) | 2026-10-08 | develop |  |
 | [`0.0.0-develop.34`](#v-0-0-0-develop-34) | 2026-10-08 | develop |  |
-| [`0.0.0-develop.32`](#v-0-0-0-develop-32) | 2026-10-07 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-58"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.58 (2026-11-30)
+
+_commit `b4d2552` · changes since 0.0.0-develop.57_
+<!-- build:0.0.0-develop.58 revision:b4d2552ad575a58bfb5ab00cd4ce462374ffc555 ts:1796004436 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.58](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.58.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.862; "Pull submissions from ODK Central" now from the platform form (own question and ODK settings removed; login from the optional &lt;release&gt;-odk-credentials Secret) ([`b4d2552`](https://github.com/OpenG2P/crop-sown-registry/commit/b4d2552ad575a58bfb5ab00cd4ce462374ffc555))
 
 <a id="v-0-0-0-develop-57"></a>
 
@@ -308,19 +321,6 @@ _commit `1fba2ad` · changes since 0.0.0-develop.32_
 
 - Bumped up RP version to 0.0.0-develop.613 ([`1fba2ad`](https://github.com/OpenG2P/crop-sown-registry/commit/1fba2ad5bf5a8c8b61a14de96721127d2525fb8f))
 - Uninstall script updated. ([`cf6358a`](https://github.com/OpenG2P/crop-sown-registry/commit/cf6358af204d90eb69ac661a8cd468a1d734d51d))
-
-<a id="v-0-0-0-develop-32"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.32 (2026-10-07)
-
-_commit `7c04176` · changes since 0.0.0-develop.31_
-<!-- build:0.0.0-develop.32 revision:7c04176227472563c261eb75b4fadb2d019bf492 ts:1791358744 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.32](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.32.tgz)
-
-### Changes
-
-- Bumped up RP version to 0.0.0-develop.611 ([`7c04176`](https://github.com/OpenG2P/crop-sown-registry/commit/7c04176227472563c261eb75b4fadb2d019bf492))
 
 ---
 
