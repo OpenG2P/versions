@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.13`](#v-0-0-0-develop-13) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-11-29 | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-11-18 | release |  |
 | [`1.0.0-rc.12`](#v-1-0-0-rc-12) | 2026-11-17 | release candidate |  |
@@ -88,6 +89,19 @@ _commit `c535ba0` · changes since 0.0.0-develop.11_
 _No new commits since 0.0.0-develop.11._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-13"></a>
+
+## registry-connector — develop 0.0.0-develop.13 (2026-11-30)
+
+_commit `38332e8` · changes since 0.0.0-develop.12_
+<!-- build:0.0.0-develop.13 revision:38332e8e5320d4651e511a123997018157d194be ts:1796017697 -->
+
+**Chart:** [registry-connector 0.0.0-develop.13](https://openg2p.github.io/openg2p-helm/registry-connector-0.0.0-develop.13.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Chart: Redis host may be a template (e.g. a parent registry's &lt;release&gt;-redis-master) ([`38332e8`](https://github.com/OpenG2P/registry-connector/commit/38332e8e5320d4651e511a123997018157d194be))
 
 <a id="v-0-0-0-develop-12"></a>
 
