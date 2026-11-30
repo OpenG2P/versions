@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.43`](#v-0-0-0-develop-43) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.42`](#v-0-0-0-develop-42) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.41`](#v-0-0-0-develop-41) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.40`](#v-0-0-0-develop-40) | 2026-11-19 | develop |  |
@@ -283,6 +284,19 @@ _commit `bb96ff2` · changes since 0.0.0-develop.24_
 _No new commits since 0.0.0-develop.24._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-43"></a>
+
+## partner-management — develop 0.0.0-develop.43 (2026-11-30)
+
+_commit `3d06911` · changes since 0.0.0-develop.42_
+<!-- build:0.0.0-develop.43 revision:3d06911fa0240b7d30b4c4f77bd78ff30561f04c ts:1796058143 -->
+
+**Chart:** [partner-management 0.0.0-develop.43](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.43.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal tile icon 5 KB instead of 64 KB (the same image), keeping Commons Services under Rancher's 1 MiB chart limit ([`3d06911`](https://github.com/OpenG2P/partner-management/commit/3d06911fa0240b7d30b4c4f77bd78ff30561f04c))
 
 <a id="v-0-0-0-develop-42"></a>
 
