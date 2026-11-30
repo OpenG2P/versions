@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.130`](#v-0-0-0-develop-130) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.129`](#v-0-0-0-develop-129) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.128`](#v-0-0-0-develop-128) | 2026-11-23 | develop |  |
 | [`0.0.0-develop.127`](#v-0-0-0-develop-127) | 2026-11-20 | develop |  |
@@ -33,7 +34,6 @@ _Published automatically._
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
 | [`1.1.4-rc.100`](#v-1-1-4-rc-100) | 2026-09-30 | release candidate |  |
 | [`0.0.0-develop.102`](#v-0-0-0-develop-102) | 2026-09-28 | develop |  |
-| [`0.0.0-develop.101`](#v-0-0-0-develop-101) | 2026-09-28 | develop |  |
 | [`1.1.3`](#v-1-1-3) | 2026-09-04 | release |  |
 | [`1.1.3-rc.98`](#v-1-1-3-rc-98) | 2026-09-04 | release candidate |  |
 | [`1.1.2`](#v-1-1-2) | 2026-09-04 | release |  |
@@ -660,6 +660,19 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-130"></a>
+
+## master-data-service — develop 0.0.0-develop.130 (2026-11-30)
+
+_commit `8ca7f13` · changes since 0.0.0-develop.129_
+<!-- build:0.0.0-develop.130 revision:8ca7f136f38ed17f124ed77d2b697c36c72d11a0 ts:1796004901 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.130](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.130.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) AWE seed waits for AWE's tables (up to AWE_WAIT_SECONDS, default 900) instead of failing while AWE starts in the same release ([`8ca7f13`](https://github.com/OpenG2P/master-data-service/commit/8ca7f136f38ed17f124ed77d2b697c36c72d11a0))
+
 <a id="v-0-0-0-develop-129"></a>
 
 ## master-data-service — develop 0.0.0-develop.129 (2026-11-27)
@@ -947,19 +960,6 @@ _commit `60572a4` · changes since 0.0.0-develop.101_
 ### Changes
 
 - [G2P-5335](https://openg2p.atlassian.net/browse/G2P-5335) master-data chart: lowercase the chart part of the iam-register ConfigMap/Job names — under commons-services the chart name is the alias `masterData`, which is not a valid Kubernetes name, so the upgrade failed at the iam-register hook ([`60572a4`](https://github.com/OpenG2P/master-data-service/commit/60572a4b1d55210f50ff2de3350a8d1ac3af057e))
-
-<a id="v-0-0-0-develop-101"></a>
-
-## master-data-service — develop 0.0.0-develop.101 (2026-09-28)
-
-_commit `935dd43` · changes since 0.0.0-develop.100_
-<!-- build:0.0.0-develop.101 revision:935dd436f3d36675a1c46cc051831cb6531f137c ts:1790559745 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.101](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.101.tgz)
-
-### Changes
-
-- [G2P-5335](https://openg2p.atlassian.net/browse/G2P-5335) master-data-api: pin sqlalchemy[asyncio] &gt;=2.0,&lt;2.1 — it was only transitive via fastapi-common (&gt;=2.0.20), so the build resolved SQLAlchemy 2.1, which no longer installs greenlet, and the API crashed at import ([`935dd43`](https://github.com/OpenG2P/master-data-service/commit/935dd436f3d36675a1c46cc051831cb6531f137c))
 
 ---
 
