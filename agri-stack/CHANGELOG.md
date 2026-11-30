@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.82`](#v-0-0-0-develop-82) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.80`](#v-0-0-0-develop-80) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.78`](#v-0-0-0-develop-78) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.76`](#v-0-0-0-develop-76) | 2026-11-19 | develop |  |
@@ -25,9 +26,30 @@ _Published automatically._
 | [`0.0.0-develop.43`](#v-0-0-0-develop-43) | 2026-10-09 | develop |  |
 | [`0.0.0-develop.42`](#v-0-0-0-develop-42) | 2026-10-09 | develop |  |
 | [`0.0.0-develop.39`](#v-0-0-0-develop-39) | 2026-10-09 | develop |  |
-| [`0.0.0-develop.36`](#v-0-0-0-develop-36) | 2026-10-09 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-82"></a>
+
+## agri-stack — develop 0.0.0-develop.82 (2026-11-30)
+
+_commit `ec3ddb2` · changes since 0.0.0-develop.80_
+<!-- build:0.0.0-develop.82 revision:ec3ddb2d34b0f00d7efb3a89fc1c9bae9c32d329 ts:1796058186 -->
+
+**Chart:** [openg2p-agri-composite 0.0.0-develop.82](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.82.tgz)
+
+### Summary
+
+- **Major:** Enhanced resilience: implemented a circuit breaker for registry failures, limiting unavailability to 30 seconds after 5 consecutive failures, and added throttling for recent sender lookups.
+- Security improvements: restricted admin API access to internal hosts only and added format checks for sender lookups to prevent invalid requests.
+- Performance optimization: reduced Staff Portal tile icon size from 64 KB to 5 KB, ensuring compliance with Rancher's 1 MiB chart limit.
+- Infrastructure updates: introduced an optional PodDisruptionBudget feature, currently disabled by default, to improve deployment stability.
+- Testing enhancements: added new tests and regenerated OpenAPI documentation to reflect recent changes.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal tile icon 5 KB instead of 64 KB (the same image), keeping Commons Services under Rancher's 1 MiB chart limit ([`ec3ddb2`](https://github.com/OpenG2P/agri-stack/commit/ec3ddb2d34b0f00d7efb3a89fc1c9bae9c32d329))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite: circuit breaker per registry (5 failures in a row → unavailable at once for 30 s, then one try); limit on Partner Management key lookups for senders not seen recently (429 sender_lookup_throttled; format check; failed lookups not cached); admin API not routed on the public host; optional PodDisruptionBudget (off by default); tests; OpenAPI regenerated ([`e630a54`](https://github.com/OpenG2P/agri-stack/commit/e630a545bd481274b59835041f64c203692c8368))
 
 <a id="v-0-0-0-develop-80"></a>
 
@@ -391,33 +413,6 @@ _commit `2840c08` · changes since 0.0.0-develop.36_
 - https://github.com/OpenG2P/agri-stack/actions/runs/37883991411 ([`2840c08`](https://github.com/OpenG2P/agri-stack/commit/2840c08180ea41ae0fae113c23d8c00e3d773ddc))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) scripts consolidated in top-level scripts/ (e2e, partner test, partner kit, tests, composite uninstall); root .gitignore for their outputs; README lists composite/, deploy/, scripts/ and says "Agri Stack"; chart .helmignore keeps the local overrides.yaml out of the package ([`d302be5`](https://github.com/OpenG2P/agri-stack/commit/d302be55c366ae6dc4734a3efe9dab9d685fcc23))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite: uninstall script covers the console — drops its DB and role, deletes its IAM application rows and kept Secrets, late-hook sweep and in-progress Helm guard (as the registry scripts); --keep-db / --keep-iam / --force ([`99bd006`](https://github.com/OpenG2P/agri-stack/commit/99bd006b008b851f65ed00b2d1140d4ed60b070b))
-
-<a id="v-0-0-0-develop-36"></a>
-
-## agri-stack — develop 0.0.0-develop.36 (2026-10-09)
-
-_commit `126cd27` · changes since 0.0.0-develop.30_
-<!-- build:0.0.0-develop.36 revision:126cd27a9d0c64cb33fa31a7f3a6400be0bcfbd8 ts:1791510445 -->
-
-**Chart:** [openg2p-agri-composite 0.0.0-develop.36](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.36.tgz)
-
-### Summary
-
-- **Major:** Composite chart enhancements: console enabled by default, IAM registration as a Job, and derived hostnames/cookie domains from baseDomain.
-- Composite data handling improvements: refined data scopes for use cases, ensuring consent grants required scopes, and registry scope catalogues are now signed.
-- UI and API updates: read-only staff console with IAM login, Next.js UI integration, and partner_test.py now limited to public APIs with sample defaults.
-- Enhanced error handling: fields from failed sources now return null instead of empty arrays or zeros, clarifying registry responses.
-- CI and testing improvements: integration of agri-composite-ui in CI builds, and comprehensive end-to-end tests for registries across namespaces.
-- Agri Exchange installation streamlined: helmfile now installs commons and agri-composite with pinned versions, and includes templated overrides for configuration.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite chart: console on by default (values + Rancher form); Agri Exchange bundle runs its IAM registration as a regular Job and derives console/IAM hostnames and cookie domain from baseDomain ([`126cd27`](https://github.com/OpenG2P/agri-stack/commit/126cd27a9d0c64cb33fa31a7f3a6400be0bcfbd8))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite: use cases fix their data scopes (required/optional per source; consent must grant required ones; exchange receipts carry only these); registry scope catalogues (signed); read-only staff console — admin API with IAM login (composite:view), call log in its own DB, Next.js UI on the MDS shell; chart console.enabled (UI, DB init, Keycloak client, IAM registration); CI builds agri-composite-ui; partner_test uses the use case's scopes; tests ([`bc7a2bc`](https://github.com/OpenG2P/agri-stack/commit/bc7a2bc1bacd97f09f238e95ebcca506cee1118d))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite: fields built from a failed source (denied/unavailable/error) are null, not [] / 0 — empty values now mean the registry answered "no record"; tests ([`93d48c7`](https://github.com/OpenG2P/agri-stack/commit/93d48c7ee62a964aed0e024dff64728fe556a5be))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite: partner_test.py — public APIs only; defaults to sample farmer FR-0007 (FAN 946053125409, openg2p-data ETH-IND-0007); PM admin API at pm-staff-portal.&lt;domain&gt;; CM AWE wait only when CM's AWE approval is on ([`c5bc3cf`](https://github.com/OpenG2P/agri-stack/commit/c5bc3cf5e696e2592334846608d1fe6d408d9b75))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite e2e: registries in other namespaces (--fr-namespace/--csr-namespace) — set up each registry's own PM/CM (exchange: composite key + agri-composite binding; passthrough: both keys + partner binding), check receipt trust, read each registry's DB in its namespace ([`272209a`](https://github.com/OpenG2P/agri-stack/commit/272209a211f6067ca6d5a10125aa46408a2cc1e7))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Agri Exchange install bundle (deploy/agri-exchange): helmfile installing commons, commons-services and agri-composite in order into one namespace with pinned chart versions; exchange overrides (Novu/Kafka UI off, slim commons-services with WebSub/AWE off, CM exchange role with the operator's signing key Secret, composite consent mode exchange and registry URLs) templated from a small operator values.yaml; README with helmfile and Rancher steps ([`4950eca`](https://github.com/OpenG2P/agri-stack/commit/4950eca75bd255aac7ab77134f80fb6b51ffb6f9))
 
 ---
 
