@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.438`](#v-0-0-0-develop-438) | 2026-11-30 | develop |  |
 | [`1.2.2-rc.356`](#v-1-2-2-rc-356) | 2026-11-30 | release candidate |  |
 | [`0.0.0-develop.437`](#v-0-0-0-develop-437) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.298`](#v-0-0-0-develop-298) | 2026-11-30 | develop |  |
@@ -37,7 +38,6 @@ _Published automatically._
 | [`1.2.1-rc.188`](#v-1-2-1-rc-188) | 2026-10-14 | release candidate |  |
 | [`0.0.0-develop.276`](#v-0-0-0-develop-276) | 2026-10-08 | develop |  |
 | [`0.0.0-develop.275`](#v-0-0-0-develop-275) | 2026-10-08 | develop |  |
-| [`0.0.0-develop.273`](#v-0-0-0-develop-273) | 2026-10-07 | develop |  |
 | [`1.3.0`](#v-1-3-0) | 2026-08-06 | release |  |
 | [`1.2.0`](#v-1-2-0) | 2026-07-25 | release |  |
 
@@ -738,6 +738,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-438"></a>
+
+## farmer-registry — develop 0.0.0-develop.438 (2026-11-30)
+
+_commit `d6ca8af` · changes since 0.0.0-develop.437_
+<!-- build:0.0.0-develop.438 revision:d6ca8af8eeea94af1fcfa079cec90c226d9850f4 ts:1796056756 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.438](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.438.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.863 (Registry Connector queues in the registry's own Redis); connector Redis DB setting removed ([`d6ca8af`](https://github.com/OpenG2P/farmer-registry/commit/d6ca8af8eeea94af1fcfa079cec90c226d9850f4))
+
 <a id="v-0-0-0-develop-437"></a>
 
 ## farmer-registry — develop 0.0.0-develop.437 (2026-11-30)
@@ -1125,19 +1138,6 @@ _commit `0c43737` · changes since 0.0.0-develop.273_
 
 - Bumped up RP version to 0.0.0-develop.613.  Corrected uninstall script. ([`0c43737`](https://github.com/OpenG2P/farmer-registry/commit/0c4373721aad868f3c39375ce138897a1ee2cc2a))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: IAM registration via iamRegister.runAsHook: false instead of null annotations (removes the "cannot overwrite table with non table" warning) ([`952d06b`](https://github.com/OpenG2P/farmer-registry/commit/952d06b1feef2ee3e6ae50039f51a08184ed22f3))
-
-<a id="v-0-0-0-develop-273"></a>
-
-## farmer-registry — develop 0.0.0-develop.273 (2026-10-07)
-
-_commit `5436422` · changes since 0.0.0-develop.272_
-<!-- build:0.0.0-develop.273 revision:5436422bdb048407fa58677877ff34159571cbd0 ts:1791358772 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.273](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.273.tgz)
-
-### Changes
-
-- Bumped up RP version to 0.0.0-develop.611 ([`5436422`](https://github.com/OpenG2P/farmer-registry/commit/5436422bdb048407fa58677877ff34159571cbd0))
 
 ---
 
