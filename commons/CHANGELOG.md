@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.349`](#v-0-0-0-develop-349) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.347`](#v-0-0-0-develop-347) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.346`](#v-0-0-0-develop-346) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.345`](#v-0-0-0-develop-345) | 2026-11-27 | develop |  |
@@ -33,7 +34,6 @@ _Published automatically._
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`0.0.0-develop.318`](#v-0-0-0-develop-318) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.316`](#v-0-0-0-develop-316) | 2026-10-13 | develop |  |
-| [`0.0.0-develop.314`](#v-0-0-0-develop-314) | 2026-10-13 | develop |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
 | [`2.3.4-rc.243`](#v-2-3-4-rc-243) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,27 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-349"></a>
+
+## commons — develop 0.0.0-develop.349 (2026-11-30)
+
+_commit `840804d` · changes since 0.0.0-develop.347_
+<!-- build:0.0.0-develop.349 revision:840804ddcf12dfde686c9bccac47968816079e89 ts:1796056817 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.349](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.349.tgz) · [openg2p-commons-services 0.0.0-develop.349](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.349.tgz)
+
+### Summary
+
+- **Major:** Removal of MinIO tile and application URL from Commons Services, streamlining resource management.
+- Enhanced partner management with assisted confirmation enabled by default, improving user experience.
+- New features in the consent manager include a console in the Staff Portal and additional subject fields in the partner portal.
+- Consent Manager now registered as a regular IAM resource, simplifying access control and integration.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: iam develop.160 (MinIO tile removed), partner-management develop.42 (assisted confirmation on by default), consent-manager develop.98 (console in the Staff Portal, partner portal subject fields) ([`840804d`](https://github.com/OpenG2P/commons/commit/840804ddcf12dfde686c9bccac47968816079e89))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Consent Manager IAM registration as a regular resource; MinIO application URL removed ([`e680e8e`](https://github.com/OpenG2P/commons/commit/e680e8e7be472982c1e15075b5d3504fa45d49e1))
+
 <a id="v-0-0-0-develop-347"></a>
 
 ## commons — develop 0.0.0-develop.347 (2026-11-30)
@@ -1034,26 +1055,6 @@ _commit `8cedfd8` · changes since 0.0.0-develop.314_
 
 - CM bumped up. ([`8cedfd8`](https://github.com/OpenG2P/commons/commit/8cedfd8b7acd63f4b364f5fa07dd7002ede33257))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: Consent Manager exchange fields labelled "consent tokens" (setting names unchanged) ([`6a6d513`](https://github.com/OpenG2P/commons/commit/6a6d513149823f3ef8b8c4fac70188ed5408ba36))
-
-<a id="v-0-0-0-develop-314"></a>
-
-## commons — develop 0.0.0-develop.314 (2026-10-13)
-
-_commit `f4adbcd` · changes since 0.0.0-develop.312_
-<!-- build:0.0.0-develop.314 revision:f4adbcd581bcb6eaa846cc07b6d22269e564e833 ts:1791874395 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.314](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.314.tgz) · [openg2p-commons-services 0.0.0-develop.314](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.314.tgz)
-
-### Summary
-
-- **Major:** Enhanced consent management features: introduced a signing key for the Consent Manager, implemented consent receipts with role-based access, and added national-ID login for the partner portal.
-- Improved form handling: required subject identifiers and composite URLs are now enforced in commons-services forms.
-- User experience updates: default behavior for "Install Inji Verify?" prompts has been standardized to today's settings.
-
-### Changes
-
-- Bumped up CM. ([`f4adbcd`](https://github.com/OpenG2P/commons/commit/f4adbcd581bcb6eaa846cc07b6d22269e564e833))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: Consent Manager signing key (own Secret, kid), consent receipts (exchange and department roles), partner portal with national-ID login, required subject identifiers and composite URL; "Install Inji Verify?" — all defaulting to today's behaviour ([`7e43255`](https://github.com/OpenG2P/commons/commit/7e432558137db6d40e7af3c281884a2cee733672))
 
 ---
 
