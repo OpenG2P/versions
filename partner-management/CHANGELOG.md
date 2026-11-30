@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.42`](#v-0-0-0-develop-42) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.41`](#v-0-0-0-develop-41) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.40`](#v-0-0-0-develop-40) | 2026-11-19 | develop |  |
 | [`0.0.0-develop.38`](#v-0-0-0-develop-38) | 2026-11-14 | develop |  |
@@ -282,6 +283,19 @@ _commit `bb96ff2` · changes since 0.0.0-develop.24_
 _No new commits since 0.0.0-develop.24._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-42"></a>
+
+## partner-management — develop 0.0.0-develop.42 (2026-11-30)
+
+_commit `6068f57` · changes since 0.0.0-develop.41_
+<!-- build:0.0.0-develop.42 revision:6068f577a145fbe19932af1c5a7a997fc6f369d4 ts:1796047086 -->
+
+**Chart:** [partner-management 0.0.0-develop.42](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.42.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Use-case policies: assisted confirmation on by default for new policies; clearer help for partner-signed consents; tests ([`6068f57`](https://github.com/OpenG2P/partner-management/commit/6068f577a145fbe19932af1c5a7a997fc6f369d4))
 
 <a id="v-0-0-0-develop-41"></a>
 
