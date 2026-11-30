@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.105`](#v-0-0-0-develop-105) | 2026-11-30 | develop |  |
 | [`1.2.4`](#v-1-2-4) | 2026-11-17 | release |  |
 | [`1.2.4-rc.88`](#v-1-2-4-rc-88) | 2026-11-17 | release candidate |  |
 | [`1.3.0-rc.104`](#v-1-3-0-rc-104) | 2026-11-17 | release candidate |  |
@@ -355,6 +356,19 @@ _commit `27c7f19` · changes since 1.1.0_
 - Update version to 1.1.0 in Chart.yaml, pyproject.toml, package.json, and package-lock.json ([`e5a25b4`](https://github.com/OpenG2P/awe/commit/e5a25b441a5d04671b55f035b126c0a0c7ab5632))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-105"></a>
+
+## awe — develop 0.0.0-develop.105 (2026-11-30)
+
+_commit `cf5689e` · changes since 0.0.0-develop.104_
+<!-- build:0.0.0-develop.105 revision:cf5689e2b8e474a0d07e66b262d5864b30034f2d ts:1796058152 -->
+
+**Chart:** [openg2p-awe 0.0.0-develop.105](https://openg2p.github.io/openg2p-helm/openg2p-awe-0.0.0-develop.105.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal tile icon 5 KB instead of 64 KB (the same image), keeping Commons Services under Rancher's 1 MiB chart limit ([`cf5689e`](https://github.com/OpenG2P/awe/commit/cf5689e2b8e474a0d07e66b262d5864b30034f2d))
 
 <a id="v-0-0-0-develop-104"></a>
 
