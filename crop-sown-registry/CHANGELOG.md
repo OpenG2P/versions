@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.59`](#v-0-0-0-develop-59) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.58`](#v-0-0-0-develop-58) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.57`](#v-0-0-0-develop-57) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.56`](#v-0-0-0-develop-56) | 2026-11-29 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.38`](#v-0-0-0-develop-38) | 2026-10-19 | develop |  |
 | [`0.0.0-develop.36`](#v-0-0-0-develop-36) | 2026-10-11 | develop |  |
 | [`0.0.0-develop.35`](#v-0-0-0-develop-35) | 2026-10-08 | develop |  |
-| [`0.0.0-develop.34`](#v-0-0-0-develop-34) | 2026-10-08 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-59"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.59 (2026-11-30)
+
+_commit `d6493a6` · changes since 0.0.0-develop.58_
+<!-- build:0.0.0-develop.59 revision:d6493a6515a0afb707cff9ea7e3f54d6a17cd55f ts:1796056763 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.59](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.59.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.863 (Registry Connector queues in the registry's own Redis); connector Redis DB setting removed ([`d6493a6`](https://github.com/OpenG2P/crop-sown-registry/commit/d6493a6515a0afb707cff9ea7e3f54d6a17cd55f))
 
 <a id="v-0-0-0-develop-58"></a>
 
@@ -302,25 +315,6 @@ _commit `f5702a9` · changes since 0.0.0-develop.34_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CSR chart: iamRegister.runAsHook false — run IAM registration as a regular Job (as FR and commons do), so a failed registration no longer fails the release ([`f5702a9`](https://github.com/OpenG2P/crop-sown-registry/commit/f5702a9a2c7d9a487d9e7b353282f0f8afc6556c))
-
-<a id="v-0-0-0-develop-34"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.34 (2026-10-08)
-
-_commit `1fba2ad` · changes since 0.0.0-develop.32_
-<!-- build:0.0.0-develop.34 revision:1fba2ad5bf5a8c8b61a14de96721127d2525fb8f ts:1791424326 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.34](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.34.tgz)
-
-### Summary
-
-- Version update: bumped RP version to 0.0.0-develop.613.
-- Maintenance: updated uninstall script for improved functionality.
-
-### Changes
-
-- Bumped up RP version to 0.0.0-develop.613 ([`1fba2ad`](https://github.com/OpenG2P/crop-sown-registry/commit/1fba2ad5bf5a8c8b61a14de96721127d2525fb8f))
-- Uninstall script updated. ([`cf6358a`](https://github.com/OpenG2P/crop-sown-registry/commit/cf6358af204d90eb69ac661a8cd468a1d734d51d))
 
 ---
 
