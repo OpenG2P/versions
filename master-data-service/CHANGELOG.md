@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.131`](#v-0-0-0-develop-131) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.130`](#v-0-0-0-develop-130) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.129`](#v-0-0-0-develop-129) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.128`](#v-0-0-0-develop-128) | 2026-11-23 | develop |  |
@@ -33,7 +34,6 @@ _Published automatically._
 | [`0.0.0-develop.103`](#v-0-0-0-develop-103) | 2026-10-03 | develop |  |
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
 | [`1.1.4-rc.100`](#v-1-1-4-rc-100) | 2026-09-30 | release candidate |  |
-| [`0.0.0-develop.102`](#v-0-0-0-develop-102) | 2026-09-28 | develop |  |
 | [`1.1.3`](#v-1-1-3) | 2026-09-04 | release |  |
 | [`1.1.3-rc.98`](#v-1-1-3-rc-98) | 2026-09-04 | release candidate |  |
 | [`1.1.2`](#v-1-1-2) | 2026-09-04 | release |  |
@@ -660,6 +660,19 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-131"></a>
+
+## master-data-service — develop 0.0.0-develop.131 (2026-11-30)
+
+_commit `7a5e4f8` · changes since 0.0.0-develop.130_
+<!-- build:0.0.0-develop.131 revision:7a5e4f8a2b8ad98e2686983a373ae785b4a5c44a ts:1796058162 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.131](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.131.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal tile icon 5 KB instead of 64 KB (the same image), keeping Commons Services under Rancher's 1 MiB chart limit ([`7a5e4f8`](https://github.com/OpenG2P/master-data-service/commit/7a5e4f8a2b8ad98e2686983a373ae785b4a5c44a))
+
 <a id="v-0-0-0-develop-130"></a>
 
 ## master-data-service — develop 0.0.0-develop.130 (2026-11-30)
@@ -947,19 +960,6 @@ _commit `b198ada` · changes since 0.0.0-develop.102_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) MDS as catalogue: versioned lists and geography (drafts, DB-enforced immutable published versions, never-reused numbers), approval by permission or AWE, geography change events and crosswalk, versioned MinIO boundaries, releases, typed attributes and i18n, change-log outbox to Audit Manager and WebSub, catalogue-aware pack loader, display names, UI extended (versions, drafts, approvals, diff, geography changes, releases, recent changes), tests ([`b198ada`](https://github.com/OpenG2P/master-data-service/commit/b198ada899868ea63a26773261ed4d257baecfae))
-
-<a id="v-0-0-0-develop-102"></a>
-
-## master-data-service — develop 0.0.0-develop.102 (2026-09-28)
-
-_commit `60572a4` · changes since 0.0.0-develop.101_
-<!-- build:0.0.0-develop.102 revision:60572a4b1d55210f50ff2de3350a8d1ac3af057e ts:1790560899 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.102](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.102.tgz)
-
-### Changes
-
-- [G2P-5335](https://openg2p.atlassian.net/browse/G2P-5335) master-data chart: lowercase the chart part of the iam-register ConfigMap/Job names — under commons-services the chart name is the alias `masterData`, which is not a valid Kubernetes name, so the upgrade failed at the iam-register hook ([`60572a4`](https://github.com/OpenG2P/master-data-service/commit/60572a4b1d55210f50ff2de3350a8d1ac3af057e))
 
 ---
 
