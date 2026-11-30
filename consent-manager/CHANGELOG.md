@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.98`](#v-0-0-0-develop-98) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.96`](#v-0-0-0-develop-96) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.95`](#v-0-0-0-develop-95) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.94`](#v-0-0-0-develop-94) | 2026-11-19 | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.75`](#v-0-0-0-develop-75) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.74`](#v-0-0-0-develop-74) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.72`](#v-0-0-0-develop-72) | 2026-10-12 | develop |  |
-| [`0.0.0-develop.69`](#v-0-0-0-develop-69) | 2026-10-12 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-09-04 | release |  |
 | [`1.0.3-rc.63`](#v-1-0-3-rc-63) | 2026-09-04 | release candidate |  |
 | [`1.0.2`](#v-1-0-2) | 2026-09-01 | release |  |
@@ -333,6 +333,26 @@ _No new commits since 0.0.0-develop.57._
 
 # Develop builds
 
+<a id="v-0-0-0-develop-98"></a>
+
+## consent-manager — develop 0.0.0-develop.98 (2026-11-30)
+
+_commit `b61433e` · changes since 0.0.0-develop.96_
+<!-- build:0.0.0-develop.98 revision:b61433e6eb918d392f0e7da1c0b4aeefd2f59b13 ts:1796056249 -->
+
+**Chart:** [openg2p-consent-manager 0.0.0-develop.98](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.98.tgz)
+
+### Summary
+
+- **Major:** Consent Manager chart now registers the console in IAM during install and upgrade, enabling visibility in the Staff Portal for users with the Consent Manager role.
+- Enhancements to the Partner Portal include separate fields for national ID and Farmer ID, removal of the ID-type drop-down for national ID logins, and stricter validation to prevent creation of requests with non-loggable subject IDs.
+- New tests implemented to ensure functionality and compliance within the Partner Portal changes.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Consent Manager chart: registers the console in IAM at install and upgrade (iamRegister), so it shows in the Staff Portal for users with a Consent Manager role ([`b61433e`](https://github.com/OpenG2P/consent-manager/commit/b61433e6eb918d392f0e7da1c0b4aeefd2f59b13))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner portal: the subject's national ID and the Farmer ID in separate fields, no ID-type drop-down when only the national ID can log in; requests refused at creation when the subject ID cannot log in; the subject's own ID counts as a required identifier; tests ([`8b91f31`](https://github.com/OpenG2P/consent-manager/commit/8b91f311e90dacaf35a973323f4d7491ba6396bf))
+
 <a id="v-0-0-0-develop-96"></a>
 
 ## consent-manager — develop 0.0.0-develop.96 (2026-11-27)
@@ -616,19 +636,6 @@ _commit `ba467f4` · changes since 0.0.0-develop.69_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) national-ID login, checked against the registry's VC flow and the mock identity system: the userinfo JWT (identity system's key and own iss, aud = client, no exp) accepted as fetched over HTTPS with aud and sub checked; a callback that never finished reads as failed; tests mirror eSignet's answer ([`ba467f4`](https://github.com/OpenG2P/consent-manager/commit/ba467f419f7aa3b85108e8455357c012c56a97f9))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) national-ID login: a userinfo JWT signed with a key eSignet does not publish (the identity system's) is accepted as fetched over HTTPS with the access token (OIDC Core 5.3.2), with iss/aud/exp/sub still checked; signature checked when the key is published; tests ([`c612b99`](https://github.com/OpenG2P/consent-manager/commit/c612b9967cfe468a92eb7868e4f65e97d0b123b5))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) partner portal: OpenG2P shell as in the Master Data UI — black left pane with the full logo and "Partner Portal", menu with icons, user and sign-out at the bottom (top bar on phones); lucide-react icons ([`382dfdb`](https://github.com/OpenG2P/consent-manager/commit/382dfdb63e48e3ab376cee9ca636faf1b48d9ecb))
-
-<a id="v-0-0-0-develop-69"></a>
-
-## consent-manager — develop 0.0.0-develop.69 (2026-10-12)
-
-_commit `3b4d78f` · changes since 0.0.0-develop.68_
-<!-- build:0.0.0-develop.69 revision:3b4d78f2bc4780916dfff6eb8797bc35e5a5585d ts:1791789937 -->
-
-**Chart:** [openg2p-consent-manager 0.0.0-develop.69](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.69.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) /validate: a request with neither or both of consent_jws / consent_id is a 200 deny (malformed_object), not a 400 — the partner api's contract (CM sanity contract test failed on install) ([`3b4d78f`](https://github.com/OpenG2P/consent-manager/commit/3b4d78f2bc4780916dfff6eb8797bc35e5a5585d))
 
 ---
 
