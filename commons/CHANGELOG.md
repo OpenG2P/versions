@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.346`](#v-0-0-0-develop-346) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.345`](#v-0-0-0-develop-345) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.344`](#v-0-0-0-develop-344) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.342`](#v-0-0-0-develop-342) | 2026-11-23 | develop |  |
@@ -33,7 +34,6 @@ _Published automatically._
 | [`0.0.0-develop.316`](#v-0-0-0-develop-316) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.314`](#v-0-0-0-develop-314) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.312`](#v-0-0-0-develop-312) | 2026-10-13 | develop |  |
-| [`0.0.0-develop.311`](#v-0-0-0-develop-311) | 2026-10-12 | develop |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
 | [`2.3.4-rc.243`](#v-2-3-4-rc-243) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,19 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-346"></a>
+
+## commons — develop 0.0.0-develop.346 (2026-11-30)
+
+_commit `a0b5428` · changes since 0.0.0-develop.345_
+<!-- build:0.0.0-develop.346 revision:a0b5428499332495bce4ff94001cb1265a25815f ts:1796004926 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.346](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.346.tgz) · [openg2p-commons-services 0.0.0-develop.346](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.346.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: catalogue changes approved in AWE by default (Catalogue Approvals: awe or permission); install refused if awe is chosen without AWE; master-data develop.130 ([`a0b5428`](https://github.com/OpenG2P/commons/commit/a0b5428499332495bce4ff94001cb1265a25815f))
+
 <a id="v-0-0-0-develop-345"></a>
 
 ## commons — develop 0.0.0-develop.345 (2026-11-27)
@@ -1041,19 +1054,6 @@ _commit `09795ae` · changes since 0.0.0-develop.311_
 ### Changes
 
 - Bumped up Keycloak and CM versions. ([`09795ae`](https://github.com/OpenG2P/commons/commit/09795ae7c8738a20bc027f0ce6706da447de51f0))
-
-<a id="v-0-0-0-develop-311"></a>
-
-## commons — develop 0.0.0-develop.311 (2026-10-12)
-
-_commit `d4aa778` · changes since 0.0.0-develop.310_
-<!-- build:0.0.0-develop.311 revision:d4aa7786878ae957c6c82eb3370f26d5abd34e86 ts:1791785358 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.311](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.311.tgz) · [openg2p-commons-services 0.0.0-develop.311](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.311.tgz)
-
-### Changes
-
-- Bumped up CM, IAM ([`d4aa778`](https://github.com/OpenG2P/commons/commit/d4aa7786878ae957c6c82eb3370f26d5abd34e86))
 
 ---
 
