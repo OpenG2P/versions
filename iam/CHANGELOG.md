@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.160`](#v-0-0-0-develop-160) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.159`](#v-0-0-0-develop-159) | 2026-11-27 | develop |  |
 | [`1.5.0-rc.158`](#v-1-5-0-rc-158) | 2026-11-20 | release candidate |  |
 | [`0.0.0-develop.158`](#v-0-0-0-develop-158) | 2026-11-20 | develop |  |
@@ -589,6 +590,19 @@ _commit `f8bccfe` · changes since v1.3.0_
 - [G2P-5313](https://openg2p.atlassian.net/browse/G2P-5313) Improve unit test coverage for core IAM functionality ([`c762c7b`](https://github.com/OpenG2P/iam/commit/c762c7b741a5c9d19bbd30b6875daacbd5d88717))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-160"></a>
+
+## iam — develop 0.0.0-develop.160 (2026-11-30)
+
+_commit `b2c6275` · changes since 0.0.0-develop.159_
+<!-- build:0.0.0-develop.160 revision:b2c6275938dde64de3f691cb1c637a6efb7592ce ts:1796056276 -->
+
+**Chart:** [openg2p-iam-service 0.0.0-develop.160](https://openg2p.github.io/openg2p-helm/openg2p-iam-service-0.0.0-develop.160.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal: MinIO tile removed (replaced by Garage, which has no web console) and switched off where an earlier version seeded it; tests ([`b2c6275`](https://github.com/OpenG2P/iam/commit/b2c6275938dde64de3f691cb1c637a6efb7592ce))
 
 <a id="v-0-0-0-develop-159"></a>
 
