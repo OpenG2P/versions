@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.863`](#v-0-0-0-develop-863) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.862`](#v-0-0-0-develop-862) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.861`](#v-0-0-0-develop-861) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.860`](#v-0-0-0-develop-860) | 2026-11-29 | develop |  |
@@ -37,7 +38,6 @@ _Published automatically._
 | [`0.0.0-develop.615`](#v-0-0-0-develop-615) | 2026-10-12 | develop |  |
 | [`0.0.0-develop.613`](#v-0-0-0-develop-613) | 2026-10-08 | develop |  |
 | [`0.0.0-develop.611`](#v-0-0-0-develop-611) | 2026-10-07 | develop |  |
-| [`0.0.0-develop.608`](#v-0-0-0-develop-608) | 2026-10-07 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-09-07 | release |  |
 | [`1.2.1-rc.462`](#v-1-2-1-rc-462) | 2026-09-04 | release candidate |  |
 | [`1.2.1-rc.447`](#v-1-2-1-rc-447) | 2026-09-04 | release candidate |  |
@@ -1186,6 +1186,19 @@ _commit `9b41f96` · changes since v1.0.0_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-863"></a>
+
+## registry-platform — develop 0.0.0-develop.863 (2026-11-30)
+
+_commit `b03c540` · changes since 0.0.0-develop.862_
+<!-- build:0.0.0-develop.863 revision:b03c540bf50d2a14e07a6a1b613d520c42e36f0a ts:1796017667 -->
+
+**Chart:** [openg2p-registry 0.0.0-develop.863](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.863.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry Connector queues in the registry's own Redis (&lt;release&gt;-redis-master, DB 1) instead of the commons Redis; connector chart develop.13. Staff and agent UIs: Roboto from @fontsource/roboto (next/font/local) instead of fonts.google.com at build time ([`b03c540`](https://github.com/OpenG2P/registry-platform/commit/b03c540bf50d2a14e07a6a1b613d520c42e36f0a))
+
 <a id="v-0-0-0-develop-862"></a>
 
 ## registry-platform — develop 0.0.0-develop.862 (2026-11-30)
@@ -1683,27 +1696,6 @@ _commit `9911db5` · changes since 0.0.0-develop.608_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) partner-api: data-scope consent time prefers the consent_issued_at claim (exchange consent receipts), then iat, then issued_at; test ([`b50bece`](https://github.com/OpenG2P/registry-platform/commit/b50bece98fc97ed87364fd34efa8a995971966a9))
 - chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.10 [skip ci] ([`168412e`](https://github.com/OpenG2P/registry-platform/commit/168412eb7e08f8c7d65e0b4f41fad8d515627461))
-
-<a id="v-0-0-0-develop-608"></a>
-
-## registry-platform — develop 0.0.0-develop.608 (2026-10-07)
-
-_commit `eed91e1` · changes since 0.0.0-develop.606_
-<!-- build:0.0.0-develop.608 revision:eed91e19c3d3fb426f1a443e673db3914e3ecece ts:1791337675 -->
-
-**Chart:** [openg2p-registry 0.0.0-develop.608](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.608.tgz)
-
-### Summary
-
-- **Major:** Security enhancement in Partner API: all calls are now signed, with /partner/ingest_data verifying partner JWS signatures using the configured PM key, and unsigned GET requests for data scopes disabled by default.
-- User experience improvements in Rancher form: removed legacy and internal questions, introduced clearer labels and groups, and added show_if functionality for better data handling.
-- Audit and sanity checks have been enhanced, including a verified audit actor and improved JSON response datetime serialization for ingest operations.
-- Comprehensive testing updates: added end-to-end tests for sanity checks and improved coverage for API interactions.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Rancher form: drop legacy and internal questions (ID types note, crypto backend, commons-services URLs, read mode, sanity plumbing), show_if for DB seed, AWE, audit and sanity, clearer labels and groups ([`eed91e1`](https://github.com/OpenG2P/registry-platform/commit/eed91e19c3d3fb426f1a443e673db3914e3ecece))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner API: every call is signed — /partner/ingest_data verifies the partner's detached JWS over the configured signature payload with its PM key (core ingest takes verify_signature + verifier; staff and file import pass False), verified audit actor; unsigned GET /partner/data_scopes off by default (data_scopes_public_get_enabled, chart value); sanity e2e reads the catalogue by signed POST; fix ingest JSON response datetime serialisation; tests ([`bf81a88`](https://github.com/OpenG2P/registry-platform/commit/bf81a88c56b37e21486259b07208f15c4056b08e))
 
 ---
 
