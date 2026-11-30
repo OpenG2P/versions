@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.8`](#v-0-0-0-develop-8) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.7`](#v-0-0-0-develop-7) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.6`](#v-0-0-0-develop-6) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.5`](#v-0-0-0-develop-5) | 2026-11-28 | develop |  |
@@ -13,6 +14,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-26 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-8"></a>
+
+## live-stock-registry — develop 0.0.0-develop.8 (2026-11-30)
+
+_commit `a1448ed` · changes since 0.0.0-develop.7_
+<!-- build:0.0.0-develop.8 revision:a1448edca8229d409bb04758216cd4e9378b8344 ts:1796004417 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.8](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.8.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.862 ("Pull submissions from ODK Central" in the form, for registries with activity registers) ([`a1448ed`](https://github.com/OpenG2P/live-stock-registry/commit/a1448edca8229d409bb04758216cd4e9378b8344))
 
 <a id="v-0-0-0-develop-7"></a>
 
