@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.862`](#v-0-0-0-develop-862) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.861`](#v-0-0-0-develop-861) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.860`](#v-0-0-0-develop-860) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.859`](#v-0-0-0-develop-859) | 2026-11-29 | develop |  |
@@ -37,7 +38,6 @@ _Published automatically._
 | [`0.0.0-develop.613`](#v-0-0-0-develop-613) | 2026-10-08 | develop |  |
 | [`0.0.0-develop.611`](#v-0-0-0-develop-611) | 2026-10-07 | develop |  |
 | [`0.0.0-develop.608`](#v-0-0-0-develop-608) | 2026-10-07 | develop |  |
-| [`0.0.0-develop.606`](#v-0-0-0-develop-606) | 2026-10-07 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-09-07 | release |  |
 | [`1.2.1-rc.462`](#v-1-2-1-rc-462) | 2026-09-04 | release candidate |  |
 | [`1.2.1-rc.447`](#v-1-2-1-rc-447) | 2026-09-04 | release candidate |  |
@@ -1186,6 +1186,19 @@ _commit `9b41f96` · changes since v1.0.0_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-862"></a>
+
+## registry-platform — develop 0.0.0-develop.862 (2026-11-30)
+
+_commit `60a0ed3` · changes since 0.0.0-develop.861_
+<!-- build:0.0.0-develop.862 revision:60a0ed3509eda3fe1bbfbdf84ba5c1ea53002737 ts:1796003938 -->
+
+**Chart:** [openg2p-registry 0.0.0-develop.862](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.862.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry chart: "Pull submissions from ODK Central" for any registry with activity registers (Activity Registers group), the commons-services ODK address, and the login from an optional &lt;release&gt;-odk-credentials Secret ([`60a0ed3`](https://github.com/OpenG2P/registry-platform/commit/60a0ed3509eda3fe1bbfbdf84ba5c1ea53002737))
+
 <a id="v-0-0-0-develop-861"></a>
 
 ## registry-platform — develop 0.0.0-develop.861 (2026-11-29)
@@ -1691,19 +1704,6 @@ _commit `eed91e1` · changes since 0.0.0-develop.606_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Rancher form: drop legacy and internal questions (ID types note, crypto backend, commons-services URLs, read mode, sanity plumbing), show_if for DB seed, AWE, audit and sanity, clearer labels and groups ([`eed91e1`](https://github.com/OpenG2P/registry-platform/commit/eed91e19c3d3fb426f1a443e673db3914e3ecece))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner API: every call is signed — /partner/ingest_data verifies the partner's detached JWS over the configured signature payload with its PM key (core ingest takes verify_signature + verifier; staff and file import pass False), verified audit actor; unsigned GET /partner/data_scopes off by default (data_scopes_public_get_enabled, chart value); sanity e2e reads the catalogue by signed POST; fix ingest JSON response datetime serialisation; tests ([`bf81a88`](https://github.com/OpenG2P/registry-platform/commit/bf81a88c56b37e21486259b07208f15c4056b08e))
-
-<a id="v-0-0-0-develop-606"></a>
-
-## registry-platform — develop 0.0.0-develop.606 (2026-10-07)
-
-_commit `cd8021f` · changes since 0.0.0-develop.605_
-<!-- build:0.0.0-develop.606 revision:cd8021fdbcc27be63f15c1f8559712bc3367d37e ts:1791335239 -->
-
-**Chart:** [openg2p-registry 0.0.0-develop.606](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.606.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Activity registers from configuration (step 1): per-register config file (meta_data/activity-config/&lt;mnemonic&gt;.json) for context fields, subject, UI hints, search fields and final aggregates; output record templates per format (DCI as one format, rendered after data-scope filtering, or_null/pick filters); JSON Logic plausibility rules (warn/block, latest activity per type, missing value = not applicable) with a built-in evaluator; code overrides win; tests ([`cd8021f`](https://github.com/OpenG2P/registry-platform/commit/cd8021fdbcc27be63f15c1f8559712bc3367d37e))
 
 ---
 
