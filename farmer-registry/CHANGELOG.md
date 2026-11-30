@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.2.2-rc.356`](#v-1-2-2-rc-356) | 2026-11-30 | release candidate |  |
 | [`0.0.0-develop.437`](#v-0-0-0-develop-437) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.298`](#v-0-0-0-develop-298) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.297`](#v-0-0-0-develop-297) | 2026-11-29 | develop |  |
@@ -423,6 +424,32 @@ _commit `7055a71` · first release_
 - Initial commit ([`6e3cf83`](https://github.com/OpenG2P/farmer-registry/commit/6e3cf838809c5522a8b0cda15b87f726683ec175))
 
 # Release candidates
+
+<a id="v-1-2-2-rc-356"></a>
+
+## farmer-registry 1.2.2-rc.356 — 2026-11-30
+
+_commit `040c552` · changes since 1.2.1_
+<!-- build:1.2.2-rc.356 revision:040c5525d9334510916eb39eed2533068390cfcb ts:1796037493 -->
+
+**Chart:** [openg2p-farmer-registry 1.2.2-rc.356](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-1.2.2-rc.356.tgz)
+
+### Summary
+
+- Data model enhancements: Updated farmer membership metadata with additional fields for cooperative and farmer cluster membership, and introduced new data models and templates for ODK integration.
+- Bug fixes: Resolved issues causing duplicate land records and household non-farming member records, corrected validation errors for household registration status, and fixed mandatory DOB/Estimated Age display in change requests.
+- Cleanup: Removed the obsolete `g2p_partners.sql` file containing partner API insert statements for connector-fed sources.
+- UI improvements: Addressed duplicate country options in the location section and removed the RID field from the intake form.
+
+### Changes
+
+- Updated farmer membership metadata to include additional fields for cooperative and farmer cluster membership. ([`5bf4884`](https://github.com/OpenG2P/farmer-registry/commit/5bf4884c3c79772fb9a96dc48c53223acb25a242))
+- [G2P-5953](https://openg2p.atlassian.net/browse/G2P-5953), [G2P-5961](https://openg2p.atlassian.net/browse/G2P-5961) Duplicate Land record is created with integer value and prevents further Land additions, Incorrect validation errors when changing Household Registration Status after selecting “Not Registered ([`16b1d24`](https://github.com/OpenG2P/farmer-registry/commit/16b1d24e29a42c6d7d87c21f513c48e9ef7fa883))
+- Remove g2p_partners.sql file, which contained partner API insert statements for connector-fed sources. ([`a366e1f`](https://github.com/OpenG2P/farmer-registry/commit/a366e1f20da9cab7eb227f2b2010fd812a16bf1e))
+- [G2P-5962](https://openg2p.atlassian.net/browse/G2P-5962) Duplicate records can be created in Household Non-Farming Members ([`08cc9f4`](https://github.com/OpenG2P/farmer-registry/commit/08cc9f46fde5774454e02671d78511aba44a50fd))
+- [G2P-5951](https://openg2p.atlassian.net/browse/G2P-5951) DOB/Estimated Age incorrectly shown as mandatory in Change Request ([`5f052c0`](https://github.com/OpenG2P/farmer-registry/commit/5f052c04479e4fc8ff76c76540ed4f71d229247c))
+- Add new data models and templates for ODK integration ([`e604cd1`](https://github.com/OpenG2P/farmer-registry/commit/e604cd17dfaf0f782b1a156cc54c72d868fe6499))
+- [G2P-5949](https://openg2p.atlassian.net/browse/G2P-5949), [G2P-5965](https://openg2p.atlassian.net/browse/G2P-5965) Duplicate Country Option Displayed in Location Section, RID field should be removed from the Intake Form ([`f091ab0`](https://github.com/OpenG2P/farmer-registry/commit/f091ab0aa10c0562e47597bb2158b58a691196f5))
 
 <a id="v-1-2-1-rc-347"></a>
 
