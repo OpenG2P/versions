@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.84`](#v-0-0-0-develop-84) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.82`](#v-0-0-0-develop-82) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.80`](#v-0-0-0-develop-80) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.78`](#v-0-0-0-develop-78) | 2026-11-26 | develop |  |
@@ -25,9 +26,27 @@ _Published automatically._
 | [`0.0.0-develop.46`](#v-0-0-0-develop-46) | 2026-10-10 | develop |  |
 | [`0.0.0-develop.43`](#v-0-0-0-develop-43) | 2026-10-09 | develop |  |
 | [`0.0.0-develop.42`](#v-0-0-0-develop-42) | 2026-10-09 | develop |  |
-| [`0.0.0-develop.39`](#v-0-0-0-develop-39) | 2026-10-09 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-84"></a>
+
+## agri-stack — develop 0.0.0-develop.84 (2026-12-01)
+
+_commit `72ba0d7` · changes since 0.0.0-develop.82_
+<!-- build:0.0.0-develop.84 revision:72ba0d7a332dbd173fc9b44df7fe970f54ab9b1a ts:1796109669 -->
+
+**Chart:** [openg2p-agri-composite 0.0.0-develop.84](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.84.tgz)
+
+### Summary
+
+- Feature enhancement: updated loan-profile consent template with plain-language descriptions for partner staff and farmers, and moved crop_year and season details to parameter descriptions.
+- API improvements: refined texts in the Partner Consent Portal within the Composite's API for better clarity and usability.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) loan-profile: plain-language description (shown to partner staff and the farmer as the consent template's description), crop_year and season details moved to the parameters; Partner Consent Portal in the Composite's API texts ([`72ba0d7`](https://github.com/OpenG2P/agri-stack/commit/72ba0d7a332dbd173fc9b44df7fe970f54ab9b1a))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) loan-profile: plain-language description (shown to partner staff and the farmer as the consent template's description); the crop_year and season details moved to the parameters' descriptions ([`ec9224f`](https://github.com/OpenG2P/agri-stack/commit/ec9224fd7ea155377ee4b78ddb3999871c98b9d5))
 
 <a id="v-0-0-0-develop-82"></a>
 
@@ -392,27 +411,6 @@ _commit `09a540f` · changes since 0.0.0-develop.39_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite review fixes — backend: call log only for signature-verified calls, batched writer, capped counts, indexed use-case name, maintenance loop (advisory-locked create + daily purge, retried), untraceable JSONPath rejected at load, exchange requested_scopes keep the full grant for undeclared sources, subject-less queries not sent, full pages flagged, single-flight catalogue fetch, tests; console: next 16.4.0 + audit fixes, safe login redirect, no login loop, error screens, nullable activity fields, total_capped; chart: service-name helpers, iam-register hook cleanup and keycloakInit gate, postgres-init wait image, no tag defaults in questions; agri-exchange: portal links from baseDomain ([`09a540f`](https://github.com/OpenG2P/agri-stack/commit/09a540f1c9221fe7e8cf8a473bd96c6e0985dc1c))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite API image: iam-core from its develop line (CI-pinned SHA) to match openg2p-fastapi-common develop — iam-core 1.4.x imports openg2p_fastapi_common.crypto, which develop moved to utils.crypto (API crashed at start with the console on) ([`3c3b0d1`](https://github.com/OpenG2P/agri-stack/commit/3c3b0d12cac63e197f50b718b18cb9d2d51a2ed7))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite chart: autoscaling off by default (1 replica) ([`e0092a4`](https://github.com/OpenG2P/agri-stack/commit/e0092a465f6f67a298645868963a327091a0d016))
-
-<a id="v-0-0-0-develop-39"></a>
-
-## agri-stack — develop 0.0.0-develop.39 (2026-10-09)
-
-_commit `2840c08` · changes since 0.0.0-develop.36_
-<!-- build:0.0.0-develop.39 revision:2840c08180ea41ae0fae113c23d8c00e3d773ddc ts:1791520418 -->
-
-**Chart:** [openg2p-agri-composite 0.0.0-develop.39](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.39.tgz)
-
-### Summary
-
-- Consolidation of scripts: Top-level scripts directory now includes e2e, partner test, partner kit, tests, and composite uninstall scripts, with a root .gitignore for their outputs.
-- **Major:** Composite uninstall script enhancements: now includes console coverage, dropping the database and role, deleting IAM application rows while retaining Secrets, and implementing a late-hook sweep and in-progress Helm guard.
-- Documentation updates: README now lists key directories (composite/, deploy/, scripts/) and clarifies the project name as "Agri Stack"; chart .helmignore prevents local overrides.yaml from being included in the package.
-
-### Changes
-
-- https://github.com/OpenG2P/agri-stack/actions/runs/37883991411 ([`2840c08`](https://github.com/OpenG2P/agri-stack/commit/2840c08180ea41ae0fae113c23d8c00e3d773ddc))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) scripts consolidated in top-level scripts/ (e2e, partner test, partner kit, tests, composite uninstall); root .gitignore for their outputs; README lists composite/, deploy/, scripts/ and says "Agri Stack"; chart .helmignore keeps the local overrides.yaml out of the package ([`d302be5`](https://github.com/OpenG2P/agri-stack/commit/d302be55c366ae6dc4734a3efe9dab9d685fcc23))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite: uninstall script covers the console — drops its DB and role, deletes its IAM application rows and kept Secrets, late-hook sweep and in-progress Helm guard (as the registry scripts); --keep-db / --keep-iam / --force ([`99bd006`](https://github.com/OpenG2P/agri-stack/commit/99bd006b008b851f65ed00b2d1140d4ed60b070b))
 
 ---
 
