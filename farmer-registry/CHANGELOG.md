@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.440`](#v-0-0-0-develop-440) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.438`](#v-0-0-0-develop-438) | 2026-11-30 | develop |  |
 | [`1.2.2-rc.356`](#v-1-2-2-rc-356) | 2026-11-30 | release candidate |  |
 | [`0.0.0-develop.437`](#v-0-0-0-develop-437) | 2026-11-30 | develop |  |
@@ -37,7 +38,6 @@ _Published automatically._
 | [`1.2.1-rc.190`](#v-1-2-1-rc-190) | 2026-10-14 | release candidate |  |
 | [`1.2.1-rc.188`](#v-1-2-1-rc-188) | 2026-10-14 | release candidate |  |
 | [`0.0.0-develop.276`](#v-0-0-0-develop-276) | 2026-10-08 | develop |  |
-| [`0.0.0-develop.275`](#v-0-0-0-develop-275) | 2026-10-08 | develop |  |
 | [`1.3.0`](#v-1-3-0) | 2026-08-06 | release |  |
 | [`1.2.0`](#v-1-2-0) | 2026-07-25 | release |  |
 
@@ -738,6 +738,27 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-440"></a>
+
+## farmer-registry — develop 0.0.0-develop.440 (2026-12-01)
+
+_commit `2d045b0` · changes since 0.0.0-develop.438_
+<!-- build:0.0.0-develop.440 revision:2d045b0a039cc7000f6fb1ec6ab03ce1868a275a ts:1796121079 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.440](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.440.tgz)
+
+### Summary
+
+- **Major:** Data model changes: farmers now store either a birth date or an estimated age, with an upgrade script to clear age if both are present; soil fertility classifications updated in Master Data codes, with migrations to convert existing records and forms.
+- Migration enhancements: three new migration scripts added for handling birth date and soil fertility updates, ensuring data integrity across stored lands and change requests.
+- Testing improvements: new test added for validating the birth date and estimated age logic, enhancing coverage for recent changes.
+- Docker updates: modifications made to three Docker-related files, likely improving the build or deployment process.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) [G2P-6000](https://openg2p.atlassian.net/browse/G2P-6000) A farmer has a birth date or an estimated age, not both: a save with both keeps the birth date (at save, before approval and on ingest); the sample loader writes the age only without a birth date; upgrade script clears the age where both are stored; tests ([`2d045b0`](https://github.com/OpenG2P/farmer-registry/commit/2d045b0a039cc7000f6fb1ec6ab03ce1868a275a))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) [G2P-5986](https://openg2p.atlassian.net/browse/G2P-5986) Soil fertility in Master Data codes (SF_HIGH, SF_MEDIUM, SF_LOW), as the form offers and the Crop Sown Registry stores; upgrade script converts stored lands, their history, open intake forms and change request payloads; sample data, generators and translations follow ([`cbcce38`](https://github.com/OpenG2P/farmer-registry/commit/cbcce38a4ab22062579a9f6fe23550bf0395ac2c))
+
 <a id="v-0-0-0-develop-438"></a>
 
 ## farmer-registry — develop 0.0.0-develop.438 (2026-11-30)
@@ -1119,25 +1140,6 @@ _commit `5babaca` · changes since 0.0.0-develop.275_
 ### Changes
 
 -  Bumped up RP version to 0.0.0-develop.613 ([`5babaca`](https://github.com/OpenG2P/farmer-registry/commit/5babaca7d513cf94a7cc6f366b19964f2c021913))
-
-<a id="v-0-0-0-develop-275"></a>
-
-## farmer-registry — develop 0.0.0-develop.275 (2026-10-08)
-
-_commit `0c43737` · changes since 0.0.0-develop.273_
-<!-- build:0.0.0-develop.275 revision:0c4373721aad868f3c39375ce138897a1ee2cc2a ts:1791424357 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.275](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.275.tgz)
-
-### Summary
-
-- **Major:** Updated RP version to 0.0.0-develop.613 and corrected uninstall script to enhance deployment reliability.
-- Helm configuration: Changed IAM registration to use `iamRegister.runAsHook: false`, eliminating warnings related to table overwrites.
-
-### Changes
-
-- Bumped up RP version to 0.0.0-develop.613.  Corrected uninstall script. ([`0c43737`](https://github.com/OpenG2P/farmer-registry/commit/0c4373721aad868f3c39375ce138897a1ee2cc2a))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: IAM registration via iamRegister.runAsHook: false instead of null annotations (removes the "cannot overwrite table with non table" warning) ([`952d06b`](https://github.com/OpenG2P/farmer-registry/commit/952d06b1feef2ee3e6ae50039f51a08184ed22f3))
 
 ---
 
