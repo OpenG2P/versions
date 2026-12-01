@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.99`](#v-0-0-0-develop-99) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.98`](#v-0-0-0-develop-98) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.96`](#v-0-0-0-develop-96) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.95`](#v-0-0-0-develop-95) | 2026-11-26 | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.76`](#v-0-0-0-develop-76) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.75`](#v-0-0-0-develop-75) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.74`](#v-0-0-0-develop-74) | 2026-10-13 | develop |  |
-| [`0.0.0-develop.72`](#v-0-0-0-develop-72) | 2026-10-12 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-09-04 | release |  |
 | [`1.0.3-rc.63`](#v-1-0-3-rc-63) | 2026-09-04 | release candidate |  |
 | [`1.0.2`](#v-1-0-2) | 2026-09-01 | release |  |
@@ -333,6 +333,19 @@ _No new commits since 0.0.0-develop.57._
 
 # Develop builds
 
+<a id="v-0-0-0-develop-99"></a>
+
+## consent-manager — develop 0.0.0-develop.99 (2026-12-01)
+
+_commit `7736e2a` · changes since 0.0.0-develop.98_
+<!-- build:0.0.0-develop.99 revision:7736e2ab008e9072e722ced40a3b040d06460ac1 ts:1796058114 -->
+
+**Chart:** [openg2p-consent-manager 0.0.0-develop.99](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.99.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Assisted confirmation: no install switch, offered wherever the national-ID login is on and the partner's policy allows it (validity and login age stay as chart settings, out of the Rancher form); Staff Portal tile icon 5 KB instead of 64 KB; tests ([`7736e2a`](https://github.com/OpenG2P/consent-manager/commit/7736e2ab008e9072e722ced40a3b040d06460ac1))
+
 <a id="v-0-0-0-develop-98"></a>
 
 ## consent-manager — develop 0.0.0-develop.98 (2026-11-30)
@@ -615,27 +628,6 @@ _commit `69cd69c` · changes since 0.0.0-develop.72_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart: the evidence bucket is created by the commons-base Garage init job (manual step only for older commons) ([`69cd69c`](https://github.com/OpenG2P/consent-manager/commit/69cd69cd47b5f8b02055fd89d03e241538c1eeaa))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) assisted consent: other subject identifiers (e.g. FARMER_ID) on requests and consents — required per deployment (partnerPortal.requiredSubjectIdentifiers), shown in the portal, staff page, consent and consent record; approver must confirm them in the registry (recorded in assurance); national-ID login demographics shown labelled with their source, never compared; tests ([`262e80c`](https://github.com/OpenG2P/consent-manager/commit/262e80c801186ede05d0473eb9f69e2cde5144d5))
-
-<a id="v-0-0-0-develop-72"></a>
-
-## consent-manager — develop 0.0.0-develop.72 (2026-10-12)
-
-_commit `ba467f4` · changes since 0.0.0-develop.69_
-<!-- build:0.0.0-develop.72 revision:ba467f419f7aa3b85108e8455357c012c56a97f9 ts:1791792357 -->
-
-**Chart:** [openg2p-consent-manager 0.0.0-develop.72](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.72.tgz)
-
-### Summary
-
-- National-ID login enhancement: implemented userinfo JWT validation against the registry's VC flow, including checks for aud and sub, with support for both published and unpublished signing keys.
-- User experience improvements: redesigned partner portal interface with a new layout featuring a black left pane, full logo, and an icon-based menu, utilizing lucide-react icons for better visual consistency.
-- Testing updates: added comprehensive tests to mirror eSignet's responses for national-ID login scenarios, ensuring robust validation of JWT handling and user authentication flows.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) national-ID login, checked against the registry's VC flow and the mock identity system: the userinfo JWT (identity system's key and own iss, aud = client, no exp) accepted as fetched over HTTPS with aud and sub checked; a callback that never finished reads as failed; tests mirror eSignet's answer ([`ba467f4`](https://github.com/OpenG2P/consent-manager/commit/ba467f419f7aa3b85108e8455357c012c56a97f9))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) national-ID login: a userinfo JWT signed with a key eSignet does not publish (the identity system's) is accepted as fetched over HTTPS with the access token (OIDC Core 5.3.2), with iss/aud/exp/sub still checked; signature checked when the key is published; tests ([`c612b99`](https://github.com/OpenG2P/consent-manager/commit/c612b9967cfe468a92eb7868e4f65e97d0b123b5))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) partner portal: OpenG2P shell as in the Master Data UI — black left pane with the full logo and "Partner Portal", menu with icons, user and sign-out at the bottom (top bar on phones); lucide-react icons ([`382dfdb`](https://github.com/OpenG2P/consent-manager/commit/382dfdb63e48e3ab376cee9ca636faf1b48d9ecb))
 
 ---
 
