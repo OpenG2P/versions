@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.5.0-rc.169`](#v-1-5-0-rc-169) | 2026-12-01 | release candidate |  |
 | [`0.0.0-develop.160`](#v-0-0-0-develop-160) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.159`](#v-0-0-0-develop-159) | 2026-11-27 | develop |  |
 | [`1.5.0-rc.158`](#v-1-5-0-rc-158) | 2026-11-20 | release candidate |  |
@@ -259,6 +260,36 @@ Compared with 1.3.0, this release turns IAM from an auth backend into an operabl
 - [G2P-5313](https://openg2p.atlassian.net/browse/G2P-5313) Improve unit test coverage for core IAM functionality ([`c762c7b`](https://github.com/OpenG2P/iam/commit/c762c7b741a5c9d19bbd30b6875daacbd5d88717))
 
 # Release candidates
+
+<a id="v-1-5-0-rc-169"></a>
+
+## iam 1.5.0-rc.169 — 2026-12-01
+
+_commit `b87d404` · changes since 1.5.0-rc.158_
+<!-- build:1.5.0-rc.169 revision:b87d404be35acdca4a745ca94fa9323adc373866 ts:1796102266 -->
+
+**Chart:** [openg2p-iam-service 1.5.0-rc.169](https://openg2p.github.io/openg2p-helm/openg2p-iam-service-1.5.0-rc.169.tgz)
+
+### Summary
+
+- **Major:** Enhanced IAM functionality with registry application support in data policies and middleware, improving application management and user experience.
+- Improved IAM user management with pagination, partner API enhancements, and soft delete functionality for applications, roles, and permissions.
+- Refactored IAM agent portal API configuration and import structure, streamlining agency management and restricting application and permission management in the staff UI.
+- Added comprehensive identity, auth, and user access tests, bolstering agency and admin management UI reliability.
+- Implemented IAM user provisioning through Celery, including updates to agency API and renamed access tables for better clarity.
+
+### Changes
+
+- Update IAM registration job to support new API URLs ([`0a711d7`](https://github.com/OpenG2P/iam/commit/0a711d7f0efe811647acc63ccf72e22fcbcbd931))
+- Add registry application support to data policies and middleware ([`838942f`](https://github.com/OpenG2P/iam/commit/838942f4a983d135ab9720c5356250f28a2ba2d4))
+-  Enhance application management with registry support ([`291487c`](https://github.com/OpenG2P/iam/commit/291487c964116cc7b5ceb5f7f65df38156f0aba7))
+- Refactor IAM agent portal API configuration and improve import structure in agent UI ([`5c92b4e`](https://github.com/OpenG2P/iam/commit/5c92b4e37e5b1d178c581fe192bab9e1567edf31))
+-  Restrict application and permission management in staff UI; enhance agency management ([`d09ce8b`](https://github.com/OpenG2P/iam/commit/d09ce8b41b619367f468ae55020423e1507f46b5))
+- Enhance IAM user management with pagination and partner API improvements ([`f2ce7f5`](https://github.com/OpenG2P/iam/commit/f2ce7f53722c631c52475f7d4acfaf461f4a6663))
+- Implement soft delete functionality for applications, roles, permissions, and data policies; update user and agency role management logic ([`08fd369`](https://github.com/OpenG2P/iam/commit/08fd369440f5a72af1c886dd533f6636f3245eca))
+- Enhance application management with agent support, status labels, improved data policy UX, and toast notifications ([`8d294e8`](https://github.com/OpenG2P/iam/commit/8d294e814922ddc68946dba8e9f1460954986fc0))
+- Add identity, auth, and user access tests with agency and admin management UI ([`e7cf65d`](https://github.com/OpenG2P/iam/commit/e7cf65d834ab6f709e6d7a5d6593cc9a7cbc3dd6))
+- [G2P-5963](https://openg2p.atlassian.net/browse/G2P-5963) IAM user provisioning through Celery, with agency API and renamed access tables ([`0e06a0e`](https://github.com/OpenG2P/iam/commit/0e06a0e4e0ae4fd2f85f5c9b4ff2adbcdab53a2f))
 
 <a id="v-1-5-0-rc-158"></a>
 
