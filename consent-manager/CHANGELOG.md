@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.101`](#v-0-0-0-develop-101) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.99`](#v-0-0-0-develop-99) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.98`](#v-0-0-0-develop-98) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.96`](#v-0-0-0-develop-96) | 2026-11-27 | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.77`](#v-0-0-0-develop-77) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.76`](#v-0-0-0-develop-76) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.75`](#v-0-0-0-develop-75) | 2026-10-13 | develop |  |
-| [`0.0.0-develop.74`](#v-0-0-0-develop-74) | 2026-10-13 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-09-04 | release |  |
 | [`1.0.3-rc.63`](#v-1-0-3-rc-63) | 2026-09-04 | release candidate |  |
 | [`1.0.2`](#v-1-0-2) | 2026-09-01 | release |  |
@@ -333,6 +333,25 @@ _No new commits since 0.0.0-develop.57._
 
 # Develop builds
 
+<a id="v-0-0-0-develop-101"></a>
+
+## consent-manager — develop 0.0.0-develop.101 (2026-12-01)
+
+_commit `a1bda1f` · changes since 0.0.0-develop.99_
+<!-- build:0.0.0-develop.101 revision:a1bda1fc0f4a23d8d5b765e41957dcf25dc46dda ts:1796109270 -->
+
+**Chart:** [openg2p-consent-manager 0.0.0-develop.101](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.101.tgz)
+
+### Summary
+
+- Feature enhancement: introduction of the Partner Consent Portal, including required fields for subject IDs, purpose, consent template, data, document type, and an "I agree" checkbox, with accessibility improvements through aria-required attributes.
+- User interface improvements: consistent marking of required fields across forms with a red asterisk and explanatory notes for better user guidance.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner Consent Portal (was "partner portal") in the portal, Rancher form, OpenAPI tag and texts; identifiers unchanged. Required fields marked with a red * (subject IDs, purpose or consent template, data, document and kind, the "I agree" tick), "* Required" note on the forms, aria-required on the controls ([`a1bda1f`](https://github.com/OpenG2P/consent-manager/commit/a1bda1fc0f4a23d8d5b765e41957dcf25dc46dda))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner portal: required fields marked with a red * (subject IDs, purpose or consent template, data, document and kind, the "I agree" tick), "* Required" note on the forms, aria-required on the controls ([`4c0fa6f`](https://github.com/OpenG2P/consent-manager/commit/4c0fa6fa13d5300eea4c3aa9342485bd534b5ded))
+
 <a id="v-0-0-0-develop-99"></a>
 
 ## consent-manager — develop 0.0.0-develop.99 (2026-12-01)
@@ -607,27 +626,6 @@ _commit `f48f34e` · changes since 0.0.0-develop.74_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart: .p12 password read from the key's Secret unless set separately; required subject identifiers accept a comma-separated string (Rancher); form fields for the national-ID login and required identifiers; partner portal form text points to setup-partner-realm.sh ([`f48f34e`](https://github.com/OpenG2P/consent-manager/commit/f48f34e257190967444ea66be6a281ce0a32dcef))
-
-<a id="v-0-0-0-develop-74"></a>
-
-## consent-manager — develop 0.0.0-develop.74 (2026-10-13)
-
-_commit `69cd69c` · changes since 0.0.0-develop.72_
-<!-- build:0.0.0-develop.74 revision:69cd69cd47b5f8b02055fd89d03e241538c1eeaa ts:1791856194 -->
-
-**Chart:** [openg2p-consent-manager 0.0.0-develop.74](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.74.tgz)
-
-### Summary
-
-- **Major:** Assisted consent feature enhancement: support for additional subject identifiers (e.g., FARMER_ID) in requests and consents, with visibility in the portal and staff page, and mandatory confirmation by approvers in the registry.
-- Evidence bucket creation streamlined through the commons-base Garage init job, reducing manual steps for older commons versions.
-- National-ID login demographics are now displayed with clear source labels, ensuring no comparisons are made between identifiers.
-- Comprehensive testing implemented for the new consent features to ensure reliability and compliance.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart: the evidence bucket is created by the commons-base Garage init job (manual step only for older commons) ([`69cd69c`](https://github.com/OpenG2P/consent-manager/commit/69cd69cd47b5f8b02055fd89d03e241538c1eeaa))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) assisted consent: other subject identifiers (e.g. FARMER_ID) on requests and consents — required per deployment (partnerPortal.requiredSubjectIdentifiers), shown in the portal, staff page, consent and consent record; approver must confirm them in the registry (recorded in assurance); national-ID login demographics shown labelled with their source, never compared; tests ([`262e80c`](https://github.com/OpenG2P/consent-manager/commit/262e80c801186ede05d0473eb9f69e2cde5144d5))
 
 ---
 
