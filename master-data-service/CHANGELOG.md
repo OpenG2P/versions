@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.132`](#v-0-0-0-develop-132) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.131`](#v-0-0-0-develop-131) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.130`](#v-0-0-0-develop-130) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.129`](#v-0-0-0-develop-129) | 2026-11-27 | develop |  |
@@ -31,7 +32,6 @@ _Published automatically._
 | [`1.1.4-rc.104`](#v-1-1-4-rc-104) | 2026-10-05 | release candidate |  |
 | [`0.0.0-develop.107`](#v-0-0-0-develop-107) | 2026-10-05 | develop |  |
 | [`0.0.0-develop.105`](#v-0-0-0-develop-105) | 2026-10-03 | develop |  |
-| [`0.0.0-develop.103`](#v-0-0-0-develop-103) | 2026-10-03 | develop |  |
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
 | [`1.1.4-rc.100`](#v-1-1-4-rc-100) | 2026-09-30 | release candidate |  |
 | [`1.1.3`](#v-1-1-3) | 2026-09-04 | release |  |
@@ -660,6 +660,19 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-132"></a>
+
+## master-data-service — develop 0.0.0-develop.132 (2026-12-01)
+
+_commit `203e538` · changes since 0.0.0-develop.131_
+<!-- build:0.0.0-develop.132 revision:203e5383fd9ad4ddbf6c1bf24872877bcd7048db ts:1796113299 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.132](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.132.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Hostnames as the registries: console master-data (was master-data-ui), staff API master-data-staff-api (was master-data), public catalogue master-data-public-api (was catalogue); the Staff Portal tile and Keycloak redirect point at the console ([`203e538`](https://github.com/OpenG2P/master-data-service/commit/203e5383fd9ad4ddbf6c1bf24872877bcd7048db))
+
 <a id="v-0-0-0-develop-131"></a>
 
 ## master-data-service — develop 0.0.0-develop.131 (2026-11-30)
@@ -947,19 +960,6 @@ _commit `1dc0ac1` · changes since 0.0.0-develop.103_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Samples endpoints marked for testing and demos only ([`1dc0ac1`](https://github.com/OpenG2P/master-data-service/commit/1dc0ac169455170c49473223353193b26f96641c))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) /samples/get_individuals and /samples/get_households for registries' sample loaders, with tests ([`6479e53`](https://github.com/OpenG2P/master-data-service/commit/6479e5384e8b971d3e85c912eb2747499ae8961d))
-
-<a id="v-0-0-0-develop-103"></a>
-
-## master-data-service — develop 0.0.0-develop.103 (2026-10-03)
-
-_commit `b198ada` · changes since 0.0.0-develop.102_
-<!-- build:0.0.0-develop.103 revision:b198ada899868ea63a26773261ed4d257baecfae ts:1790989624 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.103](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.103.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) MDS as catalogue: versioned lists and geography (drafts, DB-enforced immutable published versions, never-reused numbers), approval by permission or AWE, geography change events and crosswalk, versioned MinIO boundaries, releases, typed attributes and i18n, change-log outbox to Audit Manager and WebSub, catalogue-aware pack loader, display names, UI extended (versions, drafts, approvals, diff, geography changes, releases, recent changes), tests ([`b198ada`](https://github.com/OpenG2P/master-data-service/commit/b198ada899868ea63a26773261ed4d257baecfae))
 
 ---
 
