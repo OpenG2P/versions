@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.352`](#v-0-0-0-develop-352) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.351`](#v-0-0-0-develop-351) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.350`](#v-0-0-0-develop-350) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.349`](#v-0-0-0-develop-349) | 2026-11-30 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`0.0.0-develop.327`](#v-0-0-0-develop-327) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.325`](#v-0-0-0-develop-325) | 2026-10-20 | develop |  |
 | [`0.0.0-develop.324`](#v-0-0-0-develop-324) | 2026-10-20 | develop |  |
-| [`0.0.0-develop.323`](#v-0-0-0-develop-323) | 2026-10-19 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,19 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-352"></a>
+
+## commons — develop 0.0.0-develop.352 (2026-12-01)
+
+_commit `1f2a0a2` · changes since 0.0.0-develop.351_
+<!-- build:0.0.0-develop.352 revision:1f2a0a24b1e4251e26cd396bb74d00c4d442939f ts:1796113912 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.352](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.352.tgz) · [openg2p-commons-services 0.0.0-develop.352](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.352.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: master-data develop.132, audit-manager develop.26, partner-management develop.45, consent-manager develop.102; hostnames as the registries: master-data (console), master-data-staff-api, master-data-public-api, partner-management-staff-api, consent-manager-partner-api, audit-manager-api ([`1f2a0a2`](https://github.com/OpenG2P/commons/commit/1f2a0a24b1e4251e26cd396bb74d00c4d442939f))
+
 <a id="v-0-0-0-develop-351"></a>
 
 ## commons — develop 0.0.0-develop.351 (2026-12-01)
@@ -1018,30 +1031,6 @@ _commit `1fcbe3e` · changes since 0.0.0-develop.323_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: eSignet, mock identity system and Artifactory in their own "National ID login (eSignet)" group, each saying who needs it; CM national-ID login and Inji Certify point to it ([`1fcbe3e`](https://github.com/OpenG2P/commons/commit/1fcbe3ebced7cea9306f6a8fc887681796900338))
-
-<a id="v-0-0-0-develop-323"></a>
-
-## commons — develop 0.0.0-develop.323 (2026-10-19)
-
-_commit `7483cd3` · changes since 0.0.0-develop.318_
-<!-- build:0.0.0-develop.323 revision:7483cd3c6e5b962e0b01b697a9e12458971e3a3b ts:1792408154 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.323](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.323.tgz) · [openg2p-commons-services 0.0.0-develop.323](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.323.tgz)
-
-### Summary
-
-- Updates to MDS: version bump and enhancements to country pack references in commons-services.
-- Consent Manager improvements: standardized terminology with "Composite" capitalized and generic descriptions for data exchange roles.
-- Websub URL integration added to enhance service connectivity.
-- Minor adjustments in commons-services forms to provide neutral examples for signing keys.
-
-### Changes
-
-- Bumped up MDS. ([`7483cd3`](https://github.com/OpenG2P/commons/commit/7483cd3c6e5b962e0b01b697a9e12458971e3a3b))
-- Websub URL. ([`45f653d`](https://github.com/OpenG2P/commons/commit/45f653dddbc1f7d022c3d26a9b0f31112310b001))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services: values comment points to MDS Country Packs ([`7541c0b`](https://github.com/OpenG2P/commons/commit/7541c0ba03226ddf2398be4fb218cf327b7eb280))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services: CM chart 0.0.0-develop.81 (Base Domain for every CM hostname); "Composite" capitalised in Consent Manager descriptions ([`d0af8ca`](https://github.com/OpenG2P/commons/commit/d0af8cad943b243774356e7d5f71b5d1391225a6))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: Exchange Role and portal descriptions generic to any data exchange (e.g. Agri Stack); neutral signing-key examples ([`cfc234b`](https://github.com/OpenG2P/commons/commit/cfc234bdb26d7e14727ae2e81cf816aaab4864cc))
 
 ---
 
