@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.26`](#v-0-0-0-develop-26) | 2026-12-01 | develop |  |
 | [`1.2.0`](#v-1-2-0) | 2026-09-01 | release |  |
 | [`1.2.0-rc.26`](#v-1-2-0-rc-26) | 2026-09-01 | release candidate |  |
 | [`1.2.0-rc.25`](#v-1-2-0-rc-25) | 2026-09-01 | release candidate |  |
@@ -130,6 +131,19 @@ _commit `36dbf77` · changes since 0.0.0-develop.25_
 _No new commits since 0.0.0-develop.25._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-26"></a>
+
+## audit-manager — develop 0.0.0-develop.26 (2026-12-01)
+
+_commit `d29cb6e` · changes since 0.0.0-develop.25_
+<!-- build:0.0.0-develop.26 revision:d29cb6e4872aec7a388c92e00710fd3f37d2fd6a ts:1796113299 -->
+
+**Chart:** [openg2p-audit-manager 0.0.0-develop.26](https://openg2p.github.io/openg2p-helm/openg2p-audit-manager-0.0.0-develop.26.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Hostname audit-manager-api.&lt;namespace&gt; (was auditmanager.trial, fixed) ([`d29cb6e`](https://github.com/OpenG2P/audit-manager/commit/d29cb6e4872aec7a388c92e00710fd3f37d2fd6a))
 
 <a id="v-0-0-0-develop-25"></a>
 
