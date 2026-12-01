@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.864`](#v-0-0-0-develop-864) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.863`](#v-0-0-0-develop-863) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.862`](#v-0-0-0-develop-862) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.861`](#v-0-0-0-develop-861) | 2026-11-29 | develop |  |
@@ -37,7 +38,6 @@ _Published automatically._
 | [`0.0.0-develop.621`](#v-0-0-0-develop-621) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.615`](#v-0-0-0-develop-615) | 2026-10-12 | develop |  |
 | [`0.0.0-develop.613`](#v-0-0-0-develop-613) | 2026-10-08 | develop |  |
-| [`0.0.0-develop.611`](#v-0-0-0-develop-611) | 2026-10-07 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-09-07 | release |  |
 | [`1.2.1-rc.462`](#v-1-2-1-rc-462) | 2026-09-04 | release candidate |  |
 | [`1.2.1-rc.447`](#v-1-2-1-rc-447) | 2026-09-04 | release candidate |  |
@@ -1186,6 +1186,19 @@ _commit `9b41f96` · changes since v1.0.0_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-864"></a>
+
+## registry-platform — develop 0.0.0-develop.864 (2026-12-01)
+
+_commit `7ceb2cb` · changes since 0.0.0-develop.863_
+<!-- build:0.0.0-develop.864 revision:7ceb2cb032b154fc6c6de006b12b5d090db08e2a ts:1796113299 -->
+
+**Chart:** [openg2p-registry 0.0.0-develop.864](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.864.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff UI .env.example: Master Data staff API at master-data-staff-api ([`7ceb2cb`](https://github.com/OpenG2P/registry-platform/commit/7ceb2cb032b154fc6c6de006b12b5d090db08e2a))
+
 <a id="v-0-0-0-develop-863"></a>
 
 ## registry-platform — develop 0.0.0-develop.863 (2026-11-30)
@@ -1677,25 +1690,6 @@ _commit `ab75a67` · changes since 0.0.0-develop.611_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Rancher form: pinned catalogue release description says datasets, not code lists ([`ab75a67`](https://github.com/OpenG2P/registry-platform/commit/ab75a67813883b2d5e7006fa146f0bf39cca9cf7))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: iamRegister.runAsHook (default true); false renders the IAM registration Job and payload ConfigMap as regular resources (a parent chart's null cannot clear the hook annotations) ([`8869756`](https://github.com/OpenG2P/registry-platform/commit/886975659b3f5f25d06a4349bba4f42c0c6f97a1))
-
-<a id="v-0-0-0-develop-611"></a>
-
-## registry-platform — develop 0.0.0-develop.611 (2026-10-07)
-
-_commit `9911db5` · changes since 0.0.0-develop.608_
-<!-- build:0.0.0-develop.611 revision:9911db5b634b80b83987cdff15ba7ea946bbf2b3 ts:1791354416 -->
-
-**Chart:** [openg2p-registry 0.0.0-develop.611](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.611.tgz)
-
-### Summary
-
-- Dependency updates: synchronized `staff-ui` to version 1.1.9-dev.10 and made changes to `package-lock.json` and `package.json` for both `staff-ui` and `ui-widgets`.
-- Testing enhancements: added tests for the partner API's data-scope consent time handling, prioritizing the `consent_issued_at` claim.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) partner-api: data-scope consent time prefers the consent_issued_at claim (exchange consent receipts), then iat, then issued_at; test ([`b50bece`](https://github.com/OpenG2P/registry-platform/commit/b50bece98fc97ed87364fd34efa8a995971966a9))
-- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.10 [skip ci] ([`168412e`](https://github.com/OpenG2P/registry-platform/commit/168412eb7e08f8c7d65e0b4f41fad8d515627461))
 
 ---
 
