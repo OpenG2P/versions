@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.350`](#v-0-0-0-develop-350) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.349`](#v-0-0-0-develop-349) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.347`](#v-0-0-0-develop-347) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.346`](#v-0-0-0-develop-346) | 2026-11-30 | develop |  |
@@ -33,7 +34,6 @@ _Published automatically._
 | [`0.0.0-develop.323`](#v-0-0-0-develop-323) | 2026-10-19 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`0.0.0-develop.318`](#v-0-0-0-develop-318) | 2026-10-13 | develop |  |
-| [`0.0.0-develop.316`](#v-0-0-0-develop-316) | 2026-10-13 | develop |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
 | [`2.3.4-rc.243`](#v-2-3-4-rc-243) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,19 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-350"></a>
+
+## commons — develop 0.0.0-develop.350 (2026-12-01)
+
+_commit `8476d68` · changes since 0.0.0-develop.349_
+<!-- build:0.0.0-develop.350 revision:8476d6868ab7e2693d8a57eb9c1b321e831af719 ts:1796083934 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.350](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.350.tgz) · [openg2p-commons-services 0.0.0-develop.350](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.350.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: master-data develop.131, awe develop.105, partner-management develop.43, consent-manager develop.99 (small tile icons: the chart fits Rancher's 1 MiB limit again; no assisted-confirmation switch); Allow Assisted Confirmation removed from the form ([`8476d68`](https://github.com/OpenG2P/commons/commit/8476d6868ab7e2693d8a57eb9c1b321e831af719))
+
 <a id="v-0-0-0-develop-349"></a>
 
 ## commons — develop 0.0.0-develop.349 (2026-11-30)
@@ -1036,25 +1049,6 @@ _commit `1a885ef` · changes since 0.0.0-develop.316_
 
 - Bumped up CM. ([`1a885ef`](https://github.com/OpenG2P/commons/commit/1a885efe1311308a9dd1d2968293e33fde26c667))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: Agri Stack Exchange Role replaces the consent-token switch and fields (defaults work with the Agri Stack test scripts); portal fields say what the exchange role defaults to ([`3189f03`](https://github.com/OpenG2P/commons/commit/3189f0341e901883663a472e7d605f6e61c2f0ce))
-
-<a id="v-0-0-0-develop-316"></a>
-
-## commons — develop 0.0.0-develop.316 (2026-10-13)
-
-_commit `8cedfd8` · changes since 0.0.0-develop.314_
-<!-- build:0.0.0-develop.316 revision:8cedfd8b7acd63f4b364f5fa07dd7002ede33257 ts:1791880574 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.316](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.316.tgz) · [openg2p-commons-services 0.0.0-develop.316](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.316.tgz)
-
-### Summary
-
-- Consent Manager updates: renamed exchange fields to "consent tokens" for clarity while maintaining existing setting names.
-- Dependency management: updated commons version to the latest release for improved functionality and performance.
-
-### Changes
-
-- CM bumped up. ([`8cedfd8`](https://github.com/OpenG2P/commons/commit/8cedfd8b7acd63f4b364f5fa07dd7002ede33257))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: Consent Manager exchange fields labelled "consent tokens" (setting names unchanged) ([`6a6d513`](https://github.com/OpenG2P/commons/commit/6a6d513149823f3ef8b8c4fac70188ed5408ba36))
 
 ---
 
