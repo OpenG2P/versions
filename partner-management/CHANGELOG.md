@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.45`](#v-0-0-0-develop-45) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.44`](#v-0-0-0-develop-44) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.43`](#v-0-0-0-develop-43) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.42`](#v-0-0-0-develop-42) | 2026-11-30 | develop |  |
@@ -285,6 +286,19 @@ _commit `bb96ff2` · changes since 0.0.0-develop.24_
 _No new commits since 0.0.0-develop.24._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-45"></a>
+
+## partner-management — develop 0.0.0-develop.45 (2026-12-01)
+
+_commit `577d1c7` · changes since 0.0.0-develop.44_
+<!-- build:0.0.0-develop.45 revision:577d1c7fe5602a8bc9ca3530b9cb1536e134bcf1 ts:1796113299 -->
+
+**Chart:** [partner-management 0.0.0-develop.45](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.45.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff API hostname partner-management-staff-api (was partner-management-staff-portal-api) ([`577d1c7`](https://github.com/OpenG2P/partner-management/commit/577d1c7fe5602a8bc9ca3530b9cb1536e134bcf1))
 
 <a id="v-0-0-0-develop-44"></a>
 
