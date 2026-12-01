@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.102`](#v-0-0-0-develop-102) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.101`](#v-0-0-0-develop-101) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.99`](#v-0-0-0-develop-99) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.98`](#v-0-0-0-develop-98) | 2026-11-30 | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.80`](#v-0-0-0-develop-80) | 2026-10-14 | develop |  |
 | [`0.0.0-develop.77`](#v-0-0-0-develop-77) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.76`](#v-0-0-0-develop-76) | 2026-10-13 | develop |  |
-| [`0.0.0-develop.75`](#v-0-0-0-develop-75) | 2026-10-13 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-09-04 | release |  |
 | [`1.0.3-rc.63`](#v-1-0-3-rc-63) | 2026-09-04 | release candidate |  |
 | [`1.0.2`](#v-1-0-2) | 2026-09-01 | release |  |
@@ -333,6 +333,19 @@ _No new commits since 0.0.0-develop.57._
 
 # Develop builds
 
+<a id="v-0-0-0-develop-102"></a>
+
+## consent-manager — develop 0.0.0-develop.102 (2026-12-01)
+
+_commit `765345f` · changes since 0.0.0-develop.101_
+<!-- build:0.0.0-develop.102 revision:765345f136fca6935c2364513aad8c52e0400b2e ts:1796113299 -->
+
+**Chart:** [openg2p-consent-manager 0.0.0-develop.102](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.102.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner API hostname consent-manager-partner-api (was consent-manager-partner); departments' default Exchange JWKS URL follows ([`765345f`](https://github.com/OpenG2P/consent-manager/commit/765345f136fca6935c2364513aad8c52e0400b2e))
+
 <a id="v-0-0-0-develop-101"></a>
 
 ## consent-manager — develop 0.0.0-develop.101 (2026-12-01)
@@ -613,19 +626,6 @@ _commit `b69fa58` · changes since 0.0.0-develop.75_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) "consent token" for the exchange's per-query, per-registry token in form labels, chart comments, docstrings and OpenAPI descriptions (API fields, settings and messages unchanged; the consent receipt document keeps its name) ([`b69fa58`](https://github.com/OpenG2P/consent-manager/commit/b69fa58309748855cbe02a41b55be082a8509caf))
-
-<a id="v-0-0-0-develop-75"></a>
-
-## consent-manager — develop 0.0.0-develop.75 (2026-10-13)
-
-_commit `f48f34e` · changes since 0.0.0-develop.74_
-<!-- build:0.0.0-develop.75 revision:f48f34e257190967444ea66be6a281ce0a32dcef ts:1791873879 -->
-
-**Chart:** [openg2p-consent-manager 0.0.0-develop.75](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.75.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart: .p12 password read from the key's Secret unless set separately; required subject identifiers accept a comma-separated string (Rancher); form fields for the national-ID login and required identifiers; partner portal form text points to setup-partner-realm.sh ([`f48f34e`](https://github.com/OpenG2P/consent-manager/commit/f48f34e257190967444ea66be6a281ce0a32dcef))
 
 ---
 
