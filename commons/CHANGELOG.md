@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.351`](#v-0-0-0-develop-351) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.350`](#v-0-0-0-develop-350) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.349`](#v-0-0-0-develop-349) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.347`](#v-0-0-0-develop-347) | 2026-11-30 | develop |  |
@@ -33,7 +34,6 @@ _Published automatically._
 | [`0.0.0-develop.324`](#v-0-0-0-develop-324) | 2026-10-20 | develop |  |
 | [`0.0.0-develop.323`](#v-0-0-0-develop-323) | 2026-10-19 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
-| [`0.0.0-develop.318`](#v-0-0-0-develop-318) | 2026-10-13 | develop |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
 | [`2.3.4-rc.243`](#v-2-3-4-rc-243) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,19 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-351"></a>
+
+## commons — develop 0.0.0-develop.351 (2026-12-01)
+
+_commit `031d2be` · changes since 0.0.0-develop.350_
+<!-- build:0.0.0-develop.351 revision:031d2bef46afd4e640c0a12ca9f1e78dac84fbb3 ts:1796109927 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.351](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.351.tgz) · [openg2p-commons-services 0.0.0-develop.351](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.351.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: consent-manager develop.101, partner-management develop.44 (Partner Consent Portal, required-field marks); form: Partner Consent Portal?. Commons Base: Keycloak image 24.0.5-debian-12-r1-g2p4 (login label "Username or email", Partner Consent Portal title) ([`031d2be`](https://github.com/OpenG2P/commons/commit/031d2bef46afd4e640c0a12ca9f1e78dac84fbb3))
+
 <a id="v-0-0-0-develop-350"></a>
 
 ## commons — develop 0.0.0-develop.350 (2026-12-01)
@@ -1029,26 +1042,6 @@ _commit `7483cd3` · changes since 0.0.0-develop.318_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services: values comment points to MDS Country Packs ([`7541c0b`](https://github.com/OpenG2P/commons/commit/7541c0ba03226ddf2398be4fb218cf327b7eb280))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services: CM chart 0.0.0-develop.81 (Base Domain for every CM hostname); "Composite" capitalised in Consent Manager descriptions ([`d0af8ca`](https://github.com/OpenG2P/commons/commit/d0af8cad943b243774356e7d5f71b5d1391225a6))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: Exchange Role and portal descriptions generic to any data exchange (e.g. Agri Stack); neutral signing-key examples ([`cfc234b`](https://github.com/OpenG2P/commons/commit/cfc234bdb26d7e14727ae2e81cf816aaab4864cc))
-
-<a id="v-0-0-0-develop-318"></a>
-
-## commons — develop 0.0.0-develop.318 (2026-10-13)
-
-_commit `1a885ef` · changes since 0.0.0-develop.316_
-<!-- build:0.0.0-develop.318 revision:1a885efe1311308a9dd1d2968293e33fde26c667 ts:1791910527 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.318](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.318.tgz) · [openg2p-commons-services 0.0.0-develop.318](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.318.tgz)
-
-### Summary
-
-- **Major:** Replaced consent-token switch and fields in the commons-services form with Agri Stack Exchange Role, ensuring compatibility with Agri Stack test scripts.
-- Updated CM to the latest version for improved functionality.
-- Enhanced portal fields to clearly indicate default values for the exchange role.
-
-### Changes
-
-- Bumped up CM. ([`1a885ef`](https://github.com/OpenG2P/commons/commit/1a885efe1311308a9dd1d2968293e33fde26c667))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: Agri Stack Exchange Role replaces the consent-token switch and fields (defaults work with the Agri Stack test scripts); portal fields say what the exchange role defaults to ([`3189f03`](https://github.com/OpenG2P/commons/commit/3189f0341e901883663a472e7d605f6e61c2f0ce))
 
 ---
 
