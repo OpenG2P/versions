@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.2.3-rc.726`](#v-1-2-3-rc-726) | 2026-12-02 | release candidate |  |
 | [`0.0.0-develop.864`](#v-0-0-0-develop-864) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.863`](#v-0-0-0-develop-863) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.862`](#v-0-0-0-develop-862) | 2026-11-30 | develop |  |
@@ -636,6 +637,27 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-2-3-rc-726"></a>
+
+## registry-platform 1.2.3-rc.726 — 2026-12-02
+
+_commit `d6bd50a` · changes since 1.2.3-rc.722_
+<!-- build:1.2.3-rc.726 revision:d6bd50a4695b8cf53d20cbbdb9584e039b0f24cf ts:1796235501 -->
+
+**Chart:** [openg2p-registry 1.2.3-rc.726](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.2.3-rc.726.tgz)
+
+### Summary
+
+- History tracking enhancements: exposed header audit fields in version records, emitted history for unmapped UI sections, and mapped history rows to every register tab.
+- Testing improvements: added new tests for the G2P intake own register history functionality, ensuring better coverage and reliability. 
+- Codebase updates: made structural changes across 7 files with a net increase of 430 lines of code, including the addition of two new files for service and test implementations.
+
+### Changes
+
+- [G2P-5977](https://openg2p.atlassian.net/browse/G2P-5977) fix(history): expose header audit fields in version records ([`2fdfded`](https://github.com/OpenG2P/registry-platform/commit/2fdfded8409a827ca4b051c2206fec048ae43ee2))
+- [G2P-5977](https://openg2p.atlassian.net/browse/G2P-5977) fix(history): emit history for unmapped UI sections ([`d9f3a26`](https://github.com/OpenG2P/registry-platform/commit/d9f3a26d38eda9e9db957b267ce60c9a798820f8))
+- [G2P-5971](https://openg2p.atlassian.net/browse/G2P-5971) fix(intake): map history rows to every register tab ([`b5b4700`](https://github.com/OpenG2P/registry-platform/commit/b5b47005c8d2d79d9f517454fcc64a7a3cc59500))
 
 <a id="v-1-2-3-rc-722"></a>
 
