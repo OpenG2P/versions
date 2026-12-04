@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.2.3-rc.728`](#v-1-2-3-rc-728) | 2026-12-04 | release candidate |  |
 | [`1.2.3-rc.726`](#v-1-2-3-rc-726) | 2026-12-02 | release candidate |  |
 | [`0.0.0-develop.864`](#v-0-0-0-develop-864) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.863`](#v-0-0-0-develop-863) | 2026-11-30 | develop |  |
@@ -637,6 +638,19 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-2-3-rc-728"></a>
+
+## registry-platform 1.2.3-rc.728 — 2026-12-04
+
+_commit `83d8c02` · changes since 1.2.3-rc.726_
+<!-- build:1.2.3-rc.728 revision:83d8c027f5ad410e406684c7fc6bd0f7fb808fdb ts:1796375405 -->
+
+**Chart:** [openg2p-registry 1.2.3-rc.728](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.2.3-rc.728.tgz)
+
+### Changes
+
+- [G2P-6007](https://openg2p.atlassian.net/browse/G2P-6007) Fix(garage): normalize endpoint handling and update documentation for clarity ([`5a99402`](https://github.com/OpenG2P/registry-platform/commit/5a99402ca235810214784c770e3cad0b6d418ab6))
 
 <a id="v-1-2-3-rc-726"></a>
 
