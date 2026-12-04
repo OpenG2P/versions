@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.2.1-rc.348`](#v-1-2-1-rc-348) | 2026-12-04 | release candidate |  |
 | [`1.2.1-rc.346`](#v-1-2-1-rc-346) | 2026-11-27 | release candidate |  |
 | [`1.2.1-rc.343`](#v-1-2-1-rc-343) | 2026-11-05 | release candidate |  |
 | [`1.2.1-rc.342`](#v-1-2-1-rc-342) | 2026-11-05 | release candidate |  |
@@ -15,7 +16,6 @@ _Published automatically._
 | [`1.2.1-rc.334`](#v-1-2-1-rc-334) | 2026-10-07 | release candidate |  |
 | [`1.2.1-rc.332`](#v-1-2-1-rc-332) | 2026-10-07 | release candidate |  |
 | [`1.2.1-rc.329`](#v-1-2-1-rc-329) | 2026-09-25 | release candidate |  |
-| [`1.2.1-rc.327`](#v-1-2-1-rc-327) | 2026-09-25 | release candidate |  |
 | [`1.2.0`](#v-1-2-0) | 2026-09-04 | release |  |
 | [`1.2.0-rc.304`](#v-1-2-0-rc-304) | 2026-09-03 | release candidate |  |
 | [`1.2.0-rc.303`](#v-1-2-0-rc-303) | 2026-09-03 | release candidate |  |
@@ -161,6 +161,19 @@ _AI summary unavailable — re-run the workflow with `changelog_regenerate=1.2.0
 
 # Release candidates
 
+<a id="v-1-2-1-rc-348"></a>
+
+## mowsa-nsr 1.2.1-rc.348 — 2026-12-04
+
+_commit `d85235f` · changes since 1.2.1-rc.346_
+<!-- build:1.2.1-rc.348 revision:d85235fe82cbb30454483eb0e672f7ae19036e5d ts:1796376618 -->
+
+**Chart:** [mowsa-nsr 1.2.1-rc.348](https://openg2p.github.io/openg2p-helm/mowsa-nsr-1.2.1-rc.348.tgz)
+
+### Changes
+
+- Update RP_VERSION to 1.2.3-rc.728 in Dockerfiles and Chart.yaml for all services to align with the latest registry version. ([`8312b13`](https://github.com/OpenG2P/mowsa-nsr/commit/8312b13d05ef7787d855624e0e4e60938a8529f2))
+
 <a id="v-1-2-1-rc-346"></a>
 
 ## mowsa-nsr 1.2.1-rc.346 — 2026-11-27
@@ -292,19 +305,6 @@ _commit `bbbcfdc` · changes since 1.2.1-rc.327_
 ### Changes
 
 - Add psycopg[binary] dependency to pyproject.toml for PostgreSQL support. ([`cf6b2ef`](https://github.com/OpenG2P/mowsa-nsr/commit/cf6b2ef6a0838e07e5f7fb81b99160e6cd5021ba))
-
-<a id="v-1-2-1-rc-327"></a>
-
-## mowsa-nsr 1.2.1-rc.327 — 2026-09-25
-
-_commit `a4a1808` · changes since 1.2.1-rc.325_
-<!-- build:1.2.1-rc.327 revision:a4a180808c53ce159e83e92e3ded59d5df48a288 ts:1790355255 -->
-
-**Chart:** [mowsa-nsr 1.2.1-rc.327](https://openg2p.github.io/openg2p-helm/mowsa-nsr-1.2.1-rc.327.tgz)
-
-### Changes
-
-- Add greenlet dependency to pyproject.toml for improved concurrency support. ([`acdf518`](https://github.com/OpenG2P/mowsa-nsr/commit/acdf5187d44c199ef55544ef412c73faacf83e72))
 
 <a id="v-1-2-0-rc-304"></a>
 
