@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.103`](#v-0-0-0-develop-103) | 2026-12-07 | develop |  |
 | [`0.0.0-develop.102`](#v-0-0-0-develop-102) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.101`](#v-0-0-0-develop-101) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.99`](#v-0-0-0-develop-99) | 2026-12-01 | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.81`](#v-0-0-0-develop-81) | 2026-10-14 | develop |  |
 | [`0.0.0-develop.80`](#v-0-0-0-develop-80) | 2026-10-14 | develop |  |
 | [`0.0.0-develop.77`](#v-0-0-0-develop-77) | 2026-10-13 | develop |  |
-| [`0.0.0-develop.76`](#v-0-0-0-develop-76) | 2026-10-13 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-09-04 | release |  |
 | [`1.0.3-rc.63`](#v-1-0-3-rc-63) | 2026-09-04 | release candidate |  |
 | [`1.0.2`](#v-1-0-2) | 2026-09-01 | release |  |
@@ -333,6 +333,19 @@ _No new commits since 0.0.0-develop.57._
 
 # Develop builds
 
+<a id="v-0-0-0-develop-103"></a>
+
+## consent-manager — develop 0.0.0-develop.103 (2026-12-07)
+
+_commit `3d43b3f` · changes since 0.0.0-develop.102_
+<!-- build:0.0.0-develop.103 revision:3d43b3f78e005f4e5a54f42711dd666e94470cb3 ts:1796619442 -->
+
+**Chart:** [openg2p-consent-manager 0.0.0-develop.103](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.103.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner Consent Portal at partner-consent-portal.&lt;domain&gt; (was consent-partner-portal): its Keycloak client redirect and the eSignet callback follow ([`3d43b3f`](https://github.com/OpenG2P/consent-manager/commit/3d43b3f78e005f4e5a54f42711dd666e94470cb3))
+
 <a id="v-0-0-0-develop-102"></a>
 
 ## consent-manager — develop 0.0.0-develop.102 (2026-12-01)
@@ -613,19 +626,6 @@ _commit `8393bc0` · changes since 0.0.0-develop.76_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart: Agri Stack Exchange Role (none | exchange | department) with working defaults: exchange issues as agri-stack-exchange-cm to agri-composite, and with the partner portal turns on the national-ID login, requires FARMER_ID and points at agri-composite.&lt;domain&gt;; department trusts agri-stack-exchange-cm / agri-composite with the JWKS at agrix.&lt;parent domain&gt; (or Exchange Domain); fields only override; explicit fields without a role work as before ([`8393bc0`](https://github.com/OpenG2P/consent-manager/commit/8393bc0934d6dd931cd4f4c5ecb4b6101e9edd05))
-
-<a id="v-0-0-0-develop-76"></a>
-
-## consent-manager — develop 0.0.0-develop.76 (2026-10-13)
-
-_commit `b69fa58` · changes since 0.0.0-develop.75_
-<!-- build:0.0.0-develop.76 revision:b69fa58309748855cbe02a41b55be082a8509caf ts:1791879434 -->
-
-**Chart:** [openg2p-consent-manager 0.0.0-develop.76](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.76.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) "consent token" for the exchange's per-query, per-registry token in form labels, chart comments, docstrings and OpenAPI descriptions (API fields, settings and messages unchanged; the consent receipt document keeps its name) ([`b69fa58`](https://github.com/OpenG2P/consent-manager/commit/b69fa58309748855cbe02a41b55be082a8509caf))
 
 ---
 
