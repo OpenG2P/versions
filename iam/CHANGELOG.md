@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.161`](#v-0-0-0-develop-161) | 2026-12-07 | develop |  |
 | [`1.5.0-rc.169`](#v-1-5-0-rc-169) | 2026-12-01 | release candidate |  |
 | [`0.0.0-develop.160`](#v-0-0-0-develop-160) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.159`](#v-0-0-0-develop-159) | 2026-11-27 | develop |  |
@@ -621,6 +622,19 @@ _commit `f8bccfe` · changes since v1.3.0_
 - [G2P-5313](https://openg2p.atlassian.net/browse/G2P-5313) Improve unit test coverage for core IAM functionality ([`c762c7b`](https://github.com/OpenG2P/iam/commit/c762c7b741a5c9d19bbd30b6875daacbd5d88717))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-161"></a>
+
+## iam — develop 0.0.0-develop.161 (2026-12-07)
+
+_commit `ffa6641` · changes since 0.0.0-develop.160_
+<!-- build:0.0.0-develop.161 revision:ffa6641b7132987b9ff9bdd2066c566d2bd5e246 ts:1796619258 -->
+
+**Chart:** [openg2p-iam-service 0.0.0-develop.161](https://openg2p.github.io/openg2p-helm/openg2p-iam-service-0.0.0-develop.161.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal: built-in tiles of applications not installed (IAM_STAFF_DATA_APPLICATIONS_NOT_INSTALLED, e.g. openg2p-superset) not added and switched off where seeded, back on once installed; tests ([`ffa6641`](https://github.com/OpenG2P/iam/commit/ffa6641b7132987b9ff9bdd2066c566d2bd5e246))
 
 <a id="v-0-0-0-develop-160"></a>
 
