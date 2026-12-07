@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.869`](#v-0-0-0-develop-869) | 2026-12-07 | develop |  |
 | [`1.2.3-rc.728`](#v-1-2-3-rc-728) | 2026-12-04 | release candidate |  |
 | [`1.2.3-rc.726`](#v-1-2-3-rc-726) | 2026-12-02 | release candidate |  |
 | [`0.0.0-develop.864`](#v-0-0-0-develop-864) | 2026-12-01 | develop |  |
@@ -39,7 +40,6 @@ _Published automatically._
 | [`0.0.0-develop.625`](#v-0-0-0-develop-625) | 2026-10-28 | develop |  |
 | [`0.0.0-develop.621`](#v-0-0-0-develop-621) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.615`](#v-0-0-0-develop-615) | 2026-10-12 | develop |  |
-| [`0.0.0-develop.613`](#v-0-0-0-develop-613) | 2026-10-08 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-09-07 | release |  |
 | [`1.2.1-rc.462`](#v-1-2-1-rc-462) | 2026-09-04 | release candidate |  |
 | [`1.2.1-rc.447`](#v-1-2-1-rc-447) | 2026-09-04 | release candidate |  |
@@ -1222,6 +1222,26 @@ _commit `9b41f96` · changes since v1.0.0_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-869"></a>
+
+## registry-platform — develop 0.0.0-develop.869 (2026-12-07)
+
+_commit `24994f6` · changes since 0.0.0-develop.864_
+<!-- build:0.0.0-develop.869 revision:24994f661fc5325b20ccca0963447f80269780b7 ts:1796623142 -->
+
+**Chart:** [openg2p-registry 0.0.0-develop.869](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.869.tgz)
+
+### Summary
+
+- API enhancements: added support for optional versioning, as_of, and release parameters in both get_geo_level_values and get_attribute_values endpoints, improving flexibility in data retrieval.
+- Geo hierarchy improvements: enhanced the geo hierarchy hook with versioning support, allowing for better management of geographic data structures.
+
+### Changes
+
+- [G2P-5955](https://openg2p.atlassian.net/browse/G2P-5955) Enhance geo hierarchy hook with versioning support ([`bda404a`](https://github.com/OpenG2P/registry-platform/commit/bda404a5ce99903070ad1082b63dee3bb7c90a3e))
+- [G2P-5955](https://openg2p.atlassian.net/browse/G2P-5955) feat(api): support optional version, as_of, and release parameters in get_geo_level_values endpoint request payload ([`b1060b4`](https://github.com/OpenG2P/registry-platform/commit/b1060b4c98beab1c35affa76e0a21b5c420aa922))
+- [G2P-5954](https://openg2p.atlassian.net/browse/G2P-5954) feat(api): support optional version, as_of, and release parameters in get_attribute_values endpoint request payload ([`7aaab82`](https://github.com/OpenG2P/registry-platform/commit/7aaab8251be62c62cbbade2a9d9a2401537a7fd8))
+
 <a id="v-0-0-0-develop-864"></a>
 
 ## registry-platform — develop 0.0.0-develop.864 (2026-12-01)
@@ -1707,25 +1727,6 @@ _commit `e112aac` · changes since 0.0.0-develop.613_
 
 - [G2P-4929](https://openg2p.atlassian.net/browse/G2P-4929) Refuse a registrant authentication provider that belongs to another register ([`e112aac`](https://github.com/OpenG2P/registry-platform/commit/e112aacafa3071fb1db51bdbeb4170d80107bf81))
 - chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.12 [skip ci] ([`c1e59b6`](https://github.com/OpenG2P/registry-platform/commit/c1e59b6f6a5358cde133fe0401ffe6b688c325fe))
-
-<a id="v-0-0-0-develop-613"></a>
-
-## registry-platform — develop 0.0.0-develop.613 (2026-10-08)
-
-_commit `ab75a67` · changes since 0.0.0-develop.611_
-<!-- build:0.0.0-develop.613 revision:ab75a67813883b2d5e7006fa146f0bf39cca9cf7 ts:1791423424 -->
-
-**Chart:** [openg2p-registry 0.0.0-develop.613](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.613.tgz)
-
-### Summary
-
-- Helm configuration: introduced `iamRegister.runAsHook` with a default value of true, allowing IAM registration Job and payload ConfigMap to be treated as hooks.
-- Documentation update: clarified that the catalogue release description refers to datasets instead of code lists.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Rancher form: pinned catalogue release description says datasets, not code lists ([`ab75a67`](https://github.com/OpenG2P/registry-platform/commit/ab75a67813883b2d5e7006fa146f0bf39cca9cf7))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: iamRegister.runAsHook (default true); false renders the IAM registration Job and payload ConfigMap as regular resources (a parent chart's null cannot clear the hook annotations) ([`8869756`](https://github.com/OpenG2P/registry-platform/commit/886975659b3f5f25d06a4349bba4f42c0c6f97a1))
 
 ---
 
