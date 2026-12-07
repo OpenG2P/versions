@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.881`](#v-0-0-0-develop-881) | 2026-12-07 | develop |  |
 | [`0.0.0-develop.869`](#v-0-0-0-develop-869) | 2026-12-07 | develop |  |
 | [`1.2.3-rc.728`](#v-1-2-3-rc-728) | 2026-12-04 | release candidate |  |
 | [`1.2.3-rc.726`](#v-1-2-3-rc-726) | 2026-12-02 | release candidate |  |
@@ -39,7 +40,6 @@ _Published automatically._
 | [`0.0.0-develop.716`](#v-0-0-0-develop-716) | 2026-11-06 | develop |  |
 | [`0.0.0-develop.625`](#v-0-0-0-develop-625) | 2026-10-28 | develop |  |
 | [`0.0.0-develop.621`](#v-0-0-0-develop-621) | 2026-10-21 | develop |  |
-| [`0.0.0-develop.615`](#v-0-0-0-develop-615) | 2026-10-12 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-09-07 | release |  |
 | [`1.2.1-rc.462`](#v-1-2-1-rc-462) | 2026-09-04 | release candidate |  |
 | [`1.2.1-rc.447`](#v-1-2-1-rc-447) | 2026-09-04 | release candidate |  |
@@ -1222,6 +1222,32 @@ _commit `9b41f96` · changes since v1.0.0_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-881"></a>
+
+## registry-platform — develop 0.0.0-develop.881 (2026-12-07)
+
+_commit `9e9987d` · changes since 0.0.0-develop.869_
+<!-- build:0.0.0-develop.881 revision:9e9987da71485a29885ad0ac2291a495a4cea794 ts:1796624263 -->
+
+**Chart:** [openg2p-registry 0.0.0-develop.881](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.881.tgz)
+
+### Summary
+
+- Dependency updates: synchronized staff-ui to version 1.1.9-dev.27 and updated package-locks for ui-widgets and staff-ui.
+- History tracking improvements: normalized endpoint handling, exposed header audit fields in version records, and mapped history rows to every register tab.
+- UI enhancements: added OLD/NEW labels in the CR view for sections without titles and documented changes for clarity.
+- Testing additions: introduced new test files for g2p intake history functionality, enhancing test coverage.
+
+### Changes
+
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.27 ([`1015c38`](https://github.com/OpenG2P/registry-platform/commit/1015c3839ed9361ca847407bed9d0a0b594a553d))
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.26 ([`79623d5`](https://github.com/OpenG2P/registry-platform/commit/79623d5b5d7f7f9e987141bc27b997acc3ac2827))
+- [G2P-6007](https://openg2p.atlassian.net/browse/G2P-6007) Fix(garage): normalize endpoint handling and update documentation for clarity ([`5a99402`](https://github.com/OpenG2P/registry-platform/commit/5a99402ca235810214784c770e3cad0b6d418ab6))
+- [G2P-5977](https://openg2p.atlassian.net/browse/G2P-5977) fix(history): expose header audit fields in version records ([`2fdfded`](https://github.com/OpenG2P/registry-platform/commit/2fdfded8409a827ca4b051c2206fec048ae43ee2))
+- [G2P-5977](https://openg2p.atlassian.net/browse/G2P-5977) fix(history): emit history for unmapped UI sections ([`d9f3a26`](https://github.com/OpenG2P/registry-platform/commit/d9f3a26d38eda9e9db957b267ce60c9a798820f8))
+- [G2P-5971](https://openg2p.atlassian.net/browse/G2P-5971) fix(intake): map history rows to every register tab ([`b5b4700`](https://github.com/OpenG2P/registry-platform/commit/b5b47005c8d2d79d9f517454fcc64a7a3cc59500))
+- [G2P-5970](https://openg2p.atlassian.net/browse/G2P-5970) Show OLD/NEW labels in CR view when a section has no title. ([`1c21f1a`](https://github.com/OpenG2P/registry-platform/commit/1c21f1a1026331e09ae1110d7e51b00155c85f8e))
+
 <a id="v-0-0-0-develop-869"></a>
 
 ## registry-platform — develop 0.0.0-develop.869 (2026-12-07)
@@ -1707,26 +1733,6 @@ _commit `0620eb2` · changes since 0.0.0-develop.615_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) registry chart form: plain descriptions for signature check, consent enforcement and sanity tests ([`4fa2ada`](https://github.com/OpenG2P/registry-platform/commit/4fa2ada67196f2ab93a6857357180588dcc8d907))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) registry chart form: beneficiary login setup — plain label and description (leave on; what it sets up; when to turn off) ([`67d2e1e`](https://github.com/OpenG2P/registry-platform/commit/67d2e1e2f468944f5222049c56c134474a8a2852))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) registry chart form: Pinned Catalogue Release says what to enter (a release name, usually empty) and that the staff UI still shows the latest versions ([`cd6776f`](https://github.com/OpenG2P/registry-platform/commit/cd6776f63f80e521bdfa6d684d54f8d3b5992d47))
-
-<a id="v-0-0-0-develop-615"></a>
-
-## registry-platform — develop 0.0.0-develop.615 (2026-10-12)
-
-_commit `e112aac` · changes since 0.0.0-develop.613_
-<!-- build:0.0.0-develop.615 revision:e112aacafa3071fb1db51bdbeb4170d80107bf81 ts:1791783128 -->
-
-**Chart:** [openg2p-registry 0.0.0-develop.615](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.615.tgz)
-
-### Summary
-
-- Security enhancement: added refusal of registrant authentication providers from different registries to prevent unauthorized access.
-- Dependency updates: synchronized staff-ui to version 1.1.9-dev.12 and updated package-lock files for both staff-ui and ui-widgets.
-- Testing improvements: introduced a new test for the registrant authentication provider registration process.
-
-### Changes
-
-- [G2P-4929](https://openg2p.atlassian.net/browse/G2P-4929) Refuse a registrant authentication provider that belongs to another register ([`e112aac`](https://github.com/OpenG2P/registry-platform/commit/e112aacafa3071fb1db51bdbeb4170d80107bf81))
-- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.12 [skip ci] ([`c1e59b6`](https://github.com/OpenG2P/registry-platform/commit/c1e59b6f6a5358cde133fe0401ffe6b688c325fe))
 
 ---
 
