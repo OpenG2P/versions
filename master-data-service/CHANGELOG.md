@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.136`](#v-0-0-0-develop-136) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.132`](#v-0-0-0-develop-132) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.131`](#v-0-0-0-develop-131) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.130`](#v-0-0-0-develop-130) | 2026-11-30 | develop |  |
@@ -31,7 +32,6 @@ _Published automatically._
 | [`0.0.0-develop.109`](#v-0-0-0-develop-109) | 2026-10-05 | develop |  |
 | [`1.1.4-rc.104`](#v-1-1-4-rc-104) | 2026-10-05 | release candidate |  |
 | [`0.0.0-develop.107`](#v-0-0-0-develop-107) | 2026-10-05 | develop |  |
-| [`0.0.0-develop.105`](#v-0-0-0-develop-105) | 2026-10-03 | develop |  |
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
 | [`1.1.4-rc.100`](#v-1-1-4-rc-100) | 2026-09-30 | release candidate |  |
 | [`1.1.3`](#v-1-1-3) | 2026-09-04 | release |  |
@@ -660,6 +660,28 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-136"></a>
+
+## master-data-service — develop 0.0.0-develop.136 (2026-12-08)
+
+_commit `fd2a2a9` · changes since 0.0.0-develop.132_
+<!-- build:0.0.0-develop.136 revision:fd2a2a980db75d04f4954d9ca5652cc13dcb52d7 ts:1796704060 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.136](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.136.tgz)
+
+### Summary
+
+- New features: added AWE task listing and decision submission endpoints, enhanced G2P Geo and Attribute Controllers with version-based retrieval support, and introduced several new UI components for task decision and approval processes.
+- UI enhancements: improved user interface flow for task decision submissions and added components for approval management, including ApprovalDecisionDialog and CatalogueApprovalPanel.
+- Codebase updates: significant changes across 30 files with 1518 insertions and 165 deletions, reflecting a comprehensive update to both API and UI layers.
+- Testing improvements: added new test cases for AWE proxy functionality to ensure reliability and performance of the new features.
+
+### Changes
+
+- [G2P-5959](https://openg2p.atlassian.net/browse/G2P-5959): add AWE task listing and decision submission endpoints and enhance UI flow ([`90e11da`](https://github.com/OpenG2P/master-data-service/commit/90e11dad9853238cc0d282bf128b5fa4d249867d))
+- [G2P-5955](https://openg2p.atlassian.net/browse/G2P-5955) Enhanced G2P Geo Controller With Version-Based Retrieval Support ([`8db9f97`](https://github.com/OpenG2P/master-data-service/commit/8db9f97d891681072f7274cacda42d1e93ff40e9))
+- [G2P-5954](https://openg2p.atlassian.net/browse/G2P-5954) Enhanced G2P Attribute Controller with version-based retrieval support. ([`9796103`](https://github.com/OpenG2P/master-data-service/commit/979610315ccec281657eb97048bed5cf15a325f1))
+
 <a id="v-0-0-0-develop-132"></a>
 
 ## master-data-service — develop 0.0.0-develop.132 (2026-12-01)
@@ -940,26 +962,6 @@ _commit `5b4fd61` · changes since 0.0.0-develop.105_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Every MDS API call is audited (per-call middleware as in the registry APIs, source /openg2p/master-data-api) alongside catalogue lifecycle events; catalogue UI: geography grouped into Data / Lineage (change events + crosswalk side by side) / History, History merges version history and activity for geography and code lists, readable change feed summaries; test that record_geo_change writes geo.change.recorded ([`5b4fd61`](https://github.com/OpenG2P/master-data-service/commit/5b4fd61b303039354c74dc898afc0431c5734895))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Country-pack loader skips a requested domain the pack lacks (warning, not failure); chart loads the agriculture domain by default and accepts domains as a list or comma-separated string; test ([`b7dcd17`](https://github.com/OpenG2P/master-data-service/commit/b7dcd17fceccd3407e0f34d983bcab1d02d07d91))
-
-<a id="v-0-0-0-develop-105"></a>
-
-## master-data-service — develop 0.0.0-develop.105 (2026-10-03)
-
-_commit `1dc0ac1` · changes since 0.0.0-develop.103_
-<!-- build:0.0.0-develop.105 revision:1dc0ac169455170c49473223353193b26f96641c ts:1790992877 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.105](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.105.tgz)
-
-### Summary
-
-- New sample endpoints: Introduced `/samples/get_individuals` and `/samples/get_households` for registries' sample loaders, along with corresponding tests.
-- Testing enhancements: Marked sample endpoints for testing and demos only, ensuring clarity in usage and purpose.
-- Codebase expansion: Added four new files, including controllers, schemas, and services related to sample data management.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Samples endpoints marked for testing and demos only ([`1dc0ac1`](https://github.com/OpenG2P/master-data-service/commit/1dc0ac169455170c49473223353193b26f96641c))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) /samples/get_individuals and /samples/get_households for registries' sample loaders, with tests ([`6479e53`](https://github.com/OpenG2P/master-data-service/commit/6479e5384e8b971d3e85c912eb2747499ae8961d))
 
 ---
 
