@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.137`](#v-0-0-0-develop-137) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.136`](#v-0-0-0-develop-136) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.132`](#v-0-0-0-develop-132) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.131`](#v-0-0-0-develop-131) | 2026-11-30 | develop |  |
@@ -31,7 +32,6 @@ _Published automatically._
 | [`0.0.0-develop.110`](#v-0-0-0-develop-110) | 2026-10-05 | develop |  |
 | [`0.0.0-develop.109`](#v-0-0-0-develop-109) | 2026-10-05 | develop |  |
 | [`1.1.4-rc.104`](#v-1-1-4-rc-104) | 2026-10-05 | release candidate |  |
-| [`0.0.0-develop.107`](#v-0-0-0-develop-107) | 2026-10-05 | develop |  |
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
 | [`1.1.4-rc.100`](#v-1-1-4-rc-100) | 2026-09-30 | release candidate |  |
 | [`1.1.3`](#v-1-1-3) | 2026-09-04 | release |  |
@@ -660,6 +660,19 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-137"></a>
+
+## master-data-service — develop 0.0.0-develop.137 (2026-12-08)
+
+_commit `c00a83c` · changes since 0.0.0-develop.136_
+<!-- build:0.0.0-develop.137 revision:c00a83c6805759ed3465153fc66bf59498a6d2e3 ts:1796704460 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.137](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.137.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) [G2P-5959](https://openg2p.atlassian.net/browse/G2P-5959) Tests: 48 catalogue endpoints (AWE task list and decision); ETH pack counts now 92 lists and 642 entries. OpenAPI regenerated: AWE approvals, version/as_of/release on get_attribute_values and get_geo_level_values ([`c00a83c`](https://github.com/OpenG2P/master-data-service/commit/c00a83c6805759ed3465153fc66bf59498a6d2e3))
+
 <a id="v-0-0-0-develop-136"></a>
 
 ## master-data-service — develop 0.0.0-develop.136 (2026-12-08)
@@ -941,27 +954,6 @@ _commit `3242e78` · changes since 0.0.0-develop.107_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Catalogue UI: home page (catalogue overview), Home in menu, all pages visible to signed-in users, DCAT wording (Datasets, entries, Theme, Publisher, Activity), /reference-data → /datasets; datasets page Theme filter and page size; lists carry a domain (g2p_attributes.domain, schema 4) set by the pack loader with a change-note fallback; get_changes newest option; tests ([`3242e78`](https://github.com/OpenG2P/master-data-service/commit/3242e78f4703e8bc7c81962899d36498f69e7b19))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) pre-commit: black on audit_middleware.py, pyupgrade unquoted annotations in catalogue_common.py ([`09c5e2d`](https://github.com/OpenG2P/master-data-service/commit/09c5e2d526f2b3b2304a05304cb40c97c294a42e))
-
-<a id="v-0-0-0-develop-107"></a>
-
-## master-data-service — develop 0.0.0-develop.107 (2026-10-05)
-
-_commit `5b4fd61` · changes since 0.0.0-develop.105_
-<!-- build:0.0.0-develop.107 revision:5b4fd61b303039354c74dc898afc0431c5734895 ts:1791176501 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.107](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.107.tgz)
-
-### Summary
-
-- Audit enhancements: Every MDS API call is now audited with per-call middleware, improving traceability alongside catalogue lifecycle events.
-- UI improvements: Catalogue UI now groups geography into Data / Lineage and History, with merged version history and activity for better readability.
-- Country-pack loader updates: The loader now skips domains it lacks with a warning instead of failing, and defaults to loading the agriculture domain while accepting domains as a list or comma-separated string.
-- Testing enhancements: Added tests to ensure proper functionality, including verification that record_geo_change writes geo.change.recorded correctly.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Every MDS API call is audited (per-call middleware as in the registry APIs, source /openg2p/master-data-api) alongside catalogue lifecycle events; catalogue UI: geography grouped into Data / Lineage (change events + crosswalk side by side) / History, History merges version history and activity for geography and code lists, readable change feed summaries; test that record_geo_change writes geo.change.recorded ([`5b4fd61`](https://github.com/OpenG2P/master-data-service/commit/5b4fd61b303039354c74dc898afc0431c5734895))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Country-pack loader skips a requested domain the pack lacks (warning, not failure); chart loads the agriculture domain by default and accepts domains as a list or comma-separated string; test ([`b7dcd17`](https://github.com/OpenG2P/master-data-service/commit/b7dcd17fceccd3407e0f34d983bcab1d02d07d91))
 
 ---
 
