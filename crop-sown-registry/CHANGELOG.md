@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.60`](#v-0-0-0-develop-60) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.59`](#v-0-0-0-develop-59) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.58`](#v-0-0-0-develop-58) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.57`](#v-0-0-0-develop-57) | 2026-11-29 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.41`](#v-0-0-0-develop-41) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.38`](#v-0-0-0-develop-38) | 2026-10-19 | develop |  |
 | [`0.0.0-develop.36`](#v-0-0-0-develop-36) | 2026-10-11 | develop |  |
-| [`0.0.0-develop.35`](#v-0-0-0-develop-35) | 2026-10-08 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-60"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.60 (2026-12-08)
+
+_commit `14d2554` · changes since 0.0.0-develop.59_
+<!-- build:0.0.0-develop.60 revision:14d25544b877f53aebffcd523e672690f1c3a380 ts:1796688125 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.60](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.60.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.881 (history, change-request labels, geo/attribute value versions, Garage endpoint handling) ([`14d2554`](https://github.com/OpenG2P/crop-sown-registry/commit/14d25544b877f53aebffcd523e672690f1c3a380))
 
 <a id="v-0-0-0-develop-59"></a>
 
@@ -302,19 +315,6 @@ _commit `16f177d` · changes since 0.0.0-develop.35_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CSR samples: report why Master Data's sample people could not be read (e.g. no Keycloak token) instead of "No sample people" ([`16f177d`](https://github.com/OpenG2P/crop-sown-registry/commit/16f177d81d925c5b7d8d1f6b8ad5ecc2e1753a77))
-
-<a id="v-0-0-0-develop-35"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.35 (2026-10-08)
-
-_commit `f5702a9` · changes since 0.0.0-develop.34_
-<!-- build:0.0.0-develop.35 revision:f5702a9a2c7d9a487d9e7b353282f0f8afc6556c ts:1791428625 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.35](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.35.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CSR chart: iamRegister.runAsHook false — run IAM registration as a regular Job (as FR and commons do), so a failed registration no longer fails the release ([`f5702a9`](https://github.com/OpenG2P/crop-sown-registry/commit/f5702a9a2c7d9a487d9e7b353282f0f8afc6556c))
 
 ---
 
