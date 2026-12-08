@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.139`](#v-0-0-0-develop-139) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.137`](#v-0-0-0-develop-137) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.136`](#v-0-0-0-develop-136) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.132`](#v-0-0-0-develop-132) | 2026-12-01 | develop |  |
@@ -30,7 +31,6 @@ _Published automatically._
 | [`0.0.0-develop.112`](#v-0-0-0-develop-112) | 2026-10-08 | develop |  |
 | [`0.0.0-develop.111`](#v-0-0-0-develop-111) | 2026-10-07 | develop |  |
 | [`0.0.0-develop.110`](#v-0-0-0-develop-110) | 2026-10-05 | develop |  |
-| [`0.0.0-develop.109`](#v-0-0-0-develop-109) | 2026-10-05 | develop |  |
 | [`1.1.4-rc.104`](#v-1-1-4-rc-104) | 2026-10-05 | release candidate |  |
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
 | [`1.1.4-rc.100`](#v-1-1-4-rc-100) | 2026-09-30 | release candidate |  |
@@ -660,6 +660,19 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-139"></a>
+
+## master-data-service — develop 0.0.0-develop.139 (2026-12-08)
+
+_commit `b875362` · changes since 0.0.0-develop.137_
+<!-- build:0.0.0-develop.139 revision:b87536227a9f5a588e10602829fb78e8a891d597 ts:1796704515 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.139](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.139.tgz)
+
+### Changes
+
+- [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) chore(chart): make commons S3 store configurable ([`39ead85`](https://github.com/OpenG2P/master-data-service/commit/39ead855eeb7479d89df92ca05c734d1edc9ab2f))
+
 <a id="v-0-0-0-develop-137"></a>
 
 ## master-data-service — develop 0.0.0-develop.137 (2026-12-08)
@@ -935,25 +948,6 @@ _commit `1248663` · changes since 0.0.0-develop.109_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: iamRegister.runAsHook (default true); false renders the IAM registration Job and payload ConfigMap as regular resources, for umbrella charts where hooks are chained or skipped ([`1248663`](https://github.com/OpenG2P/master-data-service/commit/124866305c69a9d58913a164e7f4dcbcfe629ebf))
-
-<a id="v-0-0-0-develop-109"></a>
-
-## master-data-service — develop 0.0.0-develop.109 (2026-10-05)
-
-_commit `3242e78` · changes since 0.0.0-develop.107_
-<!-- build:0.0.0-develop.109 revision:3242e78f4703e8bc7c81962899d36498f69e7b19 ts:1791189406 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.109](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.109.tgz)
-
-### Summary
-
-- User interface enhancements: introduced a new home page for the catalogue overview, updated menu structure, and improved visibility for signed-in users; refined terminology for datasets and entries, and implemented a theme filter on the datasets page.
-- Code quality improvements: applied code formatting with Black to `audit_middleware.py` and upgraded type annotations in `catalogue_common.py` for better clarity and maintainability.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Catalogue UI: home page (catalogue overview), Home in menu, all pages visible to signed-in users, DCAT wording (Datasets, entries, Theme, Publisher, Activity), /reference-data → /datasets; datasets page Theme filter and page size; lists carry a domain (g2p_attributes.domain, schema 4) set by the pack loader with a change-note fallback; get_changes newest option; tests ([`3242e78`](https://github.com/OpenG2P/master-data-service/commit/3242e78f4703e8bc7c81962899d36498f69e7b19))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) pre-commit: black on audit_middleware.py, pyupgrade unquoted annotations in catalogue_common.py ([`09c5e2d`](https://github.com/OpenG2P/master-data-service/commit/09c5e2d526f2b3b2304a05304cb40c97c294a42e))
 
 ---
 
