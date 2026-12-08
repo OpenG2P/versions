@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.62`](#v-0-0-0-develop-62) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.60`](#v-0-0-0-develop-60) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.59`](#v-0-0-0-develop-59) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.58`](#v-0-0-0-develop-58) | 2026-11-30 | develop |  |
@@ -25,9 +26,27 @@ _Published automatically._
 | [`0.0.0-develop.43`](#v-0-0-0-develop-43) | 2026-10-28 | develop |  |
 | [`0.0.0-develop.41`](#v-0-0-0-develop-41) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.38`](#v-0-0-0-develop-38) | 2026-10-19 | develop |  |
-| [`0.0.0-develop.36`](#v-0-0-0-develop-36) | 2026-10-11 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-62"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.62 (2026-12-08)
+
+_commit `6d2622e` · changes since 0.0.0-develop.60_
+<!-- build:0.0.0-develop.62 revision:6d2622e70400114f4e40326ff78417c16210f55a ts:1796724195 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.62](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.62.tgz)
+
+### Summary
+
+- **Major:** Registry platform upgraded to version 1.3.0-rc.887, introducing S3 settings for object storage and local hybrid compose configurations.
+- Object store enhancements: integrated support for s3* values and updated minio* settings with the new commons-s3, removing the previous commons-minio dependency.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) Registry platform 1.3.0-rc.887 (S3 settings); object store from the s3* values only; local hybrid compose on the S3_* settings ([`6d2622e`](https://github.com/OpenG2P/crop-sown-registry/commit/6d2622e70400114f4e40326ff78417c16210f55a))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) Object store: s3* values for registry platform 1.3, and minio* with secret commons-s3 for the platform pinned now (a new commons has no commons-minio) ([`64a4b0d`](https://github.com/OpenG2P/crop-sown-registry/commit/64a4b0df51e2f66b792ab1bc71e65a7bbf1bc7c5))
 
 <a id="v-0-0-0-develop-60"></a>
 
@@ -302,19 +321,6 @@ _commit `9a2d71f` · changes since 0.0.0-develop.36_
 
 - Bumped up RP version to 0.0.0-develop.615. ([`9a2d71f`](https://github.com/OpenG2P/crop-sown-registry/commit/9a2d71fdf96048f95227be0d92dbe16770958138))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) sample crop CROP_WHEAT -&gt; CROP_BREAD_WHEAT (CROP_WHEAT retired in the ETH pack) ([`e758b63`](https://github.com/OpenG2P/crop-sown-registry/commit/e758b63da091cb0ce61f4b094fc874a513e9c24b))
-
-<a id="v-0-0-0-develop-36"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.36 (2026-10-11)
-
-_commit `16f177d` · changes since 0.0.0-develop.35_
-<!-- build:0.0.0-develop.36 revision:16f177d81d925c5b7d8d1f6b8ad5ecc2e1753a77 ts:1791476871 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.36](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.36.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CSR samples: report why Master Data's sample people could not be read (e.g. no Keycloak token) instead of "No sample people" ([`16f177d`](https://github.com/OpenG2P/crop-sown-registry/commit/16f177d81d925c5b7d8d1f6b8ad5ecc2e1753a77))
 
 ---
 
