@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0-rc.887`](#v-1-3-0-rc-887) | 2026-12-08 | release candidate |  |
 | [`1.3.0-rc.885`](#v-1-3-0-rc-885) | 2026-12-08 | release candidate |  |
 | [`0.0.0-develop.881`](#v-0-0-0-develop-881) | 2026-12-07 | develop |  |
 | [`0.0.0-develop.869`](#v-0-0-0-develop-869) | 2026-12-07 | develop |  |
@@ -639,6 +640,19 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-0-rc-887"></a>
+
+## registry-platform 1.3.0-rc.887 — 2026-12-08
+
+_commit `b19d18b` · changes since 1.3.0-rc.885_
+<!-- build:1.3.0-rc.887 revision:b19d18bb787a8d63be319e54dc990104fc3f73a1 ts:1796723381 -->
+
+**Chart:** [openg2p-registry 1.3.0-rc.887](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.0-rc.887.tgz)
+
+### Changes
+
+- [G2P-6012](https://openg2p.atlassian.net/browse/G2P-6012) test(functional): replace MinIO with Garage in compose gate ([`b6402a0`](https://github.com/OpenG2P/registry-platform/commit/b6402a01b4fa2059c65f3d161f42eedeba889620))
 
 <a id="v-1-3-0-rc-885"></a>
 
