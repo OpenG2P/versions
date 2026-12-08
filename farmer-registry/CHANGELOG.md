@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.443`](#v-0-0-0-develop-443) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.441`](#v-0-0-0-develop-441) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.440`](#v-0-0-0-develop-440) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.438`](#v-0-0-0-develop-438) | 2026-11-30 | develop |  |
@@ -35,7 +36,6 @@ _Published automatically._
 | [`1.2.1-rc.194`](#v-1-2-1-rc-194) | 2026-10-26 | release candidate |  |
 | [`1.2.1-rc.192`](#v-1-2-1-rc-192) | 2026-10-23 | release candidate |  |
 | [`0.0.0-develop.280`](#v-0-0-0-develop-280) | 2026-10-21 | develop |  |
-| [`0.0.0-develop.278`](#v-0-0-0-develop-278) | 2026-10-19 | develop |  |
 | [`1.2.1-rc.190`](#v-1-2-1-rc-190) | 2026-10-14 | release candidate |  |
 | [`1.2.1-rc.188`](#v-1-2-1-rc-188) | 2026-10-14 | release candidate |  |
 | [`1.3.0`](#v-1-3-0) | 2026-08-06 | release |  |
@@ -738,6 +738,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-443"></a>
+
+## farmer-registry — develop 0.0.0-develop.443 (2026-12-08)
+
+_commit `2cf8efa` · changes since 0.0.0-develop.441_
+<!-- build:0.0.0-develop.443 revision:2cf8efabe782348d5e6a5cd9bea5eb067405c9e6 ts:1796716344 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.443](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.443.tgz)
+
+### Changes
+
+- [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) feat: add S3 object store settings ([`6069462`](https://github.com/OpenG2P/farmer-registry/commit/6069462491535d97216b53903a078ea010fd7798))
+
 <a id="v-0-0-0-develop-441"></a>
 
 ## farmer-registry — develop 0.0.0-develop.441 (2026-12-08)
@@ -1121,25 +1134,6 @@ _commit `3df7c16` · changes since 0.0.0-develop.278_
 
 - Bumped up RP to 0.0.0-develop.621 ([`3df7c16`](https://github.com/OpenG2P/farmer-registry/commit/3df7c16309ce1a02c0e4f1f80cc648b43206aab5))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Policies are in Partner Management: data-scope text, sanity docs and uninstall note ([`93c80f6`](https://github.com/OpenG2P/farmer-registry/commit/93c80f607c7b2ac740e3f3a1e2a292f980723bb1))
-
-<a id="v-0-0-0-develop-278"></a>
-
-## farmer-registry — develop 0.0.0-develop.278 (2026-10-19)
-
-_commit `57111fc` · changes since 0.0.0-develop.276_
-<!-- build:0.0.0-develop.278 revision:57111fc95d4ab4458b6c9065aac18749c8dcff8d ts:1792408006 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.278](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.278.tgz)
-
-### Summary
-
-- **Major:** Updated RP version to 0.0.0-develop.615, indicating a significant development milestone.
-- Data model changes: Retired CROP_WHEAT in the ETH pack and replaced it with CROP_BREAD_WHEAT for improved clarity in crop categorization.
-
-### Changes
-
-- Bumped up RP version to 0.0.0-develop.615 ([`57111fc`](https://github.com/OpenG2P/farmer-registry/commit/57111fc95d4ab4458b6c9065aac18749c8dcff8d))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) sample crop CROP_WHEAT -&gt; CROP_BREAD_WHEAT (CROP_WHEAT retired in the ETH pack) ([`67b5f21`](https://github.com/OpenG2P/farmer-registry/commit/67b5f218617c279a06a2ae13c720f0b9e4bcd85b))
 
 ---
 
