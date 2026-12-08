@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.17`](#v-0-0-0-develop-17) | 2026-12-08 | develop |  |
 | [`1.0.0-rc.15`](#v-1-0-0-rc-15) | 2026-11-24 | release candidate |  |
 | [`0.0.0-develop.15`](#v-0-0-0-develop-15) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.13`](#v-0-0-0-develop-13) | 2026-10-28 | develop |  |
@@ -28,6 +29,19 @@ _commit `3d679d0` · changes since 0.0.0-develop.15_
 _No new commits since 0.0.0-develop.15._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-17"></a>
+
+## disability-registry — develop 0.0.0-develop.17 (2026-12-08)
+
+_commit `1208a6f` · changes since 0.0.0-develop.15_
+<!-- build:0.0.0-develop.17 revision:1208a6fed5d2e69fed09636406b76c92339afec5 ts:1796716389 -->
+
+**Chart:** [openg2p-disability-registry 0.0.0-develop.17](https://openg2p.github.io/openg2p-helm/openg2p-disability-registry-0.0.0-develop.17.tgz)
+
+### Changes
+
+- [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) refactor(db-seed): read S3_* env vars ([`4d53d69`](https://github.com/OpenG2P/disability-registry/commit/4d53d6926f85a8c7e88ec18c5a55ad9b3b8ec5c4))
 
 <a id="v-0-0-0-develop-15"></a>
 
