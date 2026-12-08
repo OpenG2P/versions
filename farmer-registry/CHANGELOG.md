@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.445`](#v-0-0-0-develop-445) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.443`](#v-0-0-0-develop-443) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.441`](#v-0-0-0-develop-441) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.440`](#v-0-0-0-develop-440) | 2026-12-01 | develop |  |
@@ -35,7 +36,6 @@ _Published automatically._
 | [`1.2.1-rc.199`](#v-1-2-1-rc-199) | 2026-10-27 | release candidate |  |
 | [`1.2.1-rc.194`](#v-1-2-1-rc-194) | 2026-10-26 | release candidate |  |
 | [`1.2.1-rc.192`](#v-1-2-1-rc-192) | 2026-10-23 | release candidate |  |
-| [`0.0.0-develop.280`](#v-0-0-0-develop-280) | 2026-10-21 | develop |  |
 | [`1.2.1-rc.190`](#v-1-2-1-rc-190) | 2026-10-14 | release candidate |  |
 | [`1.2.1-rc.188`](#v-1-2-1-rc-188) | 2026-10-14 | release candidate |  |
 | [`1.3.0`](#v-1-3-0) | 2026-08-06 | release |  |
@@ -738,6 +738,25 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-445"></a>
+
+## farmer-registry — develop 0.0.0-develop.445 (2026-12-08)
+
+_commit `bfd3306` · changes since 0.0.0-develop.443_
+<!-- build:0.0.0-develop.445 revision:bfd3306c709b9f8d730610280c026fa8f9b423f2 ts:1796724195 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.445](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.445.tgz)
+
+### Summary
+
+- **Major:** Registry platform upgrade to version 1.3.0-rc.887, introducing S3 settings for object storage and sample image uploads.
+- Object store configuration updated to utilize `minioSecret` from `commons-s3`, with fallback to `MINIO_*` until S3 settings are established by the platform's seed job.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) Registry platform 1.3.0-rc.887 (S3 settings); object store from the s3* values only, sample image upload reads S3_* ([`bfd3306`](https://github.com/OpenG2P/farmer-registry/commit/bfd3306c709b9f8d730610280c026fa8f9b423f2))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) Object store: minioSecret commons-s3 for the pinned registry platform (a new commons has no commons-minio); sample image upload falls back to MINIO_* until the platform's seed job sets S3_* ([`9688166`](https://github.com/OpenG2P/farmer-registry/commit/9688166787b5a60542649d8f57baa845948acf77))
+
 <a id="v-0-0-0-develop-443"></a>
 
 ## farmer-registry — develop 0.0.0-develop.443 (2026-12-08)
@@ -1115,25 +1134,6 @@ _commit `4fd95fe` · changes since 0.0.0-develop.280_
 
 - Bumped up RP to 0.0.0-develop.625 ([`4fd95fe`](https://github.com/OpenG2P/farmer-registry/commit/4fd95fed12667819bfc3d40bc7ae5cce2bd597b7))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Chart: consentSubjectIdTypes UIN → FAYDA_FAN for consent lookup ([`1898811`](https://github.com/OpenG2P/farmer-registry/commit/18988112f4a82578803345b1b094f30158af82e5))
-
-<a id="v-0-0-0-develop-280"></a>
-
-## farmer-registry — develop 0.0.0-develop.280 (2026-10-21)
-
-_commit `3df7c16` · changes since 0.0.0-develop.278_
-<!-- build:0.0.0-develop.280 revision:3df7c16309ce1a02c0e4f1f80cc648b43206aab5 ts:1792544115 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.280](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.280.tgz)
-
-### Summary
-
-- Policy management enhancement: introduced data-scope text and updated documentation for Partner Management, including an uninstall note.
-- Version bump: updated RP to 0.0.0-develop.621, reflecting ongoing development progress.
-
-### Changes
-
-- Bumped up RP to 0.0.0-develop.621 ([`3df7c16`](https://github.com/OpenG2P/farmer-registry/commit/3df7c16309ce1a02c0e4f1f80cc648b43206aab5))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Policies are in Partner Management: data-scope text, sanity docs and uninstall note ([`93c80f6`](https://github.com/OpenG2P/farmer-registry/commit/93c80f607c7b2ac740e3f3a1e2a292f980723bb1))
 
 ---
 
