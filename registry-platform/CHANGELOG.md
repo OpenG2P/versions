@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0-rc.885`](#v-1-3-0-rc-885) | 2026-12-08 | release candidate |  |
 | [`0.0.0-develop.881`](#v-0-0-0-develop-881) | 2026-12-07 | develop |  |
 | [`0.0.0-develop.869`](#v-0-0-0-develop-869) | 2026-12-07 | develop |  |
 | [`1.2.3-rc.728`](#v-1-2-3-rc-728) | 2026-12-04 | release candidate |  |
@@ -638,6 +639,27 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-0-rc-885"></a>
+
+## registry-platform 1.3.0-rc.885 — 2026-12-08
+
+_commit `7952bfa` · changes since 0.0.0-develop.881_
+<!-- build:1.3.0-rc.885 revision:7952bfad7e76c70e3380e973afabd1e158409270 ts:1796719648 -->
+
+**Chart:** [openg2p-registry 1.3.0-rc.885](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.0-rc.885.tgz)
+
+### Summary
+
+- **Major:** Refactored storage configuration by renaming MinIO settings to S3, enhancing clarity and consistency in the installer.
+- Added new installer question for `s3Port`, improving configuration options for S3 integration.
+- Updated UI widgets to version 1.1.9-dev.28 for npm development publishing, ensuring alignment with the latest staff-ui changes.
+
+### Changes
+
+- [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) fix(helm): add s3Port to installer questions ([`fc4032e`](https://github.com/OpenG2P/registry-platform/commit/fc4032e29e51e0c6b63c0e571652d65784dc94bb))
+- [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) refactor(storage)!: rename MinIO settings to S3 ([`a337aea`](https://github.com/OpenG2P/registry-platform/commit/a337aea262ab58ea0afd725d32e69fcb370c08a8))
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.28 [skip ci] ([`144a0e7`](https://github.com/OpenG2P/registry-platform/commit/144a0e725535d3f69ca51536f7ce42037c60bbf1))
 
 <a id="v-1-2-3-rc-728"></a>
 
