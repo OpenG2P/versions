@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.357`](#v-0-0-0-develop-357) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.354`](#v-0-0-0-develop-354) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.352`](#v-0-0-0-develop-352) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.351`](#v-0-0-0-develop-351) | 2026-12-01 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`0.0.0-develop.332`](#v-0-0-0-develop-332) | 2026-11-02 | develop |  |
 | [`0.0.0-develop.329`](#v-0-0-0-develop-329) | 2026-10-28 | develop |  |
 | [`0.0.0-develop.327`](#v-0-0-0-develop-327) | 2026-10-21 | develop |  |
-| [`0.0.0-develop.325`](#v-0-0-0-develop-325) | 2026-10-20 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,28 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-357"></a>
+
+## commons — develop 0.0.0-develop.357 (2026-12-08)
+
+_commit `c9955cf` · changes since 0.0.0-develop.354_
+<!-- build:0.0.0-develop.357 revision:c9955cf8d27642c5d2b2a75d0386ced3ba38a1f8 ts:1796724554 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.357](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.357.tgz) · [openg2p-commons-services 0.0.0-develop.357](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.357.tgz)
+
+### Summary
+
+- **Major:** Introduction of the Partner Consent Portal and IAM console, enhancing user management and consent tracking capabilities.
+- New evidence store for the Consent Manager implemented on commons-s3, improving data storage for consent-related activities.
+- Conditional display of the Superset tile in the Staff Portal based on installation status, optimizing user interface and resource management.
+- Development of the object store from S3 globals for master data, streamlining data handling processes across services.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) Commons Services: master-data develop.139 (object store from the s3 globals; AWE approvals); Consent Manager evidence store on commons-s3 ([`c9955cf`](https://github.com/OpenG2P/commons/commit/c9955cf8d27642c5d2b2a75d0386ced3ba38a1f8))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: consent-manager develop.103 (Partner Consent Portal at partner-consent-portal), iam develop.161 (IAM console at iam; Superset tile only where installed), partner-management develop.46 ([`39e4483`](https://github.com/OpenG2P/commons/commit/39e4483d67503955a31ca5ca3d63d989e2a88456))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Superset tile in the Staff Portal only when Install Superset? is on (ConfigMap staff-portal-tiles, read by IAM as IAM_STAFF_DATA_APPLICATIONS_NOT_INSTALLED) ([`1c5eeaf`](https://github.com/OpenG2P/commons/commit/1c5eeafa7646d90ccab81879c92ffaf25db0ba07))
+
 <a id="v-0-0-0-develop-354"></a>
 
 ## commons — develop 0.0.0-develop.354 (2026-12-08)
@@ -1018,19 +1040,6 @@ _commit `d9c2598` · changes since 0.0.0-develop.325_
 
 - Bumped up PM, CM. ([`d9c2598`](https://github.com/OpenG2P/commons/commit/d9c2598b9879ad597996d13948c60e4264e3032d))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM AWE policy-approval wiring removed; Partner Management described as partners, keys and access policies ([`c48eb1c`](https://github.com/OpenG2P/commons/commit/c48eb1cca5331a3c06e962788cd000a741cbc043))
-
-<a id="v-0-0-0-develop-325"></a>
-
-## commons — develop 0.0.0-develop.325 (2026-10-20)
-
-_commit `b0fd363` · changes since 0.0.0-develop.324_
-<!-- build:0.0.0-develop.325 revision:b0fd36300cbcc5a8c71cccf60d75f0514dcf5941 ts:1792462100 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.325](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.325.tgz) · [openg2p-commons-services 0.0.0-develop.325](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.325.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: Artifactory question removed (always installed; only the MOSIP components use it); values comment explains turning it off in YAML ([`b0fd363`](https://github.com/OpenG2P/commons/commit/b0fd36300cbcc5a8c71cccf60d75f0514dcf5941))
 
 ---
 
