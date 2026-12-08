@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.252`](#v-0-0-0-develop-252) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.250`](#v-0-0-0-develop-250) | 2026-10-28 | develop |  |
 | [`0.0.0-develop.248`](#v-0-0-0-develop-248) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.244`](#v-0-0-0-develop-244) | 2026-09-04 | develop |  |
@@ -268,6 +269,19 @@ _commit `ddfda05` · first release_
 - Initial commit ([`c2126d7`](https://github.com/OpenG2P/national-social-registry/commit/c2126d7e3adbd68af0bdbf579b67cb53cfd8ae49))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-252"></a>
+
+## national-social-registry — develop 0.0.0-develop.252 (2026-12-08)
+
+_commit `66e1bd9` · changes since 0.0.0-develop.250_
+<!-- build:0.0.0-develop.252 revision:66e1bd9295a71edbc70bf8c778f9ea96e96da4af ts:1796716359 -->
+
+**Chart:** [openg2p-nsr 0.0.0-develop.252](https://openg2p.github.io/openg2p-helm/openg2p-nsr-0.0.0-develop.252.tgz)
+
+### Changes
+
+- [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) feat: add S3 object store settings ([`8f13ed5`](https://github.com/OpenG2P/national-social-registry/commit/8f13ed5550d92ddce433b6ea69e1648b9a2ee671))
 
 <a id="v-0-0-0-develop-250"></a>
 
