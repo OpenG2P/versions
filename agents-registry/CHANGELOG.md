@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.18`](#v-0-0-0-develop-18) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.17`](#v-0-0-0-develop-17) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.15`](#v-0-0-0-develop-15) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.14`](#v-0-0-0-develop-14) | 2026-11-29 | develop |  |
@@ -21,6 +22,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-18"></a>
+
+## agents-registry — develop 0.0.0-develop.18 (2026-12-08)
+
+_commit `9231fc7` · changes since 0.0.0-develop.17_
+<!-- build:0.0.0-develop.18 revision:9231fc75457d4e52d16ef92b834e6bf54faaae74 ts:1796688125 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.18](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.18.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.881 (history, change-request labels, geo/attribute value versions, Garage endpoint handling) ([`9231fc7`](https://github.com/OpenG2P/agents-registry/commit/9231fc75457d4e52d16ef92b834e6bf54faaae74))
 
 <a id="v-0-0-0-develop-17"></a>
 
