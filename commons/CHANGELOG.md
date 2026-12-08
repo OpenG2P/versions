@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.354`](#v-0-0-0-develop-354) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.352`](#v-0-0-0-develop-352) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.351`](#v-0-0-0-develop-351) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.350`](#v-0-0-0-develop-350) | 2026-12-01 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`0.0.0-develop.329`](#v-0-0-0-develop-329) | 2026-10-28 | develop |  |
 | [`0.0.0-develop.327`](#v-0-0-0-develop-327) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.325`](#v-0-0-0-develop-325) | 2026-10-20 | develop |  |
-| [`0.0.0-develop.324`](#v-0-0-0-develop-324) | 2026-10-20 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,19 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-354"></a>
+
+## commons — develop 0.0.0-develop.354 (2026-12-08)
+
+_commit `1eb59c2` · changes since 0.0.0-develop.352_
+<!-- build:0.0.0-develop.354 revision:1eb59c20bf5c53b28e94ef80aa19da607936104b ts:1796704552 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.354](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.354.tgz) · [openg2p-commons-services 0.0.0-develop.354](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.354.tgz)
+
+### Changes
+
+- [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) refactor(base)!: drop MinIO, unify S3 config on Garage ([`aac292d`](https://github.com/OpenG2P/commons/commit/aac292d229b8be91f20ce97360ade9093bd35fb6))
+
 <a id="v-0-0-0-develop-352"></a>
 
 ## commons — develop 0.0.0-develop.352 (2026-12-01)
@@ -1018,19 +1031,6 @@ _commit `b0fd363` · changes since 0.0.0-develop.324_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: Artifactory question removed (always installed; only the MOSIP components use it); values comment explains turning it off in YAML ([`b0fd363`](https://github.com/OpenG2P/commons/commit/b0fd36300cbcc5a8c71cccf60d75f0514dcf5941))
-
-<a id="v-0-0-0-develop-324"></a>
-
-## commons — develop 0.0.0-develop.324 (2026-10-20)
-
-_commit `1fcbe3e` · changes since 0.0.0-develop.323_
-<!-- build:0.0.0-develop.324 revision:1fcbe3ebced7cea9306f6a8fc887681796900338 ts:1792459436 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.324](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.324.tgz) · [openg2p-commons-services 0.0.0-develop.324](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.324.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) commons-services form: eSignet, mock identity system and Artifactory in their own "National ID login (eSignet)" group, each saying who needs it; CM national-ID login and Inji Certify point to it ([`1fcbe3e`](https://github.com/OpenG2P/commons/commit/1fcbe3ebced7cea9306f6a8fc887681796900338))
 
 ---
 
