@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0-rc.892`](#v-1-3-0-rc-892) | 2026-12-08 | release candidate |  |
 | [`1.3.0-rc.887`](#v-1-3-0-rc-887) | 2026-12-08 | release candidate |  |
 | [`1.3.0-rc.885`](#v-1-3-0-rc-885) | 2026-12-08 | release candidate |  |
 | [`0.0.0-develop.881`](#v-0-0-0-develop-881) | 2026-12-07 | develop |  |
@@ -640,6 +641,30 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-0-rc-892"></a>
+
+## registry-platform 1.3.0-rc.892 — 2026-12-08
+
+_commit `caeefd6` · changes since 1.3.0-rc.887_
+<!-- build:1.3.0-rc.892 revision:caeefd6d59328c868bf908b7cb0a4f0837a4ee1e ts:1796731167 -->
+
+**Chart:** [openg2p-registry 1.3.0-rc.892](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.0-rc.892.tgz)
+
+### Summary
+
+- Enhancements to testing: fixed DCI sync search function tests and updated seed data to align with partner API changes, added new tests for Postgres index naming.
+- Workflow improvements: added support for branch 1.3 in the functional gate, enhancing compatibility with ongoing development.
+- Garage configuration: improved initialization and configuration processes for the Garage component, streamlining setup.
+- Utility additions: introduced a `pg_index_name` helper for consistent Postgres index naming, aiding in database management.
+- Migrations updated: modified seed data in the functional testing fixtures to reflect recent changes.
+
+### Changes
+
+- feat(tests): fix DCI sync search func tests and update seed data to match partner api changes ([`74aeea0`](https://github.com/OpenG2P/registry-platform/commit/74aeea0ccffe85ed9785ea82b9f19c3174051697))
+- feat(gate): enhance Garage initialization and configuration ([`84e3581`](https://github.com/OpenG2P/registry-platform/commit/84e35816d0cbe755b39578fd7c8c884df588fdc1))
+- feat(utils): introduce pg_index_name helper for Postgres index naming ([`222f362`](https://github.com/OpenG2P/registry-platform/commit/222f3620b401df5db1dfcb2e26aeb9d0d2302e36))
+- feat(workflow): add support for branch 1.3 in functional gate ([`3a18d64`](https://github.com/OpenG2P/registry-platform/commit/3a18d646ec03e75e1da2e8fdf6970480d022d549))
 
 <a id="v-1-3-0-rc-887"></a>
 
