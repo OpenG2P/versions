@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.67`](#v-0-0-0-develop-67) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.65`](#v-0-0-0-develop-65) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.62`](#v-0-0-0-develop-62) | 2026-12-08 | develop |  |
@@ -25,9 +26,28 @@ _Published automatically._
 | [`0.0.0-develop.46`](#v-0-0-0-develop-46) | 2026-11-23 | develop |  |
 | [`0.0.0-develop.45`](#v-0-0-0-develop-45) | 2026-11-20 | develop |  |
 | [`0.0.0-develop.44`](#v-0-0-0-develop-44) | 2026-11-07 | develop |  |
-| [`0.0.0-develop.43`](#v-0-0-0-develop-43) | 2026-10-28 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-67"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.67 (2026-12-09)
+
+_commit `975c5b9` · changes since 0.0.0-develop.65_
+<!-- build:0.0.0-develop.67 revision:975c5b9c0d896ed4bf029676d9290454e87d8160 ts:1796792969 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.67](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.67.tgz)
+
+### Summary
+
+- **Major:** Registry platform 1.3.0-rc.895 introduces a significant change by removing the end-to-end testing tier, leaving only smoke checks for sanity validation.
+- Data handling: The data scope list is now always served without a signature, with the previous switch functionality removed. 
+- Testing adjustments: The runE2e override has been eliminated, aligning with the platform's focus on smoke checks only.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.895 (sanity is smoke checks only, its e2e tier removed; the data scope list always served without a signature, its switch removed) ([`975c5b9`](https://github.com/OpenG2P/crop-sown-registry/commit/975c5b9c0d896ed4bf029676d9290454e87d8160))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sanity: runE2e override dropped with the platform's e2e tier; smoke checks only ([`822d6db`](https://github.com/OpenG2P/crop-sown-registry/commit/822d6dbdb1fc11896f28e3d5fae12f9564211f4b))
 
 <a id="v-0-0-0-develop-65"></a>
 
@@ -294,25 +314,6 @@ _commit `79c4cc3` · changes since 0.0.0-develop.43_
 ### Changes
 
 - Bumped up RP to 0.0.0-develop.716 ([`79c4cc3`](https://github.com/OpenG2P/crop-sown-registry/commit/79c4cc3566788ff328290c58be56a75a42b8a111))
-
-<a id="v-0-0-0-develop-43"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.43 (2026-10-28)
-
-_commit `83f5f7e` · changes since 0.0.0-develop.41_
-<!-- build:0.0.0-develop.43 revision:83f5f7e4a81e1d0b58a83b4da511c54c6eeab5f5 ts:1793152481 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.43](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.43.tgz)
-
-### Summary
-
-- **Major:** Updated RP to version 0.0.0-develop.625, introducing significant changes to the registry.
-- Data model adjustment: changed `consentSubjectIdTypes` from UIN to FAYDA_FAN for improved consent lookup functionality.
-
-### Changes
-
-- Bumped up RP to 0.0.0-develop.625 ([`83f5f7e`](https://github.com/OpenG2P/crop-sown-registry/commit/83f5f7e4a81e1d0b58a83b4da511c54c6eeab5f5))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Chart: consentSubjectIdTypes UIN → FAYDA_FAN for consent lookup ([`dba6bb2`](https://github.com/OpenG2P/crop-sown-registry/commit/dba6bb289f086ab0ee45c79f20642f385f69ea61))
 
 ---
 
