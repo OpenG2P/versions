@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.358`](#v-0-0-0-develop-358) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.357`](#v-0-0-0-develop-357) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.354`](#v-0-0-0-develop-354) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.352`](#v-0-0-0-develop-352) | 2026-12-01 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`0.0.0-develop.333`](#v-0-0-0-develop-333) | 2026-11-07 | develop |  |
 | [`0.0.0-develop.332`](#v-0-0-0-develop-332) | 2026-11-02 | develop |  |
 | [`0.0.0-develop.329`](#v-0-0-0-develop-329) | 2026-10-28 | develop |  |
-| [`0.0.0-develop.327`](#v-0-0-0-develop-327) | 2026-10-21 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,19 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-358"></a>
+
+## commons — develop 0.0.0-develop.358 (2026-12-09)
+
+_commit `635f249` · changes since 0.0.0-develop.357_
+<!-- build:0.0.0-develop.358 revision:635f2495c7d6d78334fda21974559ffb6a59c03c ts:1796779548 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.358](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.358.tgz) · [openg2p-commons-services 0.0.0-develop.358](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.358.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services form: plainer Exchange Role and Partner Consent Portal descriptions; national-ID login question removed (YAML only; always on at the Exchange); group eSignet (was National ID login) ([`635f249`](https://github.com/OpenG2P/commons/commit/635f2495c7d6d78334fda21974559ffb6a59c03c))
+
 <a id="v-0-0-0-develop-357"></a>
 
 ## commons — develop 0.0.0-develop.357 (2026-12-08)
@@ -1021,25 +1034,6 @@ _commit `7689a78` · changes since 0.0.0-develop.327_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons: Partner Management develop.33, Consent Manager develop.86 ([`7689a78`](https://github.com/OpenG2P/commons/commit/7689a788f0f692a76f4ece2a562616db38082278))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons: Master Data develop.118 (CONSENT_PURPOSE, SUBJECT_ID_TYPE), Partner Management develop.32 (one policy per use case, catalogue dropdowns), Consent Manager develop.83 (full policy reference) ([`2534fdb`](https://github.com/OpenG2P/commons/commit/2534fdb4b934cd6c6827d07ac91216315bc938b3))
-
-<a id="v-0-0-0-develop-327"></a>
-
-## commons — develop 0.0.0-develop.327 (2026-10-21)
-
-_commit `d9c2598` · changes since 0.0.0-develop.325_
-<!-- build:0.0.0-develop.327 revision:d9c2598b9879ad597996d13948c60e4264e3032d ts:1792544050 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.327](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.327.tgz) · [openg2p-commons-services 0.0.0-develop.327](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.327.tgz)
-
-### Summary
-
-- **Major:** Removed CM AWE policy-approval wiring, redefining Partner Management to focus on partners, keys, and access policies.
-- Dependency updates: Bumped up PM and CM versions to ensure compatibility and leverage new features.
-
-### Changes
-
-- Bumped up PM, CM. ([`d9c2598`](https://github.com/OpenG2P/commons/commit/d9c2598b9879ad597996d13948c60e4264e3032d))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM AWE policy-approval wiring removed; Partner Management described as partners, keys and access policies ([`c48eb1c`](https://github.com/OpenG2P/commons/commit/c48eb1cca5331a3c06e962788cd000a741cbc043))
 
 ---
 
