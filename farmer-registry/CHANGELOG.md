@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.448`](#v-0-0-0-develop-448) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.446`](#v-0-0-0-develop-446) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.445`](#v-0-0-0-develop-445) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.443`](#v-0-0-0-develop-443) | 2026-12-08 | develop |  |
@@ -30,7 +31,6 @@ _Published automatically._
 | [`1.2.1-rc.347`](#v-1-2-1-rc-347) | 2026-11-18 | release candidate |  |
 | [`1.2.1-rc.345`](#v-1-2-1-rc-345) | 2026-11-17 | release candidate |  |
 | [`1.2.1-rc.342`](#v-1-2-1-rc-342) | 2026-11-11 | release candidate |  |
-| [`0.0.0-develop.283`](#v-0-0-0-develop-283) | 2026-11-07 | develop |  |
 | [`1.2.1-rc.326`](#v-1-2-1-rc-326) | 2026-11-04 | release candidate |  |
 | [`1.2.1-rc.210`](#v-1-2-1-rc-210) | 2026-10-30 | release candidate |  |
 | [`1.2.1-rc.199`](#v-1-2-1-rc-199) | 2026-10-27 | release candidate |  |
@@ -738,6 +738,26 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-448"></a>
+
+## farmer-registry — develop 0.0.0-develop.448 (2026-12-09)
+
+_commit `cda8a12` · changes since 0.0.0-develop.446_
+<!-- build:0.0.0-develop.448 revision:cda8a1223dada272c9614b880c5f692fe20c8ae6 ts:1796782352 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.448](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.448.tgz)
+
+### Summary
+
+- **Major:** Registry platform upgraded to 1.3.0-rc.893, enabling ODK Central pull by default and removing the form question.
+- Removal of FR's own end-to-end sanity image and tests, including platform smoke tests and bulk demo data, with the platform's e2e tier disabled.
+- UI rebuilt using the updated registry platform version.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.893 (activity registers: ODK Central pull on by default, its form question removed) ([`cda8a12`](https://github.com/OpenG2P/farmer-registry/commit/cda8a1223dada272c9614b880c5f692fe20c8ae6))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) FR's own e2e sanity image and tests removed (platform smoke tests from the platform image; the platform's e2e tier off, runE2e false); bulk demo data removed; UI built from registry platform 1.3 ([`b28991c`](https://github.com/OpenG2P/farmer-registry/commit/b28991ca963f98a56575c4c9ed4a781cdde29367))
+
 <a id="v-0-0-0-develop-446"></a>
 
 ## farmer-registry — develop 0.0.0-develop.446 (2026-12-09)
@@ -1115,19 +1135,6 @@ _commit `fb7b90b` · changes since 0.0.0-develop.283_
 ### Changes
 
 - [G2P-4929](https://openg2p.atlassian.net/browse/G2P-4929) Move to registry platform 0.0.0-develop.721 ([`fb7b90b`](https://github.com/OpenG2P/farmer-registry/commit/fb7b90bad86bdbd646a686970bbb3d90584059d0))
-
-<a id="v-0-0-0-develop-283"></a>
-
-## farmer-registry — develop 0.0.0-develop.283 (2026-11-07)
-
-_commit `fad6a40` · changes since 0.0.0-develop.282_
-<!-- build:0.0.0-develop.283 revision:fad6a40bc2bbda64c1584151e6e0542a2fbc9539 ts:1794010765 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.283](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.283.tgz)
-
-### Changes
-
-- Bumped up RP to 0.0.0-develop.716 ([`fad6a40`](https://github.com/OpenG2P/farmer-registry/commit/fad6a40bc2bbda64c1584151e6e0542a2fbc9539))
 
 ---
 
