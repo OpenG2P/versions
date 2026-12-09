@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.27`](#v-0-0-0-develop-27) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.26`](#v-0-0-0-develop-26) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.23`](#v-0-0-0-develop-23) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.22`](#v-0-0-0-develop-22) | 2026-12-09 | develop |  |
@@ -27,6 +28,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-27"></a>
+
+## agents-registry — develop 0.0.0-develop.27 (2026-12-09)
+
+_commit `9f7aec8` · changes since 0.0.0-develop.26_
+<!-- build:0.0.0-develop.27 revision:9f7aec8850e41db092a810836c4712651d48d19c ts:1796797532 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.27](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.27.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Register tabs: the label is the tab_id (a translation key, as the platform requires) and the tab text its English translation, so a record no longer fails with SYS-ERR-001 once its tabs are cached ([`9f7aec8`](https://github.com/OpenG2P/agents-registry/commit/9f7aec8850e41db092a810836c4712651d48d19c))
 
 <a id="v-0-0-0-develop-26"></a>
 
