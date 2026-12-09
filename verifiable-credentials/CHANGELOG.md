@@ -6,12 +6,26 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.18`](#v-0-0-0-develop-18) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.17`](#v-0-0-0-develop-17) | 2026-09-10 | develop |  |
 | [`0.0.0-develop.16`](#v-0-0-0-develop-16) | 2026-09-01 | develop |  |
 | [`0.0.0-develop.15`](#v-0-0-0-develop-15) | 2026-08-31 | develop |  |
 | [`0.0.0-develop.14`](#v-0-0-0-develop-14) | 2026-08-28 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-18"></a>
+
+## verifiable-credentials — develop 0.0.0-develop.18 (2026-12-09)
+
+_commit `c8ae743` · changes since 0.0.0-develop.17_
+<!-- build:0.0.0-develop.18 revision:c8ae743df9fa0b97063ebce1afd03cb8be3512bc ts:1796781338 -->
+
+**Charts:** [openg2p-inji-certify 0.0.0-develop.18](https://openg2p.github.io/openg2p-helm/openg2p-inji-certify-0.0.0-develop.18.tgz) · [openg2p-inji-verify 0.0.0-develop.18](https://openg2p.github.io/openg2p-helm/openg2p-inji-verify-0.0.0-develop.18.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Inji Certify: route /.well-known/openid-credential-issuer and /.well-known/oauth-authorization-server to Certify, so a wallet can read the issuer metadata from the bare issuer URL (404 before) ([`c8ae743`](https://github.com/OpenG2P/verifiable-credentials/commit/c8ae743df9fa0b97063ebce1afd03cb8be3512bc))
 
 <a id="v-0-0-0-develop-17"></a>
 
