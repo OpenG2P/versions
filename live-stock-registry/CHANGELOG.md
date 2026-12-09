@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.18`](#v-0-0-0-develop-18) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.17`](#v-0-0-0-develop-17) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.15`](#v-0-0-0-develop-15) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.14`](#v-0-0-0-develop-14) | 2026-12-09 | develop |  |
@@ -21,6 +22,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-26 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-18"></a>
+
+## live-stock-registry — develop 0.0.0-develop.18 (2026-12-09)
+
+_commit `c386410` · changes since 0.0.0-develop.17_
+<!-- build:0.0.0-develop.18 revision:c3864102e11e608081dcac80ee66c660c720db49 ts:1796797550 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.18](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.18.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Register tabs: the label is the tab_id (a translation key, as the platform requires) and the tab text its English translation, so a record no longer fails with SYS-ERR-001 once its tabs are cached ([`c386410`](https://github.com/OpenG2P/live-stock-registry/commit/c3864102e11e608081dcac80ee66c660c720db49))
 
 <a id="v-0-0-0-develop-17"></a>
 
