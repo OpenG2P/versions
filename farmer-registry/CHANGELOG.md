@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.446`](#v-0-0-0-develop-446) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.445`](#v-0-0-0-develop-445) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.443`](#v-0-0-0-develop-443) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.441`](#v-0-0-0-develop-441) | 2026-12-08 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`0.0.0-develop.283`](#v-0-0-0-develop-283) | 2026-11-07 | develop |  |
 | [`1.2.1-rc.326`](#v-1-2-1-rc-326) | 2026-11-04 | release candidate |  |
 | [`1.2.1-rc.210`](#v-1-2-1-rc-210) | 2026-10-30 | release candidate |  |
-| [`0.0.0-develop.282`](#v-0-0-0-develop-282) | 2026-10-28 | develop |  |
 | [`1.2.1-rc.199`](#v-1-2-1-rc-199) | 2026-10-27 | release candidate |  |
 | [`1.2.1-rc.194`](#v-1-2-1-rc-194) | 2026-10-26 | release candidate |  |
 | [`1.2.1-rc.192`](#v-1-2-1-rc-192) | 2026-10-23 | release candidate |  |
@@ -738,6 +738,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-446"></a>
+
+## farmer-registry — develop 0.0.0-develop.446 (2026-12-09)
+
+_commit `49c1d7c` · changes since 0.0.0-develop.445_
+<!-- build:0.0.0-develop.446 revision:49c1d7cd1dd5b7e3fafd318111cf06fc71c77a79 ts:1796731981 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.446](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.446.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.892 (register index names within PostgreSQL's limit; optional LOAD_AWE_POLICIES seed switch, default unchanged) ([`49c1d7c`](https://github.com/OpenG2P/farmer-registry/commit/49c1d7cd1dd5b7e3fafd318111cf06fc71c77a79))
+
 <a id="v-0-0-0-develop-445"></a>
 
 ## farmer-registry — develop 0.0.0-develop.445 (2026-12-08)
@@ -1115,25 +1128,6 @@ _commit `fad6a40` · changes since 0.0.0-develop.282_
 ### Changes
 
 - Bumped up RP to 0.0.0-develop.716 ([`fad6a40`](https://github.com/OpenG2P/farmer-registry/commit/fad6a40bc2bbda64c1584151e6e0542a2fbc9539))
-
-<a id="v-0-0-0-develop-282"></a>
-
-## farmer-registry — develop 0.0.0-develop.282 (2026-10-28)
-
-_commit `4fd95fe` · changes since 0.0.0-develop.280_
-<!-- build:0.0.0-develop.282 revision:4fd95fed12667819bfc3d40bc7ae5cce2bd597b7 ts:1793152526 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.282](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.282.tgz)
-
-### Summary
-
-- Dependency update: bumped RP to version 0.0.0-develop.625.
-- Data model change: updated consent lookup from UIN to FAYDA_FAN for consentSubjectIdTypes.
-
-### Changes
-
-- Bumped up RP to 0.0.0-develop.625 ([`4fd95fe`](https://github.com/OpenG2P/farmer-registry/commit/4fd95fed12667819bfc3d40bc7ae5cce2bd597b7))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Chart: consentSubjectIdTypes UIN → FAYDA_FAN for consent lookup ([`1898811`](https://github.com/OpenG2P/farmer-registry/commit/18988112f4a82578803345b1b094f30158af82e5))
 
 ---
 
