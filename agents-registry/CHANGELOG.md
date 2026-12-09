@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.22`](#v-0-0-0-develop-22) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.21`](#v-0-0-0-develop-21) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.20`](#v-0-0-0-develop-20) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.18`](#v-0-0-0-develop-18) | 2026-12-08 | develop |  |
@@ -24,6 +25,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-22"></a>
+
+## agents-registry — develop 0.0.0-develop.22 (2026-12-09)
+
+_commit `48a71f0` · changes since 0.0.0-develop.21_
+<!-- build:0.0.0-develop.22 revision:48a71f04628fe4e5eb1b145de48b8da9635f0779 ts:1796782352 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.22](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.22.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.893 (activity registers: ODK Central pull on by default, its form question removed) ([`48a71f0`](https://github.com/OpenG2P/agents-registry/commit/48a71f04628fe4e5eb1b145de48b8da9635f0779))
 
 <a id="v-0-0-0-develop-21"></a>
 
