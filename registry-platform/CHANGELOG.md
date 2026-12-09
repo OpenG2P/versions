@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0-rc.893`](#v-1-3-0-rc-893) | 2026-12-09 | release candidate |  |
 | [`1.3.0-rc.892`](#v-1-3-0-rc-892) | 2026-12-08 | release candidate |  |
 | [`1.3.0-rc.887`](#v-1-3-0-rc-887) | 2026-12-08 | release candidate |  |
 | [`1.3.0-rc.885`](#v-1-3-0-rc-885) | 2026-12-08 | release candidate |  |
@@ -641,6 +642,19 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-0-rc-893"></a>
+
+## registry-platform 1.3.0-rc.893 — 2026-12-09
+
+_commit `908c8dc` · changes since 1.3.0-rc.892_
+<!-- build:1.3.0-rc.893 revision:908c8dc116f8a68ad2c4f9e1b230f856bf9941fe ts:1796781808 -->
+
+**Chart:** [openg2p-registry 1.3.0-rc.893](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.0-rc.893.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Activity registers: ODK Central pull on by default (it reads only activated form mappings, so it is idle without one); "Pull submissions from ODK Central" removed from the form ([`908c8dc`](https://github.com/OpenG2P/registry-platform/commit/908c8dc116f8a68ad2c4f9e1b230f856bf9941fe))
 
 <a id="v-1-3-0-rc-892"></a>
 
