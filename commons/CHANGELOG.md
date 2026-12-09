@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.360`](#v-0-0-0-develop-360) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.358`](#v-0-0-0-develop-358) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.357`](#v-0-0-0-develop-357) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.354`](#v-0-0-0-develop-354) | 2026-12-08 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`0.0.0-develop.334`](#v-0-0-0-develop-334) | 2026-11-09 | develop |  |
 | [`0.0.0-develop.333`](#v-0-0-0-develop-333) | 2026-11-07 | develop |  |
 | [`0.0.0-develop.332`](#v-0-0-0-develop-332) | 2026-11-02 | develop |  |
-| [`0.0.0-develop.329`](#v-0-0-0-develop-329) | 2026-10-28 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,25 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-360"></a>
+
+## commons — develop 0.0.0-develop.360 (2026-12-09)
+
+_commit `cf0c5d3` · changes since 0.0.0-develop.358_
+<!-- build:0.0.0-develop.360 revision:cf0c5d39802e766100d9356268119e06c3964678 ts:1796798320 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.360](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.360.tgz) · [openg2p-commons-services 0.0.0-develop.360](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.360.tgz)
+
+### Summary
+
+- **Major:** Introduced Inji Certify and Inji Verify 0.0.0-develop.18, enabling wallet discovery documents to be served directly from the issuer's base URL, enhancing interoperability with OpenID and OAuth standards.
+- Dependency updates: PM version bumped to the latest, ensuring compatibility and access to recent features and fixes.
+
+### Changes
+
+- PM bumped up. ([`cf0c5d3`](https://github.com/OpenG2P/commons/commit/cf0c5d39802e766100d9356268119e06c3964678))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Inji Certify and Inji Verify 0.0.0-develop.18: Certify serves the wallet discovery documents at the issuer's bare URL (/.well-known/openid-credential-issuer, /.well-known/oauth-authorization-server) ([`0508412`](https://github.com/OpenG2P/commons/commit/05084127e3844908d8353cb0c095e7fc3911ded2))
+
 <a id="v-0-0-0-develop-358"></a>
 
 ## commons — develop 0.0.0-develop.358 (2026-12-09)
@@ -1015,25 +1034,6 @@ _commit `cee0f02` · changes since 0.0.0-develop.329_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: partner-management develop.35, consent-manager develop.89 (Composite onboarded at install from its JWKS URL; partner realm attribute and mapper) ([`cee0f02`](https://github.com/OpenG2P/commons/commit/cee0f0284b876ddc2244be2969bde3544f6dafe5))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services form: partner portal realm set up at install; users added in Keycloak ([`3b3978d`](https://github.com/OpenG2P/commons/commit/3b3978da587aa6392060c5bf5821a3b3bdcf74e1))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Exchange questions under global.agriStackExchange so PM sees the role; PM bootstraps PARTNER_AGRI_COMPOSITE from the Composite's JWKS URL (exchange: in-cluster; department: the Exchange's public host); Composite JWKS URL field ([`911a2cd`](https://github.com/OpenG2P/commons/commit/911a2cd1dcecae7aca485aaa1ec6a99e5041ba9b))
-
-<a id="v-0-0-0-develop-329"></a>
-
-## commons — develop 0.0.0-develop.329 (2026-10-28)
-
-_commit `7689a78` · changes since 0.0.0-develop.327_
-<!-- build:0.0.0-develop.329 revision:7689a788f0f692a76f4ece2a562616db38082278 ts:1793152614 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.329](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.329.tgz) · [openg2p-commons-services 0.0.0-develop.329](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.329.tgz)
-
-### Summary
-
-- New features: Introduced Partner Management with one policy per use case and catalogue dropdowns, and enhanced Consent Manager with full policy reference.
-- Data model updates: Added CONSENT_PURPOSE and SUBJECT_ID_TYPE to Master Data, improving data structure for consent management.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons: Partner Management develop.33, Consent Manager develop.86 ([`7689a78`](https://github.com/OpenG2P/commons/commit/7689a788f0f692a76f4ece2a562616db38082278))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons: Master Data develop.118 (CONSENT_PURPOSE, SUBJECT_ID_TYPE), Partner Management develop.32 (one policy per use case, catalogue dropdowns), Consent Manager develop.83 (full policy reference) ([`2534fdb`](https://github.com/OpenG2P/commons/commit/2534fdb4b934cd6c6827d07ac91216315bc938b3))
 
 ---
 
