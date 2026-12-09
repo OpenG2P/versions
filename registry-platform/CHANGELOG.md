@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0-rc.894`](#v-1-3-0-rc-894) | 2026-12-09 | release candidate |  |
 | [`1.3.0-rc.893`](#v-1-3-0-rc-893) | 2026-12-09 | release candidate |  |
 | [`1.3.0-rc.892`](#v-1-3-0-rc-892) | 2026-12-08 | release candidate |  |
 | [`1.3.0-rc.887`](#v-1-3-0-rc-887) | 2026-12-08 | release candidate |  |
@@ -642,6 +643,19 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-0-rc-894"></a>
+
+## registry-platform 1.3.0-rc.894 — 2026-12-09
+
+_commit `c9ad50f` · changes since 1.3.0-rc.893_
+<!-- build:1.3.0-rc.894 revision:c9ad50fdbfb8d737590ddd053e72ff0479599834 ts:1796790588 -->
+
+**Chart:** [openg2p-registry 1.3.0-rc.894](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.0-rc.894.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sanity: e2e tier removed (its tests and harness, the PM and data seed Jobs, the Run Full E2E and AWE Settle Timeout questions and their values); the smoke checks stay on by default and the image runs tests/test_smoke.py only. Functional tests untouched ([`c9ad50f`](https://github.com/OpenG2P/registry-platform/commit/c9ad50fdbfb8d737590ddd053e72ff0479599834))
 
 <a id="v-1-3-0-rc-893"></a>
 
