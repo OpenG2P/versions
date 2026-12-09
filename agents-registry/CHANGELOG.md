@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.21`](#v-0-0-0-develop-21) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.20`](#v-0-0-0-develop-20) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.18`](#v-0-0-0-develop-18) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.17`](#v-0-0-0-develop-17) | 2026-11-30 | develop |  |
@@ -23,6 +24,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-21"></a>
+
+## agents-registry — develop 0.0.0-develop.21 (2026-12-09)
+
+_commit `304b98b` · changes since 0.0.0-develop.20_
+<!-- build:0.0.0-develop.21 revision:304b98bf5be96766ac3865396d35679a6645f057 ts:1796731981 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.21](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.21.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.892 (register index names within PostgreSQL's limit; optional LOAD_AWE_POLICIES seed switch, default unchanged) ([`304b98b`](https://github.com/OpenG2P/agents-registry/commit/304b98bf5be96766ac3865396d35679a6645f057))
 
 <a id="v-0-0-0-develop-20"></a>
 
