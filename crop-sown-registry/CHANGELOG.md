@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.65`](#v-0-0-0-develop-65) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.62`](#v-0-0-0-develop-62) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.60`](#v-0-0-0-develop-60) | 2026-12-08 | develop |  |
@@ -25,9 +26,27 @@ _Published automatically._
 | [`0.0.0-develop.45`](#v-0-0-0-develop-45) | 2026-11-20 | develop |  |
 | [`0.0.0-develop.44`](#v-0-0-0-develop-44) | 2026-11-07 | develop |  |
 | [`0.0.0-develop.43`](#v-0-0-0-develop-43) | 2026-10-28 | develop |  |
-| [`0.0.0-develop.41`](#v-0-0-0-develop-41) | 2026-10-21 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-65"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.65 (2026-12-09)
+
+_commit `64a22f2` · changes since 0.0.0-develop.63_
+<!-- build:0.0.0-develop.65 revision:64a22f2a9857e9ee8b1848524aec9019ae0a93a5 ts:1796782352 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.65](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.65.tgz)
+
+### Summary
+
+- **Major:** Upgraded to Registry platform 1.3.0-rc.893, enabling ODK Central pull by default and removing the associated form question requirement.
+- UI enhancements: Built from the new registry platform 1.3, updating dependencies to reflect the latest version.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.893 (activity registers: ODK Central pull on by default, its form question removed); chart comments say the pull needs no question ([`64a22f2`](https://github.com/OpenG2P/crop-sown-registry/commit/64a22f2a9857e9ee8b1848524aec9019ae0a93a5))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) UI built from registry platform 1.3 (deps.json ref, was develop) ([`bc72e1b`](https://github.com/OpenG2P/crop-sown-registry/commit/bc72e1b86ab9dff47dd165ad09bdab7bb4cf0259))
 
 <a id="v-0-0-0-develop-63"></a>
 
@@ -294,27 +313,6 @@ _commit `83f5f7e` · changes since 0.0.0-develop.41_
 
 - Bumped up RP to 0.0.0-develop.625 ([`83f5f7e`](https://github.com/OpenG2P/crop-sown-registry/commit/83f5f7e4a81e1d0b58a83b4da511c54c6eeab5f5))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Chart: consentSubjectIdTypes UIN → FAYDA_FAN for consent lookup ([`dba6bb2`](https://github.com/OpenG2P/crop-sown-registry/commit/dba6bb289f086ab0ee45c79f20642f385f69ea61))
-
-<a id="v-0-0-0-develop-41"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.41 (2026-10-21)
-
-_commit `b2335d1` · changes since 0.0.0-develop.38_
-<!-- build:0.0.0-develop.41 revision:b2335d1b7ce606fa1c4cb91abf6238e08211b468 ts:1792544087 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.41](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.41.tgz)
-
-### Summary
-
-- **Major:** Updated the registry configuration for CSR seed to support insert-or-update for themes, theme values, and languages, ensuring safe re-runs similar to the Farmer Registry.
-- Enhanced CSR form functionality by establishing database mapping for ODK descriptions, although a user interface is not yet implemented.
-- Version bump to RP 0.0.0-develop.621 to reflect recent changes and improvements.
-
-### Changes
-
-- Bumped up RP to 0.0.0-develop.621 ([`b2335d1`](https://github.com/OpenG2P/crop-sown-registry/commit/b2335d1b7ce606fa1c4cb91abf6238e08211b468))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CSR seed: registry configuration, themes, theme values and languages are insert-or-update (safe to re-run, as in the Farmer Registry) ([`60b7268`](https://github.com/OpenG2P/crop-sown-registry/commit/60b72687cb6ce95ef391729691b5900f8348c8ba))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CSR form: ODK description — the form mapping is set in the database (no screen yet) ([`1588a79`](https://github.com/OpenG2P/crop-sown-registry/commit/1588a79718d5e8efd3a9eadbcec15d2ff2c3313a))
 
 ---
 
