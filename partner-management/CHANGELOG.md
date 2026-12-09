@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.47`](#v-0-0-0-develop-47) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.46`](#v-0-0-0-develop-46) | 2026-12-07 | develop |  |
 | [`0.0.0-develop.45`](#v-0-0-0-develop-45) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.44`](#v-0-0-0-develop-44) | 2026-12-01 | develop |  |
@@ -35,7 +36,6 @@ _Published automatically._
 | [`1.0.0-rc.25`](#v-1-0-0-rc-25) | 2026-09-01 | release candidate |  |
 | [`0.0.0-develop.26`](#v-0-0-0-develop-26) | 2026-09-01 | develop | Marking this as a working version before major changes are done |
 | [`1.0.0-rc.24`](#v-1-0-0-rc-24) | 2026-09-01 | release candidate |  |
-| [`0.0.0-develop.24`](#v-0-0-0-develop-24) | 2026-08-28 | develop |  |
 
 # Releases
 
@@ -286,6 +286,19 @@ _commit `bb96ff2` · changes since 0.0.0-develop.24_
 _No new commits since 0.0.0-develop.24._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-47"></a>
+
+## partner-management — develop 0.0.0-develop.47 (2026-12-09)
+
+_commit `fd3ca01` · changes since 0.0.0-develop.46_
+<!-- build:0.0.0-develop.47 revision:fd3ca01ffca5f5971e26fe791205a5282a55615b ts:1796792300 -->
+
+**Chart:** [partner-management 0.0.0-develop.47](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.47.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Catalogue Sources: registries serve their data scope list without a signature; only an older registry needs its unsigned read switched on ([`fd3ca01`](https://github.com/OpenG2P/partner-management/commit/fd3ca01ffca5f5971e26fe791205a5282a55615b))
 
 <a id="v-0-0-0-develop-46"></a>
 
@@ -549,19 +562,6 @@ _commit `11b3618` · changes since 0.0.0-develop.24_
 ### Changes
 
 - [G2P-5605](https://openg2p.atlassian.net/browse/G2P-5605) bump ui dependencies to clear open security advisories ([`f383795`](https://github.com/OpenG2P/partner-management/commit/f383795af4f9fb9a607c5dcc78859be945584706))
-
-<a id="v-0-0-0-develop-24"></a>
-
-## partner-management — develop 0.0.0-develop.24 (2026-08-28)
-
-_commit `bb96ff2` · changes since 0.0.0-develop.23_
-<!-- build:0.0.0-develop.24 revision:bb96ff24d1d64538d361ad065707729a668b214c ts:1787913288 -->
-
-**Chart:** [partner-management 0.0.0-develop.24](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.24.tgz)
-
-### Changes
-
-- [G2P-5605](https://openg2p.atlassian.net/browse/G2P-5605) fix InvalidImageName in the keycloak-service-account-role job ([`bb96ff2`](https://github.com/OpenG2P/partner-management/commit/bb96ff24d1d64538d361ad065707729a668b214c))
 
 ---
 
