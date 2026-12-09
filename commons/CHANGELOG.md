@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.361`](#v-0-0-0-develop-361) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.360`](#v-0-0-0-develop-360) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.358`](#v-0-0-0-develop-358) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.357`](#v-0-0-0-develop-357) | 2026-12-08 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`0.0.0-develop.335`](#v-0-0-0-develop-335) | 2026-11-09 | develop |  |
 | [`0.0.0-develop.334`](#v-0-0-0-develop-334) | 2026-11-09 | develop |  |
 | [`0.0.0-develop.333`](#v-0-0-0-develop-333) | 2026-11-07 | develop |  |
-| [`0.0.0-develop.332`](#v-0-0-0-develop-332) | 2026-11-02 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,19 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-361"></a>
+
+## commons — develop 0.0.0-develop.361 (2026-12-09)
+
+_commit `45a2abf` · changes since 0.0.0-develop.360_
+<!-- build:0.0.0-develop.361 revision:45a2abf59b5950bd804881ea6bf9d42ab5738f20 ts:1796801754 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.361](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.361.tgz) · [openg2p-commons-services 0.0.0-develop.361](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.361.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Consent Manager 0.0.0-develop.104 (sanity is smoke and contract checks only): its Run E2E question and the seed-only settings removed ([`45a2abf`](https://github.com/OpenG2P/commons/commit/45a2abf59b5950bd804881ea6bf9d42ab5738f20))
+
 <a id="v-0-0-0-develop-360"></a>
 
 ## commons — develop 0.0.0-develop.360 (2026-12-09)
@@ -1012,28 +1025,6 @@ _commit `48027c0` · changes since 0.0.0-develop.332_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: iam develop.147, consent-manager develop.92, partner-management develop.36, awe develop.95, master-data develop.119, keycloak-init develop.61 (both charts) ([`48027c0`](https://github.com/OpenG2P/commons/commit/48027c057cc920c67794652b5f683bd376905738))
-
-<a id="v-0-0-0-develop-332"></a>
-
-## commons — develop 0.0.0-develop.332 (2026-11-02)
-
-_commit `cee0f02` · changes since 0.0.0-develop.329_
-<!-- build:0.0.0-develop.332 revision:cee0f0284b876ddc2244be2969bde3544f6dafe5 ts:1793585830 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.332](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.332.tgz) · [openg2p-commons-services 0.0.0-develop.332](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.332.tgz)
-
-### Summary
-
-- **Major:** Integration of partner-management and consent-manager services with composite onboarding from JWKS URL, enhancing partner realm attributes and mappers.
-- Setup of partner portal realm during installation, including user addition in Keycloak for streamlined access management.
-- Configuration of Exchange questions under global.agriStackExchange to improve visibility for partner management, with bootstrapping of PARTNER_AGRI_COMPOSITE from the Composite's JWKS URL.
-- Introduction of a Composite JWKS URL field to facilitate easier integration and management of partner services.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: partner-management develop.35, consent-manager develop.89 (Composite onboarded at install from its JWKS URL; partner realm attribute and mapper) ([`cee0f02`](https://github.com/OpenG2P/commons/commit/cee0f0284b876ddc2244be2969bde3544f6dafe5))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services form: partner portal realm set up at install; users added in Keycloak ([`3b3978d`](https://github.com/OpenG2P/commons/commit/3b3978da587aa6392060c5bf5821a3b3bdcf74e1))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Exchange questions under global.agriStackExchange so PM sees the role; PM bootstraps PARTNER_AGRI_COMPOSITE from the Composite's JWKS URL (exchange: in-cluster; department: the Exchange's public host); Composite JWKS URL field ([`911a2cd`](https://github.com/OpenG2P/commons/commit/911a2cd1dcecae7aca485aaa1ec6a99e5041ba9b))
 
 ---
 
