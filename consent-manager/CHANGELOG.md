@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.104`](#v-0-0-0-develop-104) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.103`](#v-0-0-0-develop-103) | 2026-12-07 | develop |  |
 | [`0.0.0-develop.102`](#v-0-0-0-develop-102) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.101`](#v-0-0-0-develop-101) | 2026-12-01 | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.82`](#v-0-0-0-develop-82) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.81`](#v-0-0-0-develop-81) | 2026-10-14 | develop |  |
 | [`0.0.0-develop.80`](#v-0-0-0-develop-80) | 2026-10-14 | develop |  |
-| [`0.0.0-develop.77`](#v-0-0-0-develop-77) | 2026-10-13 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-09-04 | release |  |
 | [`1.0.3-rc.63`](#v-1-0-3-rc-63) | 2026-09-04 | release candidate |  |
 | [`1.0.2`](#v-1-0-2) | 2026-09-01 | release |  |
@@ -333,6 +333,19 @@ _No new commits since 0.0.0-develop.57._
 
 # Develop builds
 
+<a id="v-0-0-0-develop-104"></a>
+
+## consent-manager — develop 0.0.0-develop.104 (2026-12-09)
+
+_commit `e540f55` · changes since 0.0.0-develop.103_
+<!-- build:0.0.0-develop.104 revision:e540f5512df2b30a5e58bece1b1f23cf7ca76f45 ts:1796799163 -->
+
+**Chart:** [openg2p-consent-manager 0.0.0-develop.104](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.104.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sanity is smoke and contract checks only: the e2e tier removed (its signed /validate test, Partner Management test partner seeding, test key, pm-seed Job, Run Full E2E option and seed-only settings); end-to-end flows belong to the automation suite ([`e540f55`](https://github.com/OpenG2P/consent-manager/commit/e540f5512df2b30a5e58bece1b1f23cf7ca76f45))
+
 <a id="v-0-0-0-develop-103"></a>
 
 ## consent-manager — develop 0.0.0-develop.103 (2026-12-07)
@@ -613,19 +626,6 @@ _commit `b616631` · changes since 0.0.0-develop.77_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM console: OpenG2P shell as in the Master Data UI and the partner portal — black left pane with the full logo and "Consent Manager", menu with icons, user, role and sign-out at the bottom (top bar on phones); lucide-react icons ([`b616631`](https://github.com/OpenG2P/consent-manager/commit/b616631ff3a4c3b786ced4d2d1ed8628dd69895b))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart form: "Exchange" capitalised as the module name in descriptions ([`008a890`](https://github.com/OpenG2P/consent-manager/commit/008a890057c75e230eb955a367d388486eb621a4))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart form: "Exchange Role" and group "Exchange" — consent tokens described for any data exchange (e.g. Agri Stack), not Agri Stack only ([`c1fde54`](https://github.com/OpenG2P/consent-manager/commit/c1fde54c33e4e3034e3055076f000f2252af83f6))
-
-<a id="v-0-0-0-develop-77"></a>
-
-## consent-manager — develop 0.0.0-develop.77 (2026-10-13)
-
-_commit `8393bc0` · changes since 0.0.0-develop.76_
-<!-- build:0.0.0-develop.77 revision:8393bc0934d6dd931cd4f4c5ecb4b6101e9edd05 ts:1791885334 -->
-
-**Chart:** [openg2p-consent-manager 0.0.0-develop.77](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.77.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart: Agri Stack Exchange Role (none | exchange | department) with working defaults: exchange issues as agri-stack-exchange-cm to agri-composite, and with the partner portal turns on the national-ID login, requires FARMER_ID and points at agri-composite.&lt;domain&gt;; department trusts agri-stack-exchange-cm / agri-composite with the JWKS at agrix.&lt;parent domain&gt; (or Exchange Domain); fields only override; explicit fields without a role work as before ([`8393bc0`](https://github.com/OpenG2P/consent-manager/commit/8393bc0934d6dd931cd4f4c5ecb4b6101e9edd05))
 
 ---
 
