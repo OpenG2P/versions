@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.23`](#v-0-0-0-develop-23) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.22`](#v-0-0-0-develop-22) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.21`](#v-0-0-0-develop-21) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.20`](#v-0-0-0-develop-20) | 2026-12-08 | develop |  |
@@ -25,6 +26,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-23"></a>
+
+## agents-registry — develop 0.0.0-develop.23 (2026-12-09)
+
+_commit `ab83b5a` · changes since 0.0.0-develop.22_
+<!-- build:0.0.0-develop.23 revision:ab83b5a66d2633ad4afb09473d828e9ef94bee2a ts:1796783473 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.23](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.23.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) UI built from registry platform 1.3 (deps.json refs, was develop) ([`ab83b5a`](https://github.com/OpenG2P/agents-registry/commit/ab83b5a66d2633ad4afb09473d828e9ef94bee2a))
 
 <a id="v-0-0-0-develop-22"></a>
 
