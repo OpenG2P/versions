@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.68`](#v-0-0-0-develop-68) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.67`](#v-0-0-0-develop-67) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.65`](#v-0-0-0-develop-65) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-09 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.47`](#v-0-0-0-develop-47) | 2026-11-23 | develop |  |
 | [`0.0.0-develop.46`](#v-0-0-0-develop-46) | 2026-11-23 | develop |  |
 | [`0.0.0-develop.45`](#v-0-0-0-develop-45) | 2026-11-20 | develop |  |
-| [`0.0.0-develop.44`](#v-0-0-0-develop-44) | 2026-11-07 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-68"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.68 (2026-12-09)
+
+_commit `a11f2c5` · changes since 0.0.0-develop.67_
+<!-- build:0.0.0-develop.68 revision:a11f2c522627e9cfa9ffd52b7f104f1905458d7c ts:1796806617 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.68](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.68.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Superset dashboards: Crop Area, Production and Yield, and Season Progress and Crop Health, on the crop season view (filters crop year, season, region, crop); bundle built by scripts/build_dashboards.py, shipped in a ConfigMap and imported by the platform's dashboards Job; test that the bundle matches the view ([`a11f2c5`](https://github.com/OpenG2P/crop-sown-registry/commit/a11f2c522627e9cfa9ffd52b7f104f1905458d7c))
 
 <a id="v-0-0-0-develop-67"></a>
 
@@ -301,19 +314,6 @@ _commit `320589c` · changes since 0.0.0-develop.44_
 ### Changes
 
 - [G2P-4929](https://openg2p.atlassian.net/browse/G2P-4929) Move to registry platform 0.0.0-develop.721 ([`320589c`](https://github.com/OpenG2P/crop-sown-registry/commit/320589c5100b894152848cd8a566f01e9d62c81b))
-
-<a id="v-0-0-0-develop-44"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.44 (2026-11-07)
-
-_commit `79c4cc3` · changes since 0.0.0-develop.43_
-<!-- build:0.0.0-develop.44 revision:79c4cc3566788ff328290c58be56a75a42b8a111 ts:1794011072 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.44](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.44.tgz)
-
-### Changes
-
-- Bumped up RP to 0.0.0-develop.716 ([`79c4cc3`](https://github.com/OpenG2P/crop-sown-registry/commit/79c4cc3566788ff328290c58be56a75a42b8a111))
 
 ---
 
