@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.13`](#v-0-0-0-develop-13) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.10`](#v-0-0-0-develop-10) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.9`](#v-0-0-0-develop-9) | 2026-11-30 | develop |  |
@@ -17,6 +18,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-26 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-13"></a>
+
+## live-stock-registry — develop 0.0.0-develop.13 (2026-12-09)
+
+_commit `50b3f70` · changes since 0.0.0-develop.12_
+<!-- build:0.0.0-develop.13 revision:50b3f70a18f1c83546249eec04f392e128da8059 ts:1796731981 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.13](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.13.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.892 (register index names within PostgreSQL's limit; optional LOAD_AWE_POLICIES seed switch, default unchanged) ([`50b3f70`](https://github.com/OpenG2P/live-stock-registry/commit/50b3f70a18f1c83546249eec04f392e128da8059))
 
 <a id="v-0-0-0-develop-12"></a>
 
