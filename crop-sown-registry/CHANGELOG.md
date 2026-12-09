@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.62`](#v-0-0-0-develop-62) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.60`](#v-0-0-0-develop-60) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.59`](#v-0-0-0-develop-59) | 2026-11-30 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.44`](#v-0-0-0-develop-44) | 2026-11-07 | develop |  |
 | [`0.0.0-develop.43`](#v-0-0-0-develop-43) | 2026-10-28 | develop |  |
 | [`0.0.0-develop.41`](#v-0-0-0-develop-41) | 2026-10-21 | develop |  |
-| [`0.0.0-develop.38`](#v-0-0-0-develop-38) | 2026-10-19 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-63"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.63 (2026-12-09)
+
+_commit `5e44c92` · changes since 0.0.0-develop.62_
+<!-- build:0.0.0-develop.63 revision:5e44c9279a784710925d76179fcbd37d155946d6 ts:1796731981 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.63](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.63.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.892 (register index names within PostgreSQL's limit; optional LOAD_AWE_POLICIES seed switch, default unchanged) ([`5e44c92`](https://github.com/OpenG2P/crop-sown-registry/commit/5e44c9279a784710925d76179fcbd37d155946d6))
 
 <a id="v-0-0-0-develop-62"></a>
 
@@ -302,25 +315,6 @@ _commit `b2335d1` · changes since 0.0.0-develop.38_
 - Bumped up RP to 0.0.0-develop.621 ([`b2335d1`](https://github.com/OpenG2P/crop-sown-registry/commit/b2335d1b7ce606fa1c4cb91abf6238e08211b468))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CSR seed: registry configuration, themes, theme values and languages are insert-or-update (safe to re-run, as in the Farmer Registry) ([`60b7268`](https://github.com/OpenG2P/crop-sown-registry/commit/60b72687cb6ce95ef391729691b5900f8348c8ba))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CSR form: ODK description — the form mapping is set in the database (no screen yet) ([`1588a79`](https://github.com/OpenG2P/crop-sown-registry/commit/1588a79718d5e8efd3a9eadbcec15d2ff2c3313a))
-
-<a id="v-0-0-0-develop-38"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.38 (2026-10-19)
-
-_commit `9a2d71f` · changes since 0.0.0-develop.36_
-<!-- build:0.0.0-develop.38 revision:9a2d71fdf96048f95227be0d92dbe16770958138 ts:1792407977 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.38](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.38.tgz)
-
-### Summary
-
-- **Major:** Retired CROP_WHEAT in the ETH pack, replacing it with CROP_BREAD_WHEAT for sample crops.
-- Version bump to RP 0.0.0-develop.615.
-
-### Changes
-
-- Bumped up RP version to 0.0.0-develop.615. ([`9a2d71f`](https://github.com/OpenG2P/crop-sown-registry/commit/9a2d71fdf96048f95227be0d92dbe16770958138))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) sample crop CROP_WHEAT -&gt; CROP_BREAD_WHEAT (CROP_WHEAT retired in the ETH pack) ([`e758b63`](https://github.com/OpenG2P/crop-sown-registry/commit/e758b63da091cb0ce61f4b094fc874a513e9c24b))
 
 ---
 
