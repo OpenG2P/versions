@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.450`](#v-0-0-0-develop-450) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.448`](#v-0-0-0-develop-448) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.446`](#v-0-0-0-develop-446) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.445`](#v-0-0-0-develop-445) | 2026-12-08 | develop |  |
@@ -26,7 +27,6 @@ _Published automatically._
 | [`0.0.0-develop.288`](#v-0-0-0-develop-288) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.286`](#v-0-0-0-develop-286) | 2026-11-23 | develop |  |
 | [`0.0.0-develop.285`](#v-0-0-0-develop-285) | 2026-11-23 | develop |  |
-| [`0.0.0-develop.284`](#v-0-0-0-develop-284) | 2026-11-20 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-11-18 | release |  |
 | [`1.2.1-rc.347`](#v-1-2-1-rc-347) | 2026-11-18 | release candidate |  |
 | [`1.2.1-rc.345`](#v-1-2-1-rc-345) | 2026-11-17 | release candidate |  |
@@ -738,6 +738,25 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-450"></a>
+
+## farmer-registry — develop 0.0.0-develop.450 (2026-12-09)
+
+_commit `acc1b1e` · changes since 0.0.0-develop.448_
+<!-- build:0.0.0-develop.450 revision:acc1b1e5358c7525eee045c03a67fbec76117272 ts:1796792969 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.450](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.450.tgz)
+
+### Summary
+
+- **Major:** Registry platform 1.3.0-rc.895 introduces a significant change by removing the e2e testing tier, now relying solely on smoke checks, and eliminates the signature requirement for the data scope list.  
+- Testing adjustments: The runE2e override has been dropped in favor of the new smoke check-only approach, streamlining the testing process.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.895 (sanity is smoke checks only, its e2e tier removed; the data scope list always served without a signature, its switch removed) ([`acc1b1e`](https://github.com/OpenG2P/farmer-registry/commit/acc1b1e5358c7525eee045c03a67fbec76117272))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sanity: runE2e override dropped with the platform's e2e tier; smoke checks only ([`a345da7`](https://github.com/OpenG2P/farmer-registry/commit/a345da77cb4758aa806fc2f562d300e436d4e5b9))
+
 <a id="v-0-0-0-develop-448"></a>
 
 ## farmer-registry — develop 0.0.0-develop.448 (2026-12-09)
@@ -1122,19 +1141,6 @@ _commit `12ca43e` · changes since 0.0.0-develop.284_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.843 (1.2 merged into develop) ([`12ca43e`](https://github.com/OpenG2P/farmer-registry/commit/12ca43ea4d1ebddbdbbd963c37943533aa5b837e))
-
-<a id="v-0-0-0-develop-284"></a>
-
-## farmer-registry — develop 0.0.0-develop.284 (2026-11-20)
-
-_commit `fb7b90b` · changes since 0.0.0-develop.283_
-<!-- build:0.0.0-develop.284 revision:fb7b90bad86bdbd646a686970bbb3d90584059d0 ts:1795147399 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.284](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.284.tgz)
-
-### Changes
-
-- [G2P-4929](https://openg2p.atlassian.net/browse/G2P-4929) Move to registry platform 0.0.0-develop.721 ([`fb7b90b`](https://github.com/OpenG2P/farmer-registry/commit/fb7b90bad86bdbd646a686970bbb3d90584059d0))
 
 ---
 
