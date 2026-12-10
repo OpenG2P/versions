@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.117`](#v-0-0-0-develop-117) | 2026-12-10 <span class="time">08:13</span> | develop |  |
 | [`0.0.0-develop.115`](#v-0-0-0-develop-115) | 2026-12-10 <span class="time">06:37</span> | develop |  |
 | [`0.0.0-develop.104`](#v-0-0-0-develop-104) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.103`](#v-0-0-0-develop-103) | 2026-12-07 | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.86`](#v-0-0-0-develop-86) | 2026-10-28 | develop |  |
 | [`0.0.0-develop.83`](#v-0-0-0-develop-83) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.82`](#v-0-0-0-develop-82) | 2026-10-21 | develop |  |
-| [`0.0.0-develop.81`](#v-0-0-0-develop-81) | 2026-10-14 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-09-04 | release |  |
 | [`1.0.3-rc.63`](#v-1-0-3-rc-63) | 2026-09-04 | release candidate |  |
 | [`1.0.2`](#v-1-0-2) | 2026-09-01 | release |  |
@@ -333,6 +333,19 @@ _No new commits since 0.0.0-develop.57._
 
 # Develop builds
 
+<a id="v-0-0-0-develop-117"></a>
+
+## consent-manager — develop 0.0.0-develop.117 (2026-12-10 <span class="time">08:13 UTC</span>)
+
+_commit `7ec449d` · changes since 0.0.0-develop.115_
+<!-- build:0.0.0-develop.117 revision:7ec449dfec190d679d9eb5e89650fef85e30ef05 ts:1796889717 -->
+
+**Chart:** [openg2p-consent-manager 0.0.0-develop.117](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.117.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 ([`c3c8b5e`](https://github.com/OpenG2P/consent-manager/commit/c3c8b5e91796594c94256c03879696a5e61a9a03))
+
 <a id="v-0-0-0-develop-115"></a>
 
 ## consent-manager — develop 0.0.0-develop.115 (2026-12-10 <span class="time">06:37 UTC</span>)
@@ -617,19 +630,6 @@ _commit `93c4c54` · changes since 0.0.0-develop.81_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM is consent only: partner policies read from Partner Management (cached client, policy_unavailable); use-case mode on validate (use_case, purpose, use_case_not_granted); Exchange consents made by use case; bindings, policies and AWE removed; records keep audience + policy_version; partner-portal /bindings → /access; chart, sanity and UIs updated ([`93c4c54`](https://github.com/OpenG2P/consent-manager/commit/93c4c54ad8266b3745395da2affa5ef36c807929))
-
-<a id="v-0-0-0-develop-81"></a>
-
-## consent-manager — develop 0.0.0-develop.81 (2026-10-14)
-
-_commit `4591963` · changes since 0.0.0-develop.80_
-<!-- build:0.0.0-develop.81 revision:45919633b146cf67f588a89b2b641e884375d485 ts:1791971744 -->
-
-**Chart:** [openg2p-consent-manager 0.0.0-develop.81](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.81.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart: Base Domain (global.baseDomain) — every hostname derives from it; inside commons-services it follows commons' Base Domain (fixes the partner portal, eSignet and AWE hostnames); Rancher field ([`4591963`](https://github.com/OpenG2P/consent-manager/commit/45919633b146cf67f588a89b2b641e884375d485))
 
 ---
 
