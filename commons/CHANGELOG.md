@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.419`](#v-0-0-0-develop-419) | 2026-12-10 <span class="time">08:29</span> | develop |  |
 | [`0.0.0-develop.417`](#v-0-0-0-develop-417) | 2026-12-10 <span class="time">06:24</span> | develop |  |
 | [`0.0.0-develop.363`](#v-0-0-0-develop-363) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.361`](#v-0-0-0-develop-361) | 2026-12-09 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`0.0.0-develop.340`](#v-0-0-0-develop-340) | 2026-11-16 | develop |  |
 | [`0.0.0-develop.337`](#v-0-0-0-develop-337) | 2026-11-10 | develop |  |
 | [`0.0.0-develop.336`](#v-0-0-0-develop-336) | 2026-11-10 | develop |  |
-| [`0.0.0-develop.335`](#v-0-0-0-develop-335) | 2026-11-09 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,27 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-419"></a>
+
+## commons — develop 0.0.0-develop.419 (2026-12-10 <span class="time">08:29 UTC</span>)
+
+_commit `236b691` · changes since 0.0.0-develop.417_
+<!-- build:0.0.0-develop.419 revision:236b69139a73a76e698bb545cdba7eac76a5649c ts:1796890843 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.419](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.419.tgz) · [openg2p-commons-services 0.0.0-develop.419](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.419.tgz)
+
+### Summary
+
+- **Major:** Keycloak integration overhaul: unified client creation for agent-portal, ensuring a single Secret per client ID, and resolving installation conflicts by merging IAM's AGENCY_ADMIN role and iam-agent redirect.
+- Enhanced Master Data functionality: introduced agent-token support to improve agent management capabilities.
+- Streamlined IAM and related services: consolidated updates across key components including Master Data, AWE, and Partner Management, ensuring cohesive development and deployment.
+- Improved consent management: updates to the Consent Manager enhance its integration with other services, reinforcing data handling protocols.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) IAM develop.179, Master Data develop.144, AWE develop.106, Partner Management develop.62, Consent Manager develop.117: all on keycloak-init develop.62; Master Data adds agent-token support ([G2P-6014](https://openg2p.atlassian.net/browse/G2P-6014)) ([`236b691`](https://github.com/OpenG2P/commons/commit/236b69139a73a76e698bb545cdba7eac76a5649c))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 (one Secret per client ID); agent-portal Keycloak client created only by Commons, with IAM's AGENCY_ADMIN role and iam-agent redirect merged in (IAM's chart defined it too, failing the install with a duplicate Secret); IAM's agent realm keeps agent-app and iam-provision ([`4c4c66a`](https://github.com/OpenG2P/commons/commit/4c4c66ac7451e359f65ea79be0392f95542dcd3e))
+
 <a id="v-0-0-0-develop-417"></a>
 
 ## commons — develop 0.0.0-develop.417 (2026-12-10 <span class="time">06:24 UTC</span>)
@@ -1061,19 +1082,6 @@ _commit `5780355` · changes since 0.0.0-develop.335_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: the Composite is onboarded only in departments' Partner Management, not at the Exchange (nothing there checks its key) ([`5780355`](https://github.com/OpenG2P/commons/commit/5780355e3a1727b370473189ff96e6604a42fcc5))
-
-<a id="v-0-0-0-develop-335"></a>
-
-## commons — develop 0.0.0-develop.335 (2026-11-09)
-
-_commit `dc614ef` · changes since 0.0.0-develop.334_
-<!-- build:0.0.0-develop.335 revision:dc614efd5311b5cda9d186471628724807c9c4f5 ts:1794190326 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.335](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.335.tgz) · [openg2p-commons-services 0.0.0-develop.335](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.335.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Master Data public catalogue on by default on its own host (internal gateway, /public/ only), no in-API rate limit (limited at the public nginx); Rancher questions ([`dc614ef`](https://github.com/OpenG2P/commons/commit/dc614efd5311b5cda9d186471628724807c9c4f5))
 
 ---
 
