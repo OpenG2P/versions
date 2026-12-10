@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/registry-platform](https://github.com/OpenG2P/registry-platform) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0-rc.906`](#v-1-3-0-rc-906) | 2026-12-10 <span class="time">07:19</span> | release candidate |  |
 | [`1.3.0-rc.898`](#v-1-3-0-rc-898) | 2026-12-10 | release candidate |  |
 | [`1.3.0-rc.895`](#v-1-3-0-rc-895) | 2026-12-09 | release candidate |  |
 | [`1.3.0-rc.894`](#v-1-3-0-rc-894) | 2026-12-09 | release candidate |  |
@@ -645,6 +646,32 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-0-rc-906"></a>
+
+## registry-platform 1.3.0-rc.906 — 2026-12-10 <span class="time">07:19 UTC</span>
+
+_commit `c4d490c` · changes since 1.3.0-rc.898_
+<!-- build:1.3.0-rc.906 revision:c4d490c40dbc18c3d8aa5129a29da56f21e8687c ts:1796886848 -->
+
+**Chart:** [openg2p-registry 1.3.0-rc.906](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.0-rc.906.tgz)
+
+### Summary
+
+- **Major:** Refactored S3 configuration and IAM registration job to enhance API structure, separating staff and agent API URLs for improved clarity.
+- Enhanced API functionality with the addition of AgentTokenMiddleware for agent authentication and the G2PChangeRequestCoreController for managing core-data change requests.
+- Updated IAM staff API image version and refactored database seeding scripts to streamline application and role management processes.
+- Updated Dockerfiles and build-publish.yml to pin dependencies to specific versions, ensuring consistency across builds.
+
+### Changes
+
+- Refactor S3 configuration in environment files and Helm values for agent portal API ([`b265ecc`](https://github.com/OpenG2P/registry-platform/commit/b265ecc053912eb9c766f75fd2c217bcc231baf9))
+- Update IAM staff API image version and refactor database seeding scripts for application and role management ([`0d18d19`](https://github.com/OpenG2P/registry-platform/commit/0d18d196569825240796a37cdc1fa78bf3b5fb0f))
+- Update Dockerfiles and build-publish.yml to pin dependencies to specific versions ([`604f1f7`](https://github.com/OpenG2P/registry-platform/commit/604f1f7a6dbcbe562a5fd08ff063fc9e1823f4f9))
+- Refactor IAM registration job configuration to separate staff and agent API URLs ([`5e78302`](https://github.com/OpenG2P/registry-platform/commit/5e78302af138050441d0a704960fdb2d893639ab))
+- Enhance API configuration and add AgentTokenMiddleware for agent authentication ([`713b7a3`](https://github.com/OpenG2P/registry-platform/commit/713b7a3ba8184b0fb627bf4c10ac1d75f722375d))
+- Add G2PChangeRequestCoreController for core-data change requests ([`911dd52`](https://github.com/OpenG2P/registry-platform/commit/911dd529652f83652934446465f9633f7226f6b1))
+- [G2P-6009](https://openg2p.atlassian.net/browse/G2P-6009) Agent portal APIs for register and intake search, open, and edit ([`96cc4c6`](https://github.com/OpenG2P/registry-platform/commit/96cc4c6bb6e1a928d6df4e31fc109d1e807fe5c8))
 
 <a id="v-1-3-0-rc-898"></a>
 
