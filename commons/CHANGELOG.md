@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/commons](https://github.com/OpenG2P/commons)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.363`](#v-0-0-0-develop-363) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.361`](#v-0-0-0-develop-361) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.360`](#v-0-0-0-develop-360) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.358`](#v-0-0-0-develop-358) | 2026-12-09 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`0.0.0-develop.336`](#v-0-0-0-develop-336) | 2026-11-10 | develop |  |
 | [`0.0.0-develop.335`](#v-0-0-0-develop-335) | 2026-11-09 | develop |  |
 | [`0.0.0-develop.334`](#v-0-0-0-develop-334) | 2026-11-09 | develop |  |
-| [`0.0.0-develop.333`](#v-0-0-0-develop-333) | 2026-11-07 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,27 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-363"></a>
+
+## commons — develop 0.0.0-develop.363 (2026-12-10)
+
+_commit `d519665` · changes since 0.0.0-develop.361_
+<!-- build:0.0.0-develop.363 revision:d51966524b7cfade3269876c768d08270c30a976 ts:1796879069 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.363](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.363.tgz) · [openg2p-commons-services 0.0.0-develop.363](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.363.tgz)
+
+### Summary
+
+- **Major:** Upgraded IAM to version 1.5, introducing new services (iam-staff-portal-api, iam-agent-portal-api) while maintaining existing service names for compatibility with registries and staff UIs.
+- Enhanced IAM functionality with the addition of the IAM partner API, accessible at iam-partner-api.<domain>, and the IAM agent screen at iam-agent.<domain>.
+- Integrated Celery image support within IAM 1.5 for improved task management and asynchronous processing.
+- Updated Master Data to align with the new iam-core from IAM, ensuring consistency across the platform.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) IAM develop.178 (IAM 1.5, with its Celery image) and Master Data develop.140 (iam-core from IAM develop) ([`d519665`](https://github.com/OpenG2P/commons/commit/d51966524b7cfade3269876c768d08270c30a976))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) IAM 1.5: its services keep their earlier names (iam-staff-portal-api, iam-agent-portal-api), which registries and staff UIs call; IAM agent screen at iam-agent.&lt;domain&gt;, IAM partner API at iam-partner-api.&lt;domain&gt; ([`1961e37`](https://github.com/OpenG2P/commons/commit/1961e37840009ca051d2809eeda27e52996188ff))
+
 <a id="v-0-0-0-develop-361"></a>
 
 ## commons — develop 0.0.0-develop.361 (2026-12-09)
@@ -1012,19 +1033,6 @@ _commit `d2f844c` · changes since 0.0.0-develop.333_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Master Data public catalogue on by default, on its own host catalogue.&lt;base domain&gt; (internal gateway, /public/ only); Rancher questions to turn it off or rename the host ([`d2f844c`](https://github.com/OpenG2P/commons/commit/d2f844c3d0554d4ce961ef80ee8f031c80020977))
-
-<a id="v-0-0-0-develop-333"></a>
-
-## commons — develop 0.0.0-develop.333 (2026-11-07)
-
-_commit `48027c0` · changes since 0.0.0-develop.332_
-<!-- build:0.0.0-develop.333 revision:48027c057cc920c67794652b5f683bd376905738 ts:1794011265 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.333](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.333.tgz) · [openg2p-commons-services 0.0.0-develop.333](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.333.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: iam develop.147, consent-manager develop.92, partner-management develop.36, awe develop.95, master-data develop.119, keycloak-init develop.61 (both charts) ([`48027c0`](https://github.com/OpenG2P/commons/commit/48027c057cc920c67794652b5f683bd376905738))
 
 ---
 
