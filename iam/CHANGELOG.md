@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.179`](#v-0-0-0-develop-179) | 2026-12-10 <span class="time">08:07</span> | develop |  |
 | [`0.0.0-develop.178`](#v-0-0-0-develop-178) | 2026-12-10 <span class="time">04:52</span> | develop |  |
 | [`0.0.0-develop.177`](#v-0-0-0-develop-177) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.175`](#v-0-0-0-develop-175) | 2026-12-09 | develop |  |
@@ -639,6 +640,19 @@ _commit `f8bccfe` · changes since v1.3.0_
 - [G2P-5313](https://openg2p.atlassian.net/browse/G2P-5313) Improve unit test coverage for core IAM functionality ([`c762c7b`](https://github.com/OpenG2P/iam/commit/c762c7b741a5c9d19bbd30b6875daacbd5d88717))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-179"></a>
+
+## iam — develop 0.0.0-develop.179 (2026-12-10 <span class="time">08:07 UTC</span>)
+
+_commit `2e3d7d3` · changes since 0.0.0-develop.178_
+<!-- build:0.0.0-develop.179 revision:2e3d7d3a3bf3b28184f880ab2f9023ce75b78c79 ts:1796889317 -->
+
+**Chart:** [openg2p-iam-service 0.0.0-develop.179](https://openg2p.github.io/openg2p-helm/openg2p-iam-service-0.0.0-develop.179.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 (was 1.2.0): iam-provision, defined in both the staff and agent realms, gets one Secret and one Job volume instead of failing the install ([`2e3d7d3`](https://github.com/OpenG2P/iam/commit/2e3d7d3a3bf3b28184f880ab2f9023ce75b78c79))
 
 <a id="v-0-0-0-develop-178"></a>
 
