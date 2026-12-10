@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.19`](#v-0-0-0-develop-19) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.18`](#v-0-0-0-develop-18) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.17`](#v-0-0-0-develop-17) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.15`](#v-0-0-0-develop-15) | 2026-12-09 | develop |  |
@@ -22,6 +23,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-26 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-19"></a>
+
+## live-stock-registry — develop 0.0.0-develop.19 (2026-12-10)
+
+_commit `0ac078a` · changes since 0.0.0-develop.18_
+<!-- build:0.0.0-develop.19 revision:0ac078ab94b02615cc332cec4a53d204183e04ef ts:1796868420 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.19](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.19.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.898 (activity registers trim stray spaces from record IDs, codes and locations, and the record form saves only once its required fields are filled; the date field in the Add Record pop-up keeps its DD / MM / YYYY widths) ([`0ac078a`](https://github.com/OpenG2P/live-stock-registry/commit/0ac078ab94b02615cc332cec4a53d204183e04ef))
 
 <a id="v-0-0-0-develop-18"></a>
 
