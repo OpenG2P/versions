@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.107`](#v-0-0-0-develop-107) | 2026-12-10 <span class="time">10:19</span> | develop |  |
 | [`0.0.0-develop.106`](#v-0-0-0-develop-106) | 2026-12-10 <span class="time">08:07</span> | develop |  |
 | [`0.0.0-develop.105`](#v-0-0-0-develop-105) | 2026-11-30 | develop |  |
 | [`1.2.4`](#v-1-2-4) | 2026-11-17 | release |  |
@@ -357,6 +358,19 @@ _commit `27c7f19` · changes since 1.1.0_
 - Update version to 1.1.0 in Chart.yaml, pyproject.toml, package.json, and package-lock.json ([`e5a25b4`](https://github.com/OpenG2P/awe/commit/e5a25b441a5d04671b55f035b126c0a0c7ab5632))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-107"></a>
+
+## awe — develop 0.0.0-develop.107 (2026-12-10 <span class="time">10:19 UTC</span>)
+
+_commit `67cae0a` · changes since 0.0.0-develop.106_
+<!-- build:0.0.0-develop.107 revision:67cae0a141def72321f6c6b56f7edf5eac900fd5 ts:1796897818 -->
+
+**Chart:** [openg2p-awe 0.0.0-develop.107](https://openg2p.github.io/openg2p-helm/openg2p-awe-0.0.0-develop.107.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Tasks list and stats take policy_key more than once (one AWE serves several registries; a registry passes its own policies to see only its own tasks), and the tasks list takes task_id to check a task is one of the caller's policies ([`67cae0a`](https://github.com/OpenG2P/awe/commit/67cae0a141def72321f6c6b56f7edf5eac900fd5))
 
 <a id="v-0-0-0-develop-106"></a>
 
