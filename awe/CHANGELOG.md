@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/awe](https://github.com/OpenG2P/awe) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.106`](#v-0-0-0-develop-106) | 2026-12-10 <span class="time">08:07</span> | develop |  |
 | [`0.0.0-develop.105`](#v-0-0-0-develop-105) | 2026-11-30 | develop |  |
 | [`1.2.4`](#v-1-2-4) | 2026-11-17 | release |  |
 | [`1.2.4-rc.88`](#v-1-2-4-rc-88) | 2026-11-17 | release candidate |  |
@@ -356,6 +357,19 @@ _commit `27c7f19` · changes since 1.1.0_
 - Update version to 1.1.0 in Chart.yaml, pyproject.toml, package.json, and package-lock.json ([`e5a25b4`](https://github.com/OpenG2P/awe/commit/e5a25b441a5d04671b55f035b126c0a0c7ab5632))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-106"></a>
+
+## awe — develop 0.0.0-develop.106 (2026-12-10 <span class="time">08:07 UTC</span>)
+
+_commit `36aeef5` · changes since 0.0.0-develop.105_
+<!-- build:0.0.0-develop.106 revision:36aeef5cb482859aada90dd7d6a682da2e1acc19 ts:1796889318 -->
+
+**Chart:** [openg2p-awe 0.0.0-develop.106](https://openg2p.github.io/openg2p-helm/openg2p-awe-0.0.0-develop.106.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 (was 1.2.0) ([`36aeef5`](https://github.com/OpenG2P/awe/commit/36aeef5cb482859aada90dd7d6a682da2e1acc19))
 
 <a id="v-0-0-0-develop-105"></a>
 
