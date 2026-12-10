@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.144`](#v-0-0-0-develop-144) | 2026-12-10 <span class="time">08:16</span> | develop |  |
 | [`0.0.0-develop.142`](#v-0-0-0-develop-142) | 2026-12-10 <span class="time">07:15</span> | develop |  |
 | [`0.0.0-develop.140`](#v-0-0-0-develop-140) | 2026-12-10 <span class="time">04:53</span> | develop |  |
 | [`0.0.0-develop.139`](#v-0-0-0-develop-139) | 2026-12-08 | develop |  |
@@ -30,7 +31,6 @@ _Published automatically._
 | [`0.0.0-develop.116`](#v-0-0-0-develop-116) | 2026-10-19 | develop |  |
 | [`0.0.0-develop.115`](#v-0-0-0-develop-115) | 2026-10-16 | develop |  |
 | [`1.1.4-rc.106`](#v-1-1-4-rc-106) | 2026-10-15 | release candidate |  |
-| [`0.0.0-develop.112`](#v-0-0-0-develop-112) | 2026-10-08 | develop |  |
 | [`1.1.4-rc.104`](#v-1-1-4-rc-104) | 2026-10-05 | release candidate |  |
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
 | [`1.1.4-rc.100`](#v-1-1-4-rc-100) | 2026-09-30 | release candidate |  |
@@ -660,6 +660,19 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-144"></a>
+
+## master-data-service — develop 0.0.0-develop.144 (2026-12-10 <span class="time">08:16 UTC</span>)
+
+_commit `28625c7` · changes since 0.0.0-develop.142_
+<!-- build:0.0.0-develop.144 revision:28625c711b3fabf5932c664f89bed4c0980b05cb ts:1796889668 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.144](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.144.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 (was 1.2.0) ([`76b7375`](https://github.com/OpenG2P/master-data-service/commit/76b737564efa4ff239d396b5ee14231b46cb0eb9))
+
 <a id="v-0-0-0-develop-142"></a>
 
 ## master-data-service — develop 0.0.0-develop.142 (2026-12-10 <span class="time">07:15 UTC</span>)
@@ -935,19 +948,6 @@ _commit `a5e8945` · changes since 0.0.0-develop.112_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) MDS: codes fixed once published (G2P-CAT-CODE-IMMUTABLE) — draft edits, legacy /attributes, submit, publish (database) and the country-pack loader (fails clearly on a recode); Admin UI code read-only for published entries; list-of-reference attribute tests and multi-select fixes; OpenAPI regenerated ([`a5e8945`](https://github.com/OpenG2P/master-data-service/commit/a5e8945eb7c9e87fb48c32e20a357580132add92))
 - OpenAPI doc written for APIs. ([`f66c83f`](https://github.com/OpenG2P/master-data-service/commit/f66c83fb8b6d8e7738b88443423f0f5ae3167b10))
 - master-data-api/src/openg2p_gen2_master_data/controllers/g2p_attribute_controller.py ([`ceae4a5`](https://github.com/OpenG2P/master-data-service/commit/ceae4a5ff2d2fa6704b183a4c6d2dcd46dbe1ae4))
-
-<a id="v-0-0-0-develop-112"></a>
-
-## master-data-service — develop 0.0.0-develop.112 (2026-10-08)
-
-_commit `51b1c49` · changes since 0.0.0-develop.111_
-<!-- build:0.0.0-develop.112 revision:51b1c49dee460695446e01bf481662deb8950121 ts:1791423412 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.112](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.112.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Rancher form: catalogue wording — "Load Datasets", "Dataset Themes", datasets instead of code lists/reference data (variable names unchanged) ([`51b1c49`](https://github.com/OpenG2P/master-data-service/commit/51b1c49dee460695446e01bf481662deb8950121))
 
 ---
 
