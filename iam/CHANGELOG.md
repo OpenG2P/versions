@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.180`](#v-0-0-0-develop-180) | 2026-12-10 <span class="time">10:33</span> | develop |  |
 | [`0.0.0-develop.179`](#v-0-0-0-develop-179) | 2026-12-10 <span class="time">08:07</span> | develop |  |
 | [`0.0.0-develop.178`](#v-0-0-0-develop-178) | 2026-12-10 <span class="time">04:52</span> | develop |  |
 | [`0.0.0-develop.177`](#v-0-0-0-develop-177) | 2026-12-10 | develop |  |
@@ -640,6 +641,19 @@ _commit `f8bccfe` · changes since v1.3.0_
 - [G2P-5313](https://openg2p.atlassian.net/browse/G2P-5313) Improve unit test coverage for core IAM functionality ([`c762c7b`](https://github.com/OpenG2P/iam/commit/c762c7b741a5c9d19bbd30b6875daacbd5d88717))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-180"></a>
+
+## iam — develop 0.0.0-develop.180 (2026-12-10 <span class="time">10:33 UTC</span>)
+
+_commit `6414c29` · changes since 0.0.0-develop.179_
+<!-- build:0.0.0-develop.180 revision:6414c2992b3f83c54d353e1a25a3ec7eb4430338 ts:1796898595 -->
+
+**Chart:** [openg2p-iam-service 0.0.0-develop.180](https://openg2p.github.io/openg2p-helm/openg2p-iam-service-0.0.0-develop.180.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff realm admin (the super admin) gets IAM_ADMIN, so the Staff Portal's IAM tile opens for it, as every other service grants admin its role ([`6414c29`](https://github.com/OpenG2P/iam/commit/6414c2992b3f83c54d353e1a25a3ec7eb4430338))
 
 <a id="v-0-0-0-develop-179"></a>
 
