@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/iam](https://github.com/OpenG2P/iam) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.178`](#v-0-0-0-develop-178) | 2026-12-10 <span class="time">04:52</span> | develop |  |
 | [`0.0.0-develop.177`](#v-0-0-0-develop-177) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.175`](#v-0-0-0-develop-175) | 2026-12-09 | develop |  |
 | [`1.5.0-rc.171`](#v-1-5-0-rc-171) | 2026-12-09 | release candidate |  |
@@ -638,6 +639,19 @@ _commit `f8bccfe` · changes since v1.3.0_
 - [G2P-5313](https://openg2p.atlassian.net/browse/G2P-5313) Improve unit test coverage for core IAM functionality ([`c762c7b`](https://github.com/OpenG2P/iam/commit/c762c7b741a5c9d19bbd30b6875daacbd5d88717))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-178"></a>
+
+## iam — develop 0.0.0-develop.178 (2026-12-10 <span class="time">04:52 UTC</span>)
+
+_commit `3bb50e5` · changes since 0.0.0-develop.177_
+<!-- build:0.0.0-develop.178 revision:3bb50e55382367b2c025d6c991f9559c149f7cc7 ts:1796878177 -->
+
+**Chart:** [openg2p-iam-service 0.0.0-develop.178](https://openg2p.github.io/openg2p-helm/openg2p-iam-service-0.0.0-develop.178.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CI builds the iam-celery image (the chart's Celery worker and beat had no published image) and sets its tag in the chart on each build ([`3bb50e5`](https://github.com/OpenG2P/iam/commit/3bb50e55382367b2c025d6c991f9559c149f7cc7))
 
 <a id="v-0-0-0-develop-177"></a>
 
