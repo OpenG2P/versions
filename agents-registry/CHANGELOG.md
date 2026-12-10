@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.27`](#v-0-0-0-develop-27) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.26`](#v-0-0-0-develop-26) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.23`](#v-0-0-0-develop-23) | 2026-12-09 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.6`](#v-0-0-0-develop-6) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.5`](#v-0-0-0-develop-5) | 2026-11-23 | develop |  |
 | [`0.0.0-develop.4`](#v-0-0-0-develop-4) | 2026-11-23 | develop |  |
-| [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-28"></a>
+
+## agents-registry — develop 0.0.0-develop.28 (2026-12-10)
+
+_commit `32c9e4b` · changes since 0.0.0-develop.27_
+<!-- build:0.0.0-develop.28 revision:32c9e4b35e5db9723a594b12c8d5246a583d5408 ts:1796868420 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.28](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.28.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.898 (activity registers trim stray spaces from record IDs, codes and locations, and the record form saves only once its required fields are filled; the date field in the Add Record pop-up keeps its DD / MM / YYYY widths) ([`32c9e4b`](https://github.com/OpenG2P/agents-registry/commit/32c9e4b35e5db9723a594b12c8d5246a583d5408))
 
 <a id="v-0-0-0-develop-27"></a>
 
@@ -309,28 +322,6 @@ _commit `519423f` · changes since 0.0.0-develop.2_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Agents Registry: consent paths and data-scope catalogue off, beneficiary portal off, registry connector defaults; VC issuance wired (agent-portal-api image, agent_vc_view, OpenG2PAgentCredential, card design; registrant-authentication flag kept across re-seeds); tests ([`519423f`](https://github.com/OpenG2P/agents-registry/commit/519423fa2f60e8f15c2b91aecfc7a3b50121f952))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Agents Registry READMEs point to the documentation on docs.openg2p.org ([`425bfb2`](https://github.com/OpenG2P/agents-registry/commit/425bfb289a24cc061bba87cdf9a7cf0c8b3269a8))
-
-<a id="v-0-0-0-develop-2"></a>
-
-## agents-registry — develop 0.0.0-develop.2 (2026-11-23)
-
-_commit `bbcc895` · changes since the start (showing the latest 20 commits)_
-<!-- build:0.0.0-develop.2 revision:bbcc895b4a87a5fd73a63a9766c58547b952c697 ts:1795401259 -->
-
-**Chart:** [openg2p-agents-registry 0.0.0-develop.2](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.2.tgz)
-
-### Summary
-
-- **Major:** Introduction of the Agents Registry feature, including a comprehensive reference for agents serving farmers, with an 8-digit Agent ID, personal details, employment status, and service qualifications.
-- Enhanced functionality with an AgentTraining activity register that tracks trainings and certifications, providing a per-agent summary and reporting views.
-- Implementation of data integrity measures, including duplicate checks and AWE approvals for agent entries.
-- Initial setup includes seed SQL generated from scripts, sample agents, and training data, along with visual reporting elements like charts and images.
-- Comprehensive testing framework established to ensure reliability and performance of the new features.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Agents Registry: reference registry of agents who serve farmers — Agent register (8-digit Agent ID, person, national ID, contact, employment, current assignment, service status; specializations and qualifications), AWE approvals, duplicate check; AgentTraining activity register (trainings, certifications, per-agent summary); reporting views; seed SQL generated from scripts/agents_definitions.py; sample agents from the country pack and sample trainings; images, chart, CI; tests ([`bbcc895`](https://github.com/OpenG2P/agents-registry/commit/bbcc895b4a87a5fd73a63a9766c58547b952c697))
-- Initial commit ([`7c165be`](https://github.com/OpenG2P/agents-registry/commit/7c165be208f1b271531fb4716a8d3162180fc7f0))
 
 ---
 
