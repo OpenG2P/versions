@@ -54,6 +54,11 @@ th,td{border:1px solid var(--line);padding:8px 14px;text-align:left}
 th:nth-child(-n+3),td:nth-child(-n+3){white-space:nowrap}
 th{background:var(--ink);color:#fff;font-weight:600}
 tbody tr:nth-child(2n) td{background:var(--lightgrey)}
+/* Publish time beside a date (table cells and version headings): one point
+   smaller and muted, so the date stays the prominent part but the time is still
+   easy to read. Tabular figures keep times aligned down the column. */
+.time{font-size:calc(1em - 1pt);color:var(--muted);font-weight:400;
+  font-variant-numeric:tabular-nums;white-space:nowrap}
 code{background:var(--lightgrey);border:1px solid var(--line);padding:.14em .42em;border-radius:5px;
   font-size:85%;font-family:"Roboto Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 blockquote{margin:18px 0;padding:12px 18px;background:var(--lightgrey);
