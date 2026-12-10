@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/master-data-service](https://github.com/OpenG2P/master-data-service) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.140`](#v-0-0-0-develop-140) | 2026-12-10 <span class="time">04:53</span> | develop |  |
 | [`0.0.0-develop.139`](#v-0-0-0-develop-139) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.137`](#v-0-0-0-develop-137) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.136`](#v-0-0-0-develop-136) | 2026-12-08 | develop |  |
@@ -30,7 +31,6 @@ _Published automatically._
 | [`1.1.4-rc.106`](#v-1-1-4-rc-106) | 2026-10-15 | release candidate |  |
 | [`0.0.0-develop.112`](#v-0-0-0-develop-112) | 2026-10-08 | develop |  |
 | [`0.0.0-develop.111`](#v-0-0-0-develop-111) | 2026-10-07 | develop |  |
-| [`0.0.0-develop.110`](#v-0-0-0-develop-110) | 2026-10-05 | develop |  |
 | [`1.1.4-rc.104`](#v-1-1-4-rc-104) | 2026-10-05 | release candidate |  |
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
 | [`1.1.4-rc.100`](#v-1-1-4-rc-100) | 2026-09-30 | release candidate |  |
@@ -660,6 +660,19 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-140"></a>
+
+## master-data-service — develop 0.0.0-develop.140 (2026-12-10 <span class="time">04:53 UTC</span>)
+
+_commit `8e1ad70` · changes since 0.0.0-develop.139_
+<!-- build:0.0.0-develop.140 revision:8e1ad70e1e98935b8229100d0cb135f7bf7bff54 ts:1796878202 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.140](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.140.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) iam-core from IAM develop (was the 1.4 line): IAM develop resolves permissions per client, so a 1.4 iam-core got none from it and every call was refused ([`8e1ad70`](https://github.com/OpenG2P/master-data-service/commit/8e1ad70e1e98935b8229100d0cb135f7bf7bff54))
+
 <a id="v-0-0-0-develop-139"></a>
 
 ## master-data-service — develop 0.0.0-develop.139 (2026-12-08)
@@ -935,19 +948,6 @@ _commit `953aa1f` · changes since 0.0.0-develop.110_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) MDS: opt-in public catalogue — dataset/geography visibility (private by default) and licence; anonymous read-only /public API (published versions only) with CSV/JSON/GeoJSON downloads, DCAT and SKOS JSON-LD, ETag caching and per-IP rate limit; admin UI controls; chart values, public-host VirtualService and Rancher group; loader sets geography licence from the manifest (schema 5); tests ([`953aa1f`](https://github.com/OpenG2P/master-data-service/commit/953aa1f24486788f063d100a4d2beaae4dfda317))
-
-<a id="v-0-0-0-develop-110"></a>
-
-## master-data-service — develop 0.0.0-develop.110 (2026-10-05)
-
-_commit `1248663` · changes since 0.0.0-develop.109_
-<!-- build:0.0.0-develop.110 revision:124866305c69a9d58913a164e7f4dcbcfe629ebf ts:1791194747 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.110](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.110.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: iamRegister.runAsHook (default true); false renders the IAM registration Job and payload ConfigMap as regular resources, for umbrella charts where hooks are chained or skipped ([`1248663`](https://github.com/OpenG2P/master-data-service/commit/124866305c69a9d58913a164e7f4dcbcfe629ebf))
 
 ---
 
