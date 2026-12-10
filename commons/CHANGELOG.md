@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.417`](#v-0-0-0-develop-417) | 2026-12-10 <span class="time">06:24</span> | develop |  |
 | [`0.0.0-develop.363`](#v-0-0-0-develop-363) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.361`](#v-0-0-0-develop-361) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.360`](#v-0-0-0-develop-360) | 2026-12-09 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`0.0.0-develop.337`](#v-0-0-0-develop-337) | 2026-11-10 | develop |  |
 | [`0.0.0-develop.336`](#v-0-0-0-develop-336) | 2026-11-10 | develop |  |
 | [`0.0.0-develop.335`](#v-0-0-0-develop-335) | 2026-11-09 | develop |  |
-| [`0.0.0-develop.334`](#v-0-0-0-develop-334) | 2026-11-09 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,60 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-417"></a>
+
+## commons — develop 0.0.0-develop.417 (2026-12-10 <span class="time">06:24 UTC</span>)
+
+_commit `75e5c66` · changes since 0.0.0-develop.363_
+<!-- build:0.0.0-develop.417 revision:75e5c667f393fd2ceab01d12a021a68ff4419c84 ts:1796883778 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.417](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.417.tgz) · [openg2p-commons-services 0.0.0-develop.417](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.417.tgz)
+
+### Summary
+
+- **Major:** Refactor and integrate Novu: updated API token handling, added email templates, and introduced a workflow job for Novu in the openg2p-commons-base.
+- Dependency updates: bumped versions for openg2p-iam-service to 1.4.4-rc.125, openg2p-master-data to 1.1.4-rc.110, and updated various dependencies in Chart.yaml and Chart.lock.
+- Enhancements to Helm charts: added Garage options and S3 support, and updated build-publish workflow to allow overwriting existing charts.
+- Configuration fixes: resolved conflicts in master-data DB secret and user password keys, and renamed chart aliases for DNS safety.
+- Pre-commit and formatting improvements: fixed end-of-file newlines and applied various pre-commit fixes across the codebase.
+
+### Changes
+
+- Add Garage options to questions.yaml ([`5480506`](https://github.com/OpenG2P/commons/commit/54805067047db71ccb3fb4077a990ef695fbf845))
+- Update build-publish workflow to allow overwriting of existing Helm charts ([`83a8117`](https://github.com/OpenG2P/commons/commit/83a8117cba561ec6f64cfe5ca848804505269bf9))
+- Bump version of consent-manager to 1.0.4 ([`b83bdbd`](https://github.com/OpenG2P/commons/commit/b83bdbd47d5a70f6849356ce5468ad87878a173d))
+- Update dependency versions in Chart.yaml for openg2p services ([`1772fc8`](https://github.com/OpenG2P/commons/commit/1772fc82973c0aa72c0e682cf95d1e3a95a409b0))
+- Fix end-of-file newlines (pre-commit) ([`a972756`](https://github.com/OpenG2P/commons/commit/a97275685b0b75e623b4fb771a4673642effd504))
+- Add Garage S3 to commons base chart ([`5244e6b`](https://github.com/OpenG2P/commons/commit/5244e6be6b8e625231a07afd2c3378dc09dcdef2))
+- Update Chart.lock to include Novu dependency version 3.19.0 ([`3e824e5`](https://github.com/OpenG2P/commons/commit/3e824e55b8a2c976f3b2f59cc366b38d8dd0e9e3))
+- [G2P-5736](https://openg2p.atlassian.net/browse/G2P-5736) Add email template for novu ([`dfc2aa6`](https://github.com/OpenG2P/commons/commit/dfc2aa6fcabf330959a7f05467a9246fbeaeb20b))
+- [G2P-5725](https://openg2p.atlassian.net/browse/G2P-5725) Add workflow job for Novu ([`66e726d`](https://github.com/OpenG2P/commons/commit/66e726dafbfa27e044698d6ad03d5a21bb0d13f1))
+- [G2P-5706](https://openg2p.atlassian.net/browse/G2P-5706) Refactor Novu API token handling and update virtual service gateway configuration ([`be643eb`](https://github.com/OpenG2P/commons/commit/be643ebc1cd897f074d18ad080c75f8be9bf4271))
+- [G2P-5706](https://openg2p.atlassian.net/browse/G2P-5706) Remove deprecated web configuration from values.yaml in openg2p-commons-base ([`fed1e37`](https://github.com/OpenG2P/commons/commit/fed1e37fd910740b02d9b20c1a3c45d0c4650091))
+- [G2P-5706](https://openg2p.atlassian.net/browse/G2P-5706) Refactor Novu integration in openg2p-commons-base ([`3aa5cbf`](https://github.com/OpenG2P/commons/commit/3aa5cbff87beb179bf42b94456087c4e2a498b78))
+- [G2P-5706](https://openg2p.atlassian.net/browse/G2P-5706) Add Novu integration to openg2p-commons-base ([`4839243`](https://github.com/OpenG2P/commons/commit/4839243e405cc11d16a140bb2ae447456b0aa1c2))
+- Update openg2p-master-data dependency version from 1.1.4-rc.106 to 1.1.4-rc.110 in Chart.yaml ([`67bfec4`](https://github.com/OpenG2P/commons/commit/67bfec43d33291330553dcf6f51030527775d196))
+- Update openg2p-master-data dependency version from 1.1.4-rc.104 to 1.1.4-rc.106 in Chart.yaml ([`fa026f8`](https://github.com/OpenG2P/commons/commit/fa026f80b4b2485e089ac048dd956db7a26fc688))
+- Bump version of openg2p-iam-service from 1.4.4-rc.123 to 1.4.4-rc.125 in Chart.yaml ([`00477e7`](https://github.com/OpenG2P/commons/commit/00477e78a646824d11e57e459a60f859ed759cd2))
+- Bump version of openg2p-iam-service from 1.4.4-rc.121 to 1.4.4-rc.123 in Chart.yaml ([`ad54191`](https://github.com/OpenG2P/commons/commit/ad541913f4e788f128f70c612b292f5adf4d80bc))
+- Just to trigger CI. Otherwise No code change. ([`8c216b9`](https://github.com/OpenG2P/commons/commit/8c216b9baff065df5768f976e619147c9f985f8a))
+- update openg2p-iam-service dependency version from 1.4.3-rc.118 to 1.4.4-rc.121 in Chart.yaml ([`521b536`](https://github.com/OpenG2P/commons/commit/521b536e047b7876b55c6c6191a9e826893c56c2))
+- fix(commons-services): update openg2p-iam-service dependency version from 1.4.2 to 1.4.3-rc.118 in Chart.yaml ([`d4bb88e`](https://github.com/OpenG2P/commons/commit/d4bb88e186c9e3f3789f14c3890b45053f658786))
+- fix(commons-services): update openg2p-master-data dependency version from 1.1.4-rc.102 to 1.1.4-rc.104 in Chart.yaml ([`e903f73`](https://github.com/OpenG2P/commons/commit/e903f73b49034daca429a01936c6ec51a9a3aa8c))
+- fix(commons-services): update openg2p-master-data dependency version from 1.1.4-rc.100 to 1.1.4-rc.102 in Chart.yaml ([`48d1036`](https://github.com/OpenG2P/commons/commit/48d103643e0d134e932e94407ead38c22f32cca6))
+- fix(commons-services): downgrade openg2p-iam-service version from 1.4.3-rc.118 to 1.4.2 in Chart.yaml ([`3a16c52`](https://github.com/OpenG2P/commons/commit/3a16c52a77b0fab965bace9e6beab254317ba83c))
+- chore(commons-services): bump dependency versions for openg2p-master-data, mock-identity-system, and openg2p-iam-service in Chart.yaml ([`155cca3`](https://github.com/OpenG2P/commons/commit/155cca3e07300da12d8a14bde7fa47570bcd0686))
+- feat(commons-services): add keycloak-init configuration to override job name. ([`b25126b`](https://github.com/OpenG2P/commons/commit/b25126b93aa203b2b3fce5e8e35a2353e4621a9e))
+- fix(commons-services): update master-data DB secret and user password key because it was conflicting with master-data keycloak client secret key. ([`eb5811f`](https://github.com/OpenG2P/commons/commit/eb5811fcb60ea7427727e09c32be088ae04108b5))
+- fix(commons-services): use DNS-safe master-data chart alias Rename the openg2p-master-data dependency alias from masterData to master-data so Helm-rendered iam-register resource names (e.g. ConfigMap commons-services-master-data-iam-register-payload) stay lowercase RFC 1123. ([`e260b6a`](https://github.com/OpenG2P/commons/commit/e260b6ac7b6a0ebfd64331485beda92f6ab97cac))
+- Bump versions of openg2p-master-data to 1.1.3 and openg2p-iam-service to 1.4.3 in Chart.yaml ([`67c655b`](https://github.com/OpenG2P/commons/commit/67c655b1e458df9f7618dde1f7f3c8d199df2334))
+- Bump version of openg2p-master-data to 1.1.1 in Chart.yaml ([`c255a9c`](https://github.com/OpenG2P/commons/commit/c255a9c55eb4fe2ee584de44a7bd4ab98179046b))
+- Bump version of openg2p-awe to 1.2.2 in Chart.yaml ([`0d345ed`](https://github.com/OpenG2P/commons/commit/0d345ed2f48b8555025f503a675aaceff39ecfcd))
+- Update Chart.lock and Chart.yaml to bump versions of dependencies: postgres-init to 1.2.0 and openg2p-iam-service to 1.4.1. ([`49adc9b`](https://github.com/OpenG2P/commons/commit/49adc9b2665ff206b4ad4404c0d5f00383c81f1d))
+- pre-commit fix ([`2b18b5b`](https://github.com/OpenG2P/commons/commit/2b18b5b44b33ce3eb6b792888e3748fdb6ddb2ba))
+- id and inji certify updated on version ([`ffabcdc`](https://github.com/OpenG2P/commons/commit/ffabcdcee8f423bd7590eb95934c6cfcb25ca400))
+- updated all the packages to the latest tagged version ([`f49cef5`](https://github.com/OpenG2P/commons/commit/f49cef5b365cf8059c226c44f0baf221425c3c5c))
+
 <a id="v-0-0-0-develop-363"></a>
 
 ## commons — develop 0.0.0-develop.363 (2026-12-10)
@@ -1020,19 +1074,6 @@ _commit `dc614ef` · changes since 0.0.0-develop.334_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Master Data public catalogue on by default on its own host (internal gateway, /public/ only), no in-API rate limit (limited at the public nginx); Rancher questions ([`dc614ef`](https://github.com/OpenG2P/commons/commit/dc614efd5311b5cda9d186471628724807c9c4f5))
-
-<a id="v-0-0-0-develop-334"></a>
-
-## commons — develop 0.0.0-develop.334 (2026-11-09)
-
-_commit `d2f844c` · changes since 0.0.0-develop.333_
-<!-- build:0.0.0-develop.334 revision:d2f844c3d0554d4ce961ef80ee8f031c80020977 ts:1794189533 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.334](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.334.tgz) · [openg2p-commons-services 0.0.0-develop.334](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.334.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Master Data public catalogue on by default, on its own host catalogue.&lt;base domain&gt; (internal gateway, /public/ only); Rancher questions to turn it off or rename the host ([`d2f844c`](https://github.com/OpenG2P/commons/commit/d2f844c3d0554d4ce961ef80ee8f031c80020977))
 
 ---
 
