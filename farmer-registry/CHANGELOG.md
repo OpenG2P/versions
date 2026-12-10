@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/farmer-registry](https://github.com/OpenG2P/farmer-registry) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.462`](#v-0-0-0-develop-462) | 2026-12-10 <span class="time">08:37</span> | develop |  |
 | [`0.0.0-develop.461`](#v-0-0-0-develop-461) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.450`](#v-0-0-0-develop-450) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.448`](#v-0-0-0-develop-448) | 2026-12-09 | develop |  |
@@ -26,7 +27,6 @@ _Published automatically._
 | [`0.0.0-develop.290`](#v-0-0-0-develop-290) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.289`](#v-0-0-0-develop-289) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.288`](#v-0-0-0-develop-288) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.286`](#v-0-0-0-develop-286) | 2026-11-23 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-11-18 | release |  |
 | [`1.2.1-rc.347`](#v-1-2-1-rc-347) | 2026-11-18 | release candidate |  |
 | [`1.2.1-rc.345`](#v-1-2-1-rc-345) | 2026-11-17 | release candidate |  |
@@ -738,6 +738,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-462"></a>
+
+## farmer-registry — develop 0.0.0-develop.462 (2026-12-10 <span class="time">08:37 UTC</span>)
+
+_commit `334214e` · changes since 0.0.0-develop.461_
+<!-- build:0.0.0-develop.462 revision:334214e6155788a44e5ea2c3861ff2ce3dfd431e ts:1796891472 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.462](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.462.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.906 (IAM registration sends separate staff and agent API URLs and marks the application as a registry; agent portal API gets auth, database pool and S3 settings) ([`334214e`](https://github.com/OpenG2P/farmer-registry/commit/334214e6155788a44e5ea2c3861ff2ce3dfd431e))
+
 <a id="v-0-0-0-develop-461"></a>
 
 ## farmer-registry — develop 0.0.0-develop.461 (2026-12-10)
@@ -1142,19 +1155,6 @@ _commit `fcf6fde` · changes since 0.0.0-develop.286_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.847: API hostnames &lt;release&gt;-&lt;api&gt;-api, audit source per release ([`fcf6fde`](https://github.com/OpenG2P/farmer-registry/commit/fcf6fde8fbc77722594bc022b40df20049e44e24))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Performance tests: staff and partner API defaults use the -api hostnames ([`5d57967`](https://github.com/OpenG2P/farmer-registry/commit/5d57967820896e5950c2a054765645d7ae1eda78))
-
-<a id="v-0-0-0-develop-286"></a>
-
-## farmer-registry — develop 0.0.0-develop.286 (2026-11-23)
-
-_commit `9430691` · changes since 0.0.0-develop.285_
-<!-- build:0.0.0-develop.286 revision:9430691f98cd12588d544e2a4278dbc088826998 ts:1795412003 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.286](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.286.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.845 (fastapi-common JWT classes; Partner API and Consent form groups) ([`9430691`](https://github.com/OpenG2P/farmer-registry/commit/9430691f98cd12588d544e2a4278dbc088826998))
 
 ---
 
