@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0-rc.898`](#v-1-3-0-rc-898) | 2026-12-10 | release candidate |  |
 | [`1.3.0-rc.895`](#v-1-3-0-rc-895) | 2026-12-09 | release candidate |  |
 | [`1.3.0-rc.894`](#v-1-3-0-rc-894) | 2026-12-09 | release candidate |  |
 | [`1.3.0-rc.893`](#v-1-3-0-rc-893) | 2026-12-09 | release candidate |  |
@@ -644,6 +645,27 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-0-rc-898"></a>
+
+## registry-platform 1.3.0-rc.898 — 2026-12-10
+
+_commit `cb2af5c` · changes since 1.3.0-rc.895_
+<!-- build:1.3.0-rc.898 revision:cb2af5c4408dd1e7bd7dad973ce30bec2eeb615e ts:1796866311 -->
+
+**Chart:** [openg2p-registry 1.3.0-rc.898](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.0-rc.898.tgz)
+
+### Summary
+
+- UI enhancements: improved date field alignment in the Record pop-up, ensuring consistent widths for DD, MM, and YYYY parts; added validation to Activity registers, including trimming of stray spaces from record IDs and codes, and a disabled Save button until required fields are filled.
+- Dependency updates: synchronized staff-ui to version 1.1.9-dev.29 and updated package-lock files across multiple components, affecting both ui-widgets and staff-ui.
+- Testing improvements: introduced new tests for activity reference trimming, enhancing overall test coverage.
+
+### Changes
+
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.29 ([`cb2af5c`](https://github.com/OpenG2P/registry-platform/commit/cb2af5c4408dd1e7bd7dad973ce30bec2eeb615e))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) [G2P-6002](https://openg2p.atlassian.net/browse/G2P-6002) Add Record pop-up: a date field's DD / MM / YYYY parts keep their own widths, so the Birth Date field lines up with the other fields again (since the custom date picker of [G2P-5968](https://openg2p.atlassian.net/browse/G2P-5968) replaced the browser's date input, the pop-up's 180px input width was applied to each of its three parts) ([`8585be1`](https://github.com/OpenG2P/registry-platform/commit/8585be1d68471d5b20d584689cdafe536df97682))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Activity registers: reference checks trim stray spaces from record IDs, codes and locations (and store them trimmed); the record form's button is Save, disabled until the required fields are filled, with the missing ones listed (also in the correction form); server messages shown with the form's field names ([`e313ba4`](https://github.com/OpenG2P/registry-platform/commit/e313ba43f07941653aaf14c0e0c0bcdd3a20efa9))
 
 <a id="v-1-3-0-rc-895"></a>
 
