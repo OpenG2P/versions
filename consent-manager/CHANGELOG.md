@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/consent-manager](https://github.com/OpenG2P/consent-manager) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.115`](#v-0-0-0-develop-115) | 2026-12-10 <span class="time">06:37</span> | develop |  |
 | [`0.0.0-develop.104`](#v-0-0-0-develop-104) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.103`](#v-0-0-0-develop-103) | 2026-12-07 | develop |  |
 | [`0.0.0-develop.102`](#v-0-0-0-develop-102) | 2026-12-01 | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.83`](#v-0-0-0-develop-83) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.82`](#v-0-0-0-develop-82) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.81`](#v-0-0-0-develop-81) | 2026-10-14 | develop |  |
-| [`0.0.0-develop.80`](#v-0-0-0-develop-80) | 2026-10-14 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-09-04 | release |  |
 | [`1.0.3-rc.63`](#v-1-0-3-rc-63) | 2026-09-04 | release candidate |  |
 | [`1.0.2`](#v-1-0-2) | 2026-09-01 | release |  |
@@ -333,6 +333,30 @@ _No new commits since 0.0.0-develop.57._
 
 # Develop builds
 
+<a id="v-0-0-0-develop-115"></a>
+
+## consent-manager — develop 0.0.0-develop.115 (2026-12-10 <span class="time">06:37 UTC</span>)
+
+_commit `f046d82` · changes since 0.0.0-develop.104_
+<!-- build:0.0.0-develop.115 revision:f046d82c73466f3e8824a84cba52106adce9512a ts:1796884489 -->
+
+**Chart:** [openg2p-consent-manager 0.0.0-develop.115](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.115.tgz)
+
+### Summary
+
+- Dependency updates: upgraded `openg2p-fastapi-common` to version 1.3.0, `FASTAPI_COMMON_REF` to 1.2.0, and `keycloak-init` to 1.2.0, with corresponding adjustments in Dockerfile and workflow files.
+- Versioning: bumped application version to 1.0.3 and updated image tags to reflect this change, including a previous update to version 1.0.2 for consistency across deployments.
+- Refactoring: modified crypto helper initialization in the verification service to utilize `CryptoFactory`, enhancing the overall architecture.
+
+### Changes
+
+- Update image tags and framework reference to 'develop' for consistency across deployments ([`eacc96b`](https://github.com/OpenG2P/consent-manager/commit/eacc96b6653206098ff3ba3c650f28c765c70e81))
+- Update openg2p-fastapi-common dependency to version 1.3.0 and adjust related configurations in Dockerfile and workflow files. Refactor crypto helper initialization in verification service to use CryptoFactory. ([`e355498`](https://github.com/OpenG2P/consent-manager/commit/e3554987ba835f54f6a587d965fd87cb37f302db))
+- Bump version to 1.0.3 and update image tags to 1.0.3 ([`2d9357e`](https://github.com/OpenG2P/consent-manager/commit/2d9357e0e79a22eb0077c938bee491d1bf52a0a3))
+- Update image tags to version 1.0.2 ([`8bce8bc`](https://github.com/OpenG2P/consent-manager/commit/8bce8bc5b544efd2a468c0f801d63273419be706))
+- Update FASTAPI_COMMON_REF to version 1.2.0 ([`c84a6dd`](https://github.com/OpenG2P/consent-manager/commit/c84a6ddeec6dcac06c9ef19ae18aa32ff81971dd))
+- Update keycloak-init version to 1.2.0 ([`167a49e`](https://github.com/OpenG2P/consent-manager/commit/167a49ec5e708856651a8145b73b527ad910f76e))
+
 <a id="v-0-0-0-develop-104"></a>
 
 ## consent-manager — develop 0.0.0-develop.104 (2026-12-09)
@@ -606,26 +630,6 @@ _commit `4591963` · changes since 0.0.0-develop.80_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart: Base Domain (global.baseDomain) — every hostname derives from it; inside commons-services it follows commons' Base Domain (fixes the partner portal, eSignet and AWE hostnames); Rancher field ([`4591963`](https://github.com/OpenG2P/consent-manager/commit/45919633b146cf67f588a89b2b641e884375d485))
-
-<a id="v-0-0-0-develop-80"></a>
-
-## consent-manager — develop 0.0.0-develop.80 (2026-10-14)
-
-_commit `b616631` · changes since 0.0.0-develop.77_
-<!-- build:0.0.0-develop.80 revision:b616631ff3a4c3b786ced4d2d1ed8628dd69895b ts:1791961297 -->
-
-**Chart:** [openg2p-consent-manager 0.0.0-develop.80](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.80.tgz)
-
-### Summary
-
-- User interface enhancement: introduced a new OpenG2P shell in the CM console with a redesigned layout featuring a black left pane, full logo, and a menu with icons for user roles and sign-out options.
-- Terminology updates: capitalized "Exchange" in module descriptions and clarified that "Exchange Role" and group "Exchange" now encompass consent tokens for any data exchange, not limited to Agri Stack.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM console: OpenG2P shell as in the Master Data UI and the partner portal — black left pane with the full logo and "Consent Manager", menu with icons, user, role and sign-out at the bottom (top bar on phones); lucide-react icons ([`b616631`](https://github.com/OpenG2P/consent-manager/commit/b616631ff3a4c3b786ced4d2d1ed8628dd69895b))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart form: "Exchange" capitalised as the module name in descriptions ([`008a890`](https://github.com/OpenG2P/consent-manager/commit/008a890057c75e230eb955a367d388486eb621a4))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM chart form: "Exchange Role" and group "Exchange" — consent tokens described for any data exchange (e.g. Agri Stack), not Agri Stack only ([`c1fde54`](https://github.com/OpenG2P/consent-manager/commit/c1fde54c33e4e3034e3055076f000f2252af83f6))
 
 ---
 
