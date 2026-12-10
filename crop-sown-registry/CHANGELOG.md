@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.69`](#v-0-0-0-develop-69) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.68`](#v-0-0-0-develop-68) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.67`](#v-0-0-0-develop-67) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.65`](#v-0-0-0-develop-65) | 2026-12-09 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.48`](#v-0-0-0-develop-48) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.47`](#v-0-0-0-develop-47) | 2026-11-23 | develop |  |
 | [`0.0.0-develop.46`](#v-0-0-0-develop-46) | 2026-11-23 | develop |  |
-| [`0.0.0-develop.45`](#v-0-0-0-develop-45) | 2026-11-20 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-69"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.69 (2026-12-10)
+
+_commit `333df75` · changes since 0.0.0-develop.68_
+<!-- build:0.0.0-develop.69 revision:333df75790e92830cd7fb57823e9ca7e88ec4984 ts:1796868420 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.69](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.69.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.898 (activity registers trim stray spaces from record IDs, codes and locations, and the record form saves only once its required fields are filled; the date field in the Add Record pop-up keeps its DD / MM / YYYY widths) ([`333df75`](https://github.com/OpenG2P/crop-sown-registry/commit/333df75790e92830cd7fb57823e9ca7e88ec4984))
 
 <a id="v-0-0-0-develop-68"></a>
 
@@ -301,19 +314,6 @@ _commit `92de55a` · changes since 0.0.0-develop.45_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.843 (1.2 merged into develop) ([`92de55a`](https://github.com/OpenG2P/crop-sown-registry/commit/92de55a87420f8db00b2531a1479a9a3735a339e))
-
-<a id="v-0-0-0-develop-45"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.45 (2026-11-20)
-
-_commit `320589c` · changes since 0.0.0-develop.44_
-<!-- build:0.0.0-develop.45 revision:320589c5100b894152848cd8a566f01e9d62c81b ts:1795147416 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.45](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.45.tgz)
-
-### Changes
-
-- [G2P-4929](https://openg2p.atlassian.net/browse/G2P-4929) Move to registry platform 0.0.0-develop.721 ([`320589c`](https://github.com/OpenG2P/crop-sown-registry/commit/320589c5100b894152848cd8a566f01e9d62c81b))
 
 ---
 
