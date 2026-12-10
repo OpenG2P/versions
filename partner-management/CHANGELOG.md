@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/partner-management](https://github.com/OpenG2P/partner-management) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.60`](#v-0-0-0-develop-60) | 2026-12-10 <span class="time">06:37</span> | develop |  |
 | [`0.0.0-develop.47`](#v-0-0-0-develop-47) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.46`](#v-0-0-0-develop-46) | 2026-12-07 | develop |  |
 | [`0.0.0-develop.45`](#v-0-0-0-develop-45) | 2026-12-01 | develop |  |
@@ -34,7 +35,6 @@ _Published automatically._
 | [`1.0.1-rc.26`](#v-1-0-1-rc-26) | 2026-09-01 | release candidate |  |
 | [`1.0.0`](#v-1-0-0) | 2026-09-01 | release |  |
 | [`1.0.0-rc.25`](#v-1-0-0-rc-25) | 2026-09-01 | release candidate |  |
-| [`0.0.0-develop.26`](#v-0-0-0-develop-26) | 2026-09-01 | develop | Marking this as a working version before major changes are done |
 | [`1.0.0-rc.24`](#v-1-0-0-rc-24) | 2026-09-01 | release candidate |  |
 
 # Releases
@@ -286,6 +286,32 @@ _commit `bb96ff2` · changes since 0.0.0-develop.24_
 _No new commits since 0.0.0-develop.24._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-60"></a>
+
+## partner-management — develop 0.0.0-develop.60 (2026-12-10 <span class="time">06:37 UTC</span>)
+
+_commit `960d42b` · changes since 0.0.0-develop.47_
+<!-- build:0.0.0-develop.60 revision:960d42b8cd4fc886146ddee641f839f95a9cae70 ts:1796884431 -->
+
+**Chart:** [partner-management 0.0.0-develop.60](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.60.tgz)
+
+### Summary
+
+- Refactoring and session management: PolicyService now utilizes `get_async_session_maker` for improved session management, alongside enhanced database connection settings.
+- Dependency updates: Bumped `FASTAPI_COMMON_REF` to version 1.2.1 and updated image tags to version 1.0.2, while also updating the `keycloak-init` version to 1.2.0.
+- Dockerfile and workflow improvements: Updated Dockerfiles and versioning for partner management APIs to align with the latest dependency changes.
+
+### Changes
+
+- Refactor PolicyService to use get_async_session_maker for session management ([`7abd069`](https://github.com/OpenG2P/partner-management/commit/7abd069d579c3ff266149ae270aaac49e4bd1e4a))
+- Update FASTAPI_COMMON_REF to 'develop' in workflows and Dockerfiles ([`a5f75cc`](https://github.com/OpenG2P/partner-management/commit/a5f75cc1b091666725e06792b181c2a31b3fbc56))
+- Bump FASTAPI_COMMON_REF to version 1.2.1 in Dockerfiles and workflows ([`46bfa9f`](https://github.com/OpenG2P/partner-management/commit/46bfa9f7936f822c6bd7393fb2b823ec2b4782c2))
+- Update Dockerfiles and versioning for partner management APIs ([`e08aaef`](https://github.com/OpenG2P/partner-management/commit/e08aaefc41716d81418163a1121fd8a414c25c12))
+- [G2P-5619](https://openg2p.atlassian.net/browse/G2P-5619) Enhance database connection settings and refactor session management ([`7d58855`](https://github.com/OpenG2P/partner-management/commit/7d58855be1359f07a24ebff488d95144662622c7))
+- Update image tags to version 1.0.2 ([`7d90e45`](https://github.com/OpenG2P/partner-management/commit/7d90e45ade6054f7c4a48d5bb96c0198fedfd957))
+- Update fastapi common version to 1.2.0 ([`a90fbed`](https://github.com/OpenG2P/partner-management/commit/a90fbed5a350bd26c75967896f4d36c2078b475e))
+- Update keycloak-init version to 1.2.0 ([`f7cb219`](https://github.com/OpenG2P/partner-management/commit/f7cb2194c4aed70f74e2ff23f7d9e53973fac2e9))
 
 <a id="v-0-0-0-develop-47"></a>
 
@@ -547,21 +573,6 @@ _commit `84b0ffd` · changes since 0.0.0-develop.26_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Selects for fixed-value fields in the staff UI (key algorithm, partner on key update, keys to revoke, status/type filters) fed by a new GET /metadata; API validates the same sets (algorithm, partner_id/kid format, jwks_url, revoke_kids, list filters); stored rows still load; tests ([`84b0ffd`](https://github.com/OpenG2P/partner-management/commit/84b0ffd29cdbb5845ce667583f5338efddfec4c0))
-
-<a id="v-0-0-0-develop-26"></a>
-
-## partner-management — develop 0.0.0-develop.26 (2026-09-01)
-
-> **Note** — Marking this as a working version before major changes are done
-
-_commit `11b3618` · changes since 0.0.0-develop.24_
-<!-- build:0.0.0-develop.26 revision:11b36183194b792201deb579e5698ff2aef93ad5 ts:1788251230 -->
-
-**Chart:** [partner-management 0.0.0-develop.26](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.26.tgz)
-
-### Changes
-
-- [G2P-5605](https://openg2p.atlassian.net/browse/G2P-5605) bump ui dependencies to clear open security advisories ([`f383795`](https://github.com/OpenG2P/partner-management/commit/f383795af4f9fb9a607c5dcc78859be945584706))
 
 ---
 
