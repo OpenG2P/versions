@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/crop-sown-registry](https://github.com/OpenG2P/crop-sown-registry) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.70`](#v-0-0-0-develop-70) | 2026-12-10 <span class="time">08:36</span> | develop |  |
 | [`0.0.0-develop.69`](#v-0-0-0-develop-69) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.68`](#v-0-0-0-develop-68) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.67`](#v-0-0-0-develop-67) | 2026-12-09 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.49`](#v-0-0-0-develop-49) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.48`](#v-0-0-0-develop-48) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.47`](#v-0-0-0-develop-47) | 2026-11-23 | develop |  |
-| [`0.0.0-develop.46`](#v-0-0-0-develop-46) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-70"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.70 (2026-12-10 <span class="time">08:36 UTC</span>)
+
+_commit `c7914d6` · changes since 0.0.0-develop.69_
+<!-- build:0.0.0-develop.70 revision:c7914d6560c9e362b847f697a62005713f5ea93e ts:1796891472 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.70](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.70.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.906 (IAM registration sends separate staff and agent API URLs and marks the application as a registry; agent portal API gets auth, database pool and S3 settings) ([`c7914d6`](https://github.com/OpenG2P/crop-sown-registry/commit/c7914d6560c9e362b847f697a62005713f5ea93e))
 
 <a id="v-0-0-0-develop-69"></a>
 
@@ -301,19 +314,6 @@ _commit `5e3840c` · changes since 0.0.0-develop.46_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.845 (fastapi-common JWT classes; Partner API and Consent form groups) ([`5e3840c`](https://github.com/OpenG2P/crop-sown-registry/commit/5e3840c962ef064edf89cd35fa07f73fa2b40972))
-
-<a id="v-0-0-0-develop-46"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.46 (2026-11-23)
-
-_commit `92de55a` · changes since 0.0.0-develop.45_
-<!-- build:0.0.0-develop.46 revision:92de55a87420f8db00b2531a1479a9a3735a339e ts:1795396331 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.46](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.46.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.843 (1.2 merged into develop) ([`92de55a`](https://github.com/OpenG2P/crop-sown-registry/commit/92de55a87420f8db00b2531a1479a9a3735a339e))
 
 ---
 
