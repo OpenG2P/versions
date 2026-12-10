@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.142`](#v-0-0-0-develop-142) | 2026-12-10 <span class="time">07:15</span> | develop |  |
 | [`0.0.0-develop.140`](#v-0-0-0-develop-140) | 2026-12-10 <span class="time">04:53</span> | develop |  |
 | [`0.0.0-develop.139`](#v-0-0-0-develop-139) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.137`](#v-0-0-0-develop-137) | 2026-12-08 | develop |  |
@@ -30,7 +31,6 @@ _Published automatically._
 | [`0.0.0-develop.115`](#v-0-0-0-develop-115) | 2026-10-16 | develop |  |
 | [`1.1.4-rc.106`](#v-1-1-4-rc-106) | 2026-10-15 | release candidate |  |
 | [`0.0.0-develop.112`](#v-0-0-0-develop-112) | 2026-10-08 | develop |  |
-| [`0.0.0-develop.111`](#v-0-0-0-develop-111) | 2026-10-07 | develop |  |
 | [`1.1.4-rc.104`](#v-1-1-4-rc-104) | 2026-10-05 | release candidate |  |
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
 | [`1.1.4-rc.100`](#v-1-1-4-rc-100) | 2026-09-30 | release candidate |  |
@@ -660,6 +660,19 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-142"></a>
+
+## master-data-service — develop 0.0.0-develop.142 (2026-12-10 <span class="time">07:15 UTC</span>)
+
+_commit `2cedd65` · changes since 0.0.0-develop.140_
+<!-- build:0.0.0-develop.142 revision:2cedd6536147d628042334f57b8fa9e85a24e622 ts:1796886748 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.142](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.142.tgz)
+
+### Changes
+
+- [G2P-6014](https://openg2p.atlassian.net/browse/G2P-6014) Enhance policy handling for agents and staff roles ([`0ad21f4`](https://github.com/OpenG2P/master-data-service/commit/0ad21f4a20d54a0e968397e32c72222f54dc4357))
+
 <a id="v-0-0-0-develop-140"></a>
 
 ## master-data-service — develop 0.0.0-develop.140 (2026-12-10 <span class="time">04:53 UTC</span>)
@@ -935,19 +948,6 @@ _commit `51b1c49` · changes since 0.0.0-develop.111_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Rancher form: catalogue wording — "Load Datasets", "Dataset Themes", datasets instead of code lists/reference data (variable names unchanged) ([`51b1c49`](https://github.com/OpenG2P/master-data-service/commit/51b1c49dee460695446e01bf481662deb8950121))
-
-<a id="v-0-0-0-develop-111"></a>
-
-## master-data-service — develop 0.0.0-develop.111 (2026-10-07)
-
-_commit `953aa1f` · changes since 0.0.0-develop.110_
-<!-- build:0.0.0-develop.111 revision:953aa1f24486788f063d100a4d2beaae4dfda317 ts:1791366419 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.111](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.111.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) MDS: opt-in public catalogue — dataset/geography visibility (private by default) and licence; anonymous read-only /public API (published versions only) with CSV/JSON/GeoJSON downloads, DCAT and SKOS JSON-LD, ETag caching and per-IP rate limit; admin UI controls; chart values, public-host VirtualService and Rancher group; loader sets geography licence from the manifest (schema 5); tests ([`953aa1f`](https://github.com/OpenG2P/master-data-service/commit/953aa1f24486788f063d100a4d2beaae4dfda317))
 
 ---
 
