@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/keycloak-init](https://github.com/OpenG2P/keycloak-init) · **Container images:** [Container Registry](https://hub.docker.com/r/openg2p/keycloak-init)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.62`](#v-0-0-0-develop-62) | 2026-12-10 <span class="time">05:55</span> | develop |  |
 | [`0.0.0-develop.61`](#v-0-0-0-develop-61) | 2026-10-31 | develop |  |
 | [`1.2.0`](#v-1-2-0) | 2026-09-01 | release |  |
 | [`1.2.0-rc.60`](#v-1-2-0-rc-60) | 2026-09-01 | release candidate |  |
@@ -72,6 +73,19 @@ _commit `480a324` · changes since 0.0.0-develop.60_
 _No new commits since 0.0.0-develop.60._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-62"></a>
+
+## keycloak-init — develop 0.0.0-develop.62 (2026-12-10 <span class="time">05:55 UTC</span>)
+
+_commit `58fb55d` · changes since 0.0.0-develop.61_
+<!-- build:0.0.0-develop.62 revision:58fb55dcdab5c7117d0ab7000784de81f73cd218 ts:1796881989 -->
+
+**Chart:** [keycloak-init 0.0.0-develop.62](https://openg2p.github.io/openg2p-helm/keycloak-init-0.0.0-develop.62.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) One Secret and one Job volume per client ID: a client defined in more than one realm (IAM's iam-provision in staff and agent) shares one Secret, instead of failing the install with a duplicate ([`58fb55d`](https://github.com/OpenG2P/keycloak-init/commit/58fb55dcdab5c7117d0ab7000784de81f73cd218))
 
 <a id="v-0-0-0-develop-61"></a>
 
