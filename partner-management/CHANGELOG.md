@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.62`](#v-0-0-0-develop-62) | 2026-12-10 <span class="time">08:15</span> | develop |  |
 | [`0.0.0-develop.60`](#v-0-0-0-develop-60) | 2026-12-10 <span class="time">06:37</span> | develop |  |
 | [`0.0.0-develop.47`](#v-0-0-0-develop-47) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.46`](#v-0-0-0-develop-46) | 2026-12-07 | develop |  |
@@ -25,7 +26,6 @@ _Published automatically._
 | [`0.0.0-develop.30`](#v-0-0-0-develop-30) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.29`](#v-0-0-0-develop-29) | 2026-10-05 | develop |  |
 | [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-10-05 | develop |  |
-| [`0.0.0-develop.27`](#v-0-0-0-develop-27) | 2026-10-05 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-11-18 | release |  |
 | [`1.0.3-rc.33`](#v-1-0-3-rc-33) | 2026-09-04 | release candidate |  |
 | [`1.0.3-rc.30`](#v-1-0-3-rc-30) | 2026-09-04 | release candidate |  |
@@ -286,6 +286,19 @@ _commit `bb96ff2` · changes since 0.0.0-develop.24_
 _No new commits since 0.0.0-develop.24._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-62"></a>
+
+## partner-management — develop 0.0.0-develop.62 (2026-12-10 <span class="time">08:15 UTC</span>)
+
+_commit `f275353` · changes since 0.0.0-develop.60_
+<!-- build:0.0.0-develop.62 revision:f2753534dde612c801b76d336b9e581a7ee39318 ts:1796889703 -->
+
+**Chart:** [partner-management 0.0.0-develop.62](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.62.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 ([`5c80d80`](https://github.com/OpenG2P/partner-management/commit/5c80d8066e86ca505ca3fbc8afa812d7673c06a2))
 
 <a id="v-0-0-0-develop-60"></a>
 
@@ -560,19 +573,6 @@ _commit `7104730` · changes since 0.0.0-develop.27_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin sqlalchemy[asyncio] &gt;=2.0,&lt;2.1: SQLAlchemy 2.1 no longer installs greenlet, so the staff and partner APIs crashed on start-up ([`7104730`](https://github.com/OpenG2P/partner-management/commit/71047300897587d87044fdac5ca812a73b8869f8))
-
-<a id="v-0-0-0-develop-27"></a>
-
-## partner-management — develop 0.0.0-develop.27 (2026-10-05)
-
-_commit `84b0ffd` · changes since 0.0.0-develop.26_
-<!-- build:0.0.0-develop.27 revision:84b0ffd29cdbb5845ce667583f5338efddfec4c0 ts:1791164471 -->
-
-**Chart:** [partner-management 0.0.0-develop.27](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.27.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Selects for fixed-value fields in the staff UI (key algorithm, partner on key update, keys to revoke, status/type filters) fed by a new GET /metadata; API validates the same sets (algorithm, partner_id/kid format, jwks_url, revoke_kids, list filters); stored rows still load; tests ([`84b0ffd`](https://github.com/OpenG2P/partner-management/commit/84b0ffd29cdbb5845ce667583f5338efddfec4c0))
 
 ---
 
