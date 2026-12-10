@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Date | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.177`](#v-0-0-0-develop-177) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.175`](#v-0-0-0-develop-175) | 2026-12-09 | develop |  |
 | [`1.5.0-rc.171`](#v-1-5-0-rc-171) | 2026-12-09 | release candidate |  |
 | [`0.0.0-develop.161`](#v-0-0-0-develop-161) | 2026-12-07 | develop |  |
@@ -637,6 +638,28 @@ _commit `f8bccfe` · changes since v1.3.0_
 - [G2P-5313](https://openg2p.atlassian.net/browse/G2P-5313) Improve unit test coverage for core IAM functionality ([`c762c7b`](https://github.com/OpenG2P/iam/commit/c762c7b741a5c9d19bbd30b6875daacbd5d88717))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-177"></a>
+
+## iam — develop 0.0.0-develop.177 (2026-12-10)
+
+_commit `4b6338f` · changes since 0.0.0-develop.175_
+<!-- build:0.0.0-develop.177 revision:4b6338f656ec4633f23b6254431969564304389b ts:1796866102 -->
+
+**Chart:** [openg2p-iam-service 0.0.0-develop.177](https://openg2p.github.io/openg2p-helm/openg2p-iam-service-0.0.0-develop.177.tgz)
+
+### Summary
+
+- **Major:** Database initialization improvement: IAM services now create and seed their tables sequentially at startup using a Postgres advisory lock, preventing "duplicate key" errors during concurrent service starts.
+- Configuration updates: Dockerfiles now build with `openg2p-fastapi-common` set to the latest development version by default, enhancing CI consistency.
+- Security enhancement: The staff API no longer exposes the database URL with its password in logs, improving sensitive data protection.
+- Chart rendering fixes: The agent realm's redirect URIs now correctly reference hostnames from new global variables, ensuring proper functionality.
+- Testing adjustments: Tests have been updated to reflect the recent renaming of components and configurations, aligning with the new structure in `pytest.ini`.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Dockerfiles build with openg2p-fastapi-common develop by default (was 1.3), as CI does ([`4b6338f`](https://github.com/OpenG2P/iam/commit/4b6338f656ec4633f23b6254431969564304389b))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) IAM services create and seed their tables one at a time at start-up (a Postgres advisory lock in iam-core shared by the staff, agent and bene APIs; replicas, workers and services starting together no longer fail with "duplicate key ... pg_type_typname_nsp_index" and leave the database half created); the staff API no longer prints the database URL with its password; chart renders again: the agent realm's redirect URIs read the agent API and IAM agent UI hostnames from new globals (agentPortalApiHostname, iamAgentUiHostname), as the keycloak-init subchart sees only globals; tests updated for the 1.5 rename (iam_staff_api, applications.json, new controllers and the data policy middleware) and pytest.ini points at the renamed test folders ([`623c49c`](https://github.com/OpenG2P/iam/commit/623c49c5a6b78259d9fc6af043de042211e9d8be))
 
 <a id="v-0-0-0-develop-175"></a>
 
