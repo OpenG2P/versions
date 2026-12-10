@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/live-stock-registry](https://github.com/OpenG2P/live-stock-registry) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.20`](#v-0-0-0-develop-20) | 2026-12-10 <span class="time">08:38</span> | develop |  |
 | [`0.0.0-develop.19`](#v-0-0-0-develop-19) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.18`](#v-0-0-0-develop-18) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.17`](#v-0-0-0-develop-17) | 2026-12-09 | develop |  |
@@ -23,6 +24,19 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-26 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-20"></a>
+
+## live-stock-registry — develop 0.0.0-develop.20 (2026-12-10 <span class="time">08:38 UTC</span>)
+
+_commit `0ff1978` · changes since 0.0.0-develop.19_
+<!-- build:0.0.0-develop.20 revision:0ff19781b53cfc99d0064f6af587cd7c55b5bd63 ts:1796891472 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.20](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.20.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.906 (IAM registration sends separate staff and agent API URLs and marks the application as a registry; agent portal API gets auth, database pool and S3 settings) ([`0ff1978`](https://github.com/OpenG2P/live-stock-registry/commit/0ff19781b53cfc99d0064f6af587cd7c55b5bd63))
 
 <a id="v-0-0-0-develop-19"></a>
 
