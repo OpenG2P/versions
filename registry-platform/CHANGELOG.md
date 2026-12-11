@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0-rc.917`](#v-1-3-0-rc-917) | 2026-12-11 <span class="time">04:53</span> | release candidate |  |
 | [`1.3.0-rc.910`](#v-1-3-0-rc-910) | 2026-12-11 <span class="time">00:10</span> | release candidate |  |
 | [`1.3.0-rc.906`](#v-1-3-0-rc-906) | 2026-12-10 <span class="time">07:19</span> | release candidate |  |
 | [`1.3.0-rc.898`](#v-1-3-0-rc-898) | 2026-12-10 | release candidate |  |
@@ -647,6 +648,31 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-0-rc-917"></a>
+
+## registry-platform 1.3.0-rc.917 — 2026-12-11 <span class="time">04:53 UTC</span>
+
+_commit `d1aca61` · changes since 1.3.0-rc.910_
+<!-- build:1.3.0-rc.917 revision:d1aca611c67b09ff243936ed71107480d8d12fb3 ts:1796964333 -->
+
+**Chart:** [openg2p-registry 1.3.0-rc.917](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.0-rc.917.tgz)
+
+### Summary
+
+- **Major:** Default object store configuration updated to use the public Garage host, impacting document link accessibility for staff, agents, and partners.
+- API enhancements: Partner API now correctly handles activity register queries for subjects with no records, improving error messaging and testing coverage.
+- Documentation improvements: Regenerated OpenAPI specification for the agent portal to ensure complete route resolution in GitBook.
+- CI/build adjustments: Job execution is now restricted to the upstream repository only, enhancing security and control.
+- Dependency updates: Staff UI version synchronized to @1.1.9-dev.31 for npm development publishing.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Object store defaults to the public Garage host (garage.&lt;baseDomain&gt;, 443, HTTPS): the staff, agent and partner screens open document links signed for this host, which a browser cannot reach as commons-garage:3900 ([G2P-5987](https://openg2p.atlassian.net/browse/G2P-5987)); S3 host now templated in the service env and CSP; Rancher questions follow ([`8858fe2`](https://github.com/OpenG2P/registry-platform/commit/8858fe2d446b6cdc9690e1d334a5d90c1769a9e7))
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.31 ([`1f9fefe`](https://github.com/OpenG2P/registry-platform/commit/1f9fefe085ddb77564cf77301899ecf777eee310))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner API: an activity register answers no record, not "The consent's subject is not the person searched", for a subject with no records in it (a farmer who sowed nothing); a subject whose records are another person's is still refused; tests ([`2424137`](https://github.com/OpenG2P/registry-platform/commit/242413728a76cdb42be20e059e9257cf5ee73568))
+- Restrict job execution to upstream repository only ([`1a35c04`](https://github.com/OpenG2P/registry-platform/commit/1a35c04f8c8a7507eefd288614a147de93a88c1d))
+- [G2P-6018](https://openg2p.atlassian.net/browse/G2P-6018) Docs: regenerate the agent portal OpenAPI spec so GitBook can resolve every route ([`babc1f9`](https://github.com/OpenG2P/registry-platform/commit/babc1f9345f27aa4b471bb5af9684cab9b9faa5b))
 
 <a id="v-1-3-0-rc-910"></a>
 
