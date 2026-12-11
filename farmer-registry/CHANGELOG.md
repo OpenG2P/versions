@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.464`](#v-0-0-0-develop-464) | 2026-12-11 <span class="time">07:33</span> | develop |  |
 | [`0.0.0-develop.462`](#v-0-0-0-develop-462) | 2026-12-10 <span class="time">08:37</span> | develop |  |
 | [`0.0.0-develop.461`](#v-0-0-0-develop-461) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.450`](#v-0-0-0-develop-450) | 2026-12-09 | develop |  |
@@ -26,7 +27,6 @@ _Published automatically._
 | [`0.0.0-develop.293`](#v-0-0-0-develop-293) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.290`](#v-0-0-0-develop-290) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.289`](#v-0-0-0-develop-289) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.288`](#v-0-0-0-develop-288) | 2026-11-24 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-11-18 | release |  |
 | [`1.2.1-rc.347`](#v-1-2-1-rc-347) | 2026-11-18 | release candidate |  |
 | [`1.2.1-rc.345`](#v-1-2-1-rc-345) | 2026-11-17 | release candidate |  |
@@ -738,6 +738,26 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-464"></a>
+
+## farmer-registry — develop 0.0.0-develop.464 (2026-12-11 <span class="time">07:33 UTC</span>)
+
+_commit `787b7c8` · changes since 0.0.0-develop.462_
+<!-- build:0.0.0-develop.464 revision:787b7c8a62d6ffa312a06f6228f77a66053b0c45 ts:1796974055 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.464](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.464.tgz)
+
+### Summary
+
+- **Major:** Registry platform upgraded to 1.3.0-rc.917, introducing a new activity register that handles subjects with no records and ensures the approval inbox displays only relevant requests.
+- Object store configuration updated to default to the public Garage host, enabling direct browser access for document links and record images.
+- Keycloak initialization updated to version develop.62, enhancing authentication processes.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.917 (an activity register answers no record for a subject with no records in it; the object store defaults to the public Garage host, so document links and record images open in the browser ([G2P-5987](https://openg2p.atlassian.net/browse/G2P-5987)); the approval inbox and task counts show only this registry's own requests; keycloak-init develop.62) ([`787b7c8`](https://github.com/OpenG2P/farmer-registry/commit/787b7c8a62d6ffa312a06f6228f77a66053b0c45))
+- [G2P-5987](https://openg2p.atlassian.net/browse/G2P-5987) Object store at the public Garage host (garage.&lt;baseDomain&gt;, 443, HTTPS) so attachments and record images open in the browser; needs the RP RC with the templated S3 host ([`e631c84`](https://github.com/OpenG2P/farmer-registry/commit/e631c8469a50dbcf4f798e7df01656c7ab607db8))
+
 <a id="v-0-0-0-develop-462"></a>
 
 ## farmer-registry — develop 0.0.0-develop.462 (2026-12-10 <span class="time">08:37 UTC</span>)
@@ -1136,25 +1156,6 @@ _commit `9ac487a` · changes since 0.0.0-develop.288_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample farmers only from Master Data's sample people and geography: no demography CSV or slug-path fallback; db-seed stops with the reason ([`9ac487a`](https://github.com/OpenG2P/farmer-registry/commit/9ac487a6e57354391de43b3f428f6ab2ff693dfb))
-
-<a id="v-0-0-0-develop-288"></a>
-
-## farmer-registry — develop 0.0.0-develop.288 (2026-11-24)
-
-_commit `fcf6fde` · changes since 0.0.0-develop.286_
-<!-- build:0.0.0-develop.288 revision:fcf6fde8fbc77722594bc022b40df20049e44e24 ts:1795482477 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.288](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.288.tgz)
-
-### Summary
-
-- API enhancements: Introduced new hostname format for API endpoints, adopting `<release>-<api>-api` structure for improved clarity and organization.
-- Performance improvements: Updated performance tests to utilize the new `-api` hostnames for staff and partner APIs, optimizing test accuracy and relevance.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.847: API hostnames &lt;release&gt;-&lt;api&gt;-api, audit source per release ([`fcf6fde`](https://github.com/OpenG2P/farmer-registry/commit/fcf6fde8fbc77722594bc022b40df20049e44e24))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Performance tests: staff and partner API defaults use the -api hostnames ([`5d57967`](https://github.com/OpenG2P/farmer-registry/commit/5d57967820896e5950c2a054765645d7ae1eda78))
 
 ---
 
