@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.72`](#v-0-0-0-develop-72) | 2026-12-11 <span class="time">07:33</span> | develop |  |
 | [`0.0.0-develop.70`](#v-0-0-0-develop-70) | 2026-12-10 <span class="time">08:36</span> | develop |  |
 | [`0.0.0-develop.69`](#v-0-0-0-develop-69) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.68`](#v-0-0-0-develop-68) | 2026-12-09 | develop |  |
@@ -25,9 +26,28 @@ _Published automatically._
 | [`0.0.0-develop.50`](#v-0-0-0-develop-50) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.49`](#v-0-0-0-develop-49) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.48`](#v-0-0-0-develop-48) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.47`](#v-0-0-0-develop-47) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-72"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.72 (2026-12-11 <span class="time">07:33 UTC</span>)
+
+_commit `89051f8` · changes since 0.0.0-develop.70_
+<!-- build:0.0.0-develop.72 revision:89051f8537b380168cdab8c84540e228c06eeb96 ts:1796974055 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.72](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.72.tgz)
+
+### Summary
+
+- **Major:** Registry platform updated to version 1.3.0-rc.917, introducing a new activity register that handles subjects with no records and enhances the approval inbox to show only relevant requests.
+- Object store configuration now defaults to the public Garage host, enabling direct browser access for document links and record images.
+- Keycloak initialization updated to version develop.62, improving authentication processes within the registry.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.917 (an activity register answers no record for a subject with no records in it; the object store defaults to the public Garage host, so document links and record images open in the browser ([G2P-5987](https://openg2p.atlassian.net/browse/G2P-5987)); the approval inbox and task counts show only this registry's own requests; keycloak-init develop.62) ([`89051f8`](https://github.com/OpenG2P/crop-sown-registry/commit/89051f8537b380168cdab8c84540e228c06eeb96))
+- [G2P-5987](https://openg2p.atlassian.net/browse/G2P-5987) Object store at the public Garage host (garage.&lt;baseDomain&gt;, 443, HTTPS) so attachments and record images open in the browser; needs the RP RC with the templated S3 host ([`f4f88ee`](https://github.com/OpenG2P/crop-sown-registry/commit/f4f88eed02c4b1805a78e5c629dafd9da25769b5))
 
 <a id="v-0-0-0-develop-70"></a>
 
@@ -301,19 +321,6 @@ _commit `b3ef0fc` · changes since 0.0.0-develop.47_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.847: API hostnames &lt;release&gt;-&lt;api&gt;-api, audit source per release ([`b3ef0fc`](https://github.com/OpenG2P/crop-sown-registry/commit/b3ef0fc7441f782709dbed974c1d7cbd7f319a9e))
-
-<a id="v-0-0-0-develop-47"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.47 (2026-11-23)
-
-_commit `5e3840c` · changes since 0.0.0-develop.46_
-<!-- build:0.0.0-develop.47 revision:5e3840c962ef064edf89cd35fa07f73fa2b40972 ts:1795412017 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.47](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.47.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.845 (fastapi-common JWT classes; Partner API and Consent form groups) ([`5e3840c`](https://github.com/OpenG2P/crop-sown-registry/commit/5e3840c962ef064edf89cd35fa07f73fa2b40972))
 
 ---
 
