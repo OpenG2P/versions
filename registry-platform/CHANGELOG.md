@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0-rc.910`](#v-1-3-0-rc-910) | 2026-12-11 <span class="time">00:10</span> | release candidate |  |
 | [`1.3.0-rc.906`](#v-1-3-0-rc-906) | 2026-12-10 <span class="time">07:19</span> | release candidate |  |
 | [`1.3.0-rc.898`](#v-1-3-0-rc-898) | 2026-12-10 | release candidate |  |
 | [`1.3.0-rc.895`](#v-1-3-0-rc-895) | 2026-12-09 | release candidate |  |
@@ -646,6 +647,27 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-0-rc-910"></a>
+
+## registry-platform 1.3.0-rc.910 — 2026-12-11 <span class="time">00:10 UTC</span>
+
+_commit `4079408` · changes since 1.3.0-rc.906_
+<!-- build:1.3.0-rc.910 revision:4079408fc777ef6f6fdfb488886fcfc170c58fb1 ts:1796947192 -->
+
+**Chart:** [openg2p-registry 1.3.0-rc.910](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.0-rc.910.tgz)
+
+### Summary
+
+- **Major:** Enhanced AWE inbox security: restricted task visibility to the current registry's policy keys, preventing cross-registry task claims and access, with new error handling (AWE-ERR-009).
+- Updated Keycloak initialization version to develop.62, improving authentication handling.
+- Prepared UI widgets for npm development with synchronization to staff-ui version 1.1.9-dev.30.
+
+### Changes
+
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.30 ([`4079408`](https://github.com/OpenG2P/registry-platform/commit/4079408fc777ef6f6fdfb488886fcfc170c58fb1))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) AWE inbox, task counts and a request's tasks only for this registry's own policy keys (an approver in both the Farmer and the Agents Registry saw agent intake forms in the Farmer Registry); claiming or deciding another registry's task, or opening its request, is refused as not found (new AWE-ERR-009) ([`6a3b94b`](https://github.com/OpenG2P/registry-platform/commit/6a3b94b9c38676c680381b97916e2f110a202519))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 (was develop.60) ([`a029d45`](https://github.com/OpenG2P/registry-platform/commit/a029d45affb10d53ad9197b57b125b5be5f08870))
 
 <a id="v-1-3-0-rc-906"></a>
 
