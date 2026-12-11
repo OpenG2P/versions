@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-12-11 <span class="time">07:34</span> | develop |  |
 | [`0.0.0-develop.29`](#v-0-0-0-develop-29) | 2026-12-10 <span class="time">08:36</span> | develop |  |
 | [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-12-10 | develop |  |
 | [`0.0.0-develop.27`](#v-0-0-0-develop-27) | 2026-12-09 | develop |  |
@@ -25,9 +26,28 @@ _Published automatically._
 | [`0.0.0-develop.8`](#v-0-0-0-develop-8) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.7`](#v-0-0-0-develop-7) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.6`](#v-0-0-0-develop-6) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.5`](#v-0-0-0-develop-5) | 2026-11-23 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-31"></a>
+
+## agents-registry — develop 0.0.0-develop.31 (2026-12-11 <span class="time">07:34 UTC</span>)
+
+_commit `1a1c775` · changes since 0.0.0-develop.29_
+<!-- build:0.0.0-develop.31 revision:1a1c775808f337ed7070d08016411652fb637511 ts:1796974055 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.31](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.31.tgz)
+
+### Summary
+
+- **Major:** Registry platform updated to version 1.3.0-rc.917, introducing a new activity register that handles subjects with no records and improves document link handling by defaulting to the public Garage host for attachments and record images.
+- Enhanced user experience: Approval inbox and task counts now reflect only the current registry's requests, streamlining task management.
+- Infrastructure changes: Object store configuration updated to utilize the public Garage host with HTTPS, ensuring secure access to attachments.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 1.3.0-rc.917 (an activity register answers no record for a subject with no records in it; the object store defaults to the public Garage host, so document links and record images open in the browser ([G2P-5987](https://openg2p.atlassian.net/browse/G2P-5987)); the approval inbox and task counts show only this registry's own requests; keycloak-init develop.62) ([`1a1c775`](https://github.com/OpenG2P/agents-registry/commit/1a1c775808f337ed7070d08016411652fb637511))
+- [G2P-5987](https://openg2p.atlassian.net/browse/G2P-5987) Object store at the public Garage host (garage.&lt;baseDomain&gt;, 443, HTTPS) so attachments and record images open in the browser; needs the RP RC with the templated S3 host ([`ae00936`](https://github.com/OpenG2P/agents-registry/commit/ae00936b6814a5920e2021eaffd278c9547b3946))
 
 <a id="v-0-0-0-develop-29"></a>
 
@@ -301,19 +321,6 @@ _commit `edc1881` · changes since 0.0.0-develop.5_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.847: API hostnames &lt;release&gt;-&lt;api&gt;-api, audit source per release ([`edc1881`](https://github.com/OpenG2P/agents-registry/commit/edc1881f78a8eefab9e7e75795b928cd4f5af699))
-
-<a id="v-0-0-0-develop-5"></a>
-
-## agents-registry — develop 0.0.0-develop.5 (2026-11-23)
-
-_commit `91023a6` · changes since 0.0.0-develop.4_
-<!-- build:0.0.0-develop.5 revision:91023a6ba30f9e41b9b0fb0ee768a6e0386bc51c ts:1795412030 -->
-
-**Chart:** [openg2p-agents-registry 0.0.0-develop.5](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.5.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.845 (fastapi-common JWT classes; Partner API and Consent form groups) ([`91023a6`](https://github.com/OpenG2P/agents-registry/commit/91023a6ba30f9e41b9b0fb0ee768a6e0386bc51c))
 
 ---
 
