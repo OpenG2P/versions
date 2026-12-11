@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.422`](#v-0-0-0-develop-422) | 2026-12-11 <span class="time">09:36</span> | develop |  |
 | [`0.0.0-develop.419`](#v-0-0-0-develop-419) | 2026-12-10 <span class="time">08:29</span> | develop |  |
 | [`0.0.0-develop.417`](#v-0-0-0-develop-417) | 2026-12-10 <span class="time">06:24</span> | develop |  |
 | [`0.0.0-develop.363`](#v-0-0-0-develop-363) | 2026-12-10 | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`2.3.4-rc.249`](#v-2-3-4-rc-249) | 2026-11-17 | release candidate |  |
 | [`0.0.0-develop.340`](#v-0-0-0-develop-340) | 2026-11-16 | develop |  |
 | [`0.0.0-develop.337`](#v-0-0-0-develop-337) | 2026-11-10 | develop |  |
-| [`0.0.0-develop.336`](#v-0-0-0-develop-336) | 2026-11-10 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,27 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-422"></a>
+
+## commons — develop 0.0.0-develop.422 (2026-12-11 <span class="time">09:36 UTC</span>)
+
+_commit `57c4159` · changes since 0.0.0-develop.419_
+<!-- build:0.0.0-develop.422 revision:57c4159f5651f016bdbbd62d9056cae145093af8 ts:1796981670 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.422](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.422.tgz) · [openg2p-commons-services 0.0.0-develop.422](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.422.tgz)
+
+### Summary
+
+- Performance enhancements: Audit Manager now sends events to Kafka in batches of approximately 1,000 per pod, significantly improving throughput; Consent Manager adjusted to utilize 2 workers per pod to align with CPU limits.
+- Configuration updates: Master Data console image and tag can now be customized via the Rancher form, allowing for standard or tailored deployments.
+- Autoscaling improvements: Partner API now supports autoscaling configurations, including adjustable replica settings for better resource management.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Audit Manager develop.28 (events sent to Kafka in batches, about 1,000 a second per pod instead of 19; queue sent before a pod stops), Consent Manager develop.118 (2 workers per pod to match the 1 CPU limit), Master Data develop.145 (console image and tag in the Rancher form) ([`57c4159`](https://github.com/OpenG2P/commons/commit/57c4159f5651f016bdbbd62d9056cae145093af8))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Rancher form, Consent Manager group: Partner API Replicas, Autoscale Partner API? and Partner API Max Replicas ([`073a580`](https://github.com/OpenG2P/commons/commit/073a580f5117d2ded5dc6825f4b56dd9b1239aae))
+- [G2P-6021](https://openg2p.atlassian.net/browse/G2P-6021) Rancher form: Master Data Console Image and Tag (Master Data group), to run a customised Master Data console; empty keeps the standard console ([`40d45d4`](https://github.com/OpenG2P/commons/commit/40d45d4dc73c5a01dc4e0b2681fc4d1ec926f153))
+
 <a id="v-0-0-0-develop-419"></a>
 
 ## commons — develop 0.0.0-develop.419 (2026-12-10 <span class="time">08:29 UTC</span>)
@@ -1069,19 +1090,6 @@ _commit `5c15f6d` · changes since 0.0.0-develop.336_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: partner-management develop.37 (use-case policy asks only for the use case), master-data develop.120 (Start new version, Dataset settings) ([`5c15f6d`](https://github.com/OpenG2P/commons/commit/5c15f6dbc244a9f7c51ef706abfcda46be3fe987))
-
-<a id="v-0-0-0-develop-336"></a>
-
-## commons — develop 0.0.0-develop.336 (2026-11-10)
-
-_commit `5780355` · changes since 0.0.0-develop.335_
-<!-- build:0.0.0-develop.336 revision:5780355e3a1727b370473189ff96e6604a42fcc5 ts:1794276588 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.336](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.336.tgz) · [openg2p-commons-services 0.0.0-develop.336](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.336.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: the Composite is onboarded only in departments' Partner Management, not at the Exchange (nothing there checks its key) ([`5780355`](https://github.com/OpenG2P/commons/commit/5780355e3a1727b370473189ff96e6604a42fcc5))
 
 ---
 
