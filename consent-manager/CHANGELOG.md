@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.118`](#v-0-0-0-develop-118) | 2026-12-11 <span class="time">09:25</span> | develop |  |
 | [`0.0.0-develop.117`](#v-0-0-0-develop-117) | 2026-12-10 <span class="time">08:13</span> | develop |  |
 | [`0.0.0-develop.115`](#v-0-0-0-develop-115) | 2026-12-10 <span class="time">06:37</span> | develop |  |
 | [`0.0.0-develop.104`](#v-0-0-0-develop-104) | 2026-12-09 | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.87`](#v-0-0-0-develop-87) | 2026-10-31 | develop |  |
 | [`0.0.0-develop.86`](#v-0-0-0-develop-86) | 2026-10-28 | develop |  |
 | [`0.0.0-develop.83`](#v-0-0-0-develop-83) | 2026-10-21 | develop |  |
-| [`0.0.0-develop.82`](#v-0-0-0-develop-82) | 2026-10-21 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-09-04 | release |  |
 | [`1.0.3-rc.63`](#v-1-0-3-rc-63) | 2026-09-04 | release candidate |  |
 | [`1.0.2`](#v-1-0-2) | 2026-09-01 | release |  |
@@ -333,6 +333,19 @@ _No new commits since 0.0.0-develop.57._
 
 # Develop builds
 
+<a id="v-0-0-0-develop-118"></a>
+
+## consent-manager — develop 0.0.0-develop.118 (2026-12-11 <span class="time">09:25 UTC</span>)
+
+_commit `3f45706` · changes since 0.0.0-develop.117_
+<!-- build:0.0.0-develop.118 revision:3f457063448a964f636c8fa626c164817e6838b5 ts:1796975523 -->
+
+**Chart:** [openg2p-consent-manager 0.0.0-develop.118](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.118.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Consent Manager chart: 2 gunicorn workers per pod (consentManagerApi.workers, was the image's 4) to match the 1 CPU limit; partner API pods set on their own (partnerApi.replicaCount, partnerApi.autoscaling) and in the Rancher form's Scaling group, staff API fields relabelled ([`3f45706`](https://github.com/OpenG2P/consent-manager/commit/3f457063448a964f636c8fa626c164817e6838b5))
+
 <a id="v-0-0-0-develop-117"></a>
 
 ## consent-manager — develop 0.0.0-develop.117 (2026-12-10 <span class="time">08:13 UTC</span>)
@@ -617,19 +630,6 @@ _commit `b4fe457` · changes since 0.0.0-develop.82_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM: one PM policy per use case (?use_case=, use_case_not_granted); full policy reference (policy_id + kind:key) recorded on decisions, consents and grants; Decisions page shows it and links to PM ([`b4fe457`](https://github.com/OpenG2P/consent-manager/commit/b4fe45703aa7d488f6595928344a96b1ed984212))
-
-<a id="v-0-0-0-develop-82"></a>
-
-## consent-manager — develop 0.0.0-develop.82 (2026-10-21)
-
-_commit `93c4c54` · changes since 0.0.0-develop.81_
-<!-- build:0.0.0-develop.82 revision:93c4c54ad8266b3745395da2affa5ef36c807929 ts:1792488485 -->
-
-**Chart:** [openg2p-consent-manager 0.0.0-develop.82](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.82.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM is consent only: partner policies read from Partner Management (cached client, policy_unavailable); use-case mode on validate (use_case, purpose, use_case_not_granted); Exchange consents made by use case; bindings, policies and AWE removed; records keep audience + policy_version; partner-portal /bindings → /access; chart, sanity and UIs updated ([`93c4c54`](https://github.com/OpenG2P/consent-manager/commit/93c4c54ad8266b3745395da2affa5ef36c807929))
 
 ---
 
