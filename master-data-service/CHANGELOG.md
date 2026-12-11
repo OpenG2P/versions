@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.145`](#v-0-0-0-develop-145) | 2026-12-11 <span class="time">09:26</span> | develop |  |
 | [`0.0.0-develop.144`](#v-0-0-0-develop-144) | 2026-12-10 <span class="time">08:16</span> | develop |  |
 | [`0.0.0-develop.142`](#v-0-0-0-develop-142) | 2026-12-10 <span class="time">07:15</span> | develop |  |
 | [`0.0.0-develop.140`](#v-0-0-0-develop-140) | 2026-12-10 <span class="time">04:53</span> | develop |  |
@@ -29,7 +30,6 @@ _Published automatically._
 | [`0.0.0-develop.118`](#v-0-0-0-develop-118) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.117`](#v-0-0-0-develop-117) | 2026-10-19 | develop |  |
 | [`0.0.0-develop.116`](#v-0-0-0-develop-116) | 2026-10-19 | develop |  |
-| [`0.0.0-develop.115`](#v-0-0-0-develop-115) | 2026-10-16 | develop |  |
 | [`1.1.4-rc.106`](#v-1-1-4-rc-106) | 2026-10-15 | release candidate |  |
 | [`1.1.4-rc.104`](#v-1-1-4-rc-104) | 2026-10-05 | release candidate |  |
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
@@ -660,6 +660,19 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-145"></a>
+
+## master-data-service — develop 0.0.0-develop.145 (2026-12-11 <span class="time">09:26 UTC</span>)
+
+_commit `e719573` · changes since 0.0.0-develop.144_
+<!-- build:0.0.0-develop.145 revision:e719573f56f3bf9f7ca3322e8de523ea0fcb4f41 ts:1796973715 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.145](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.145.tgz)
+
+### Changes
+
+- [G2P-6021](https://openg2p.atlassian.net/browse/G2P-6021) Rancher form: Master Data Console Image and Tag (General group), to run a customised console built from a catalogue-customisations repository; no defaults, so the chart's pinned image applies when left untouched ([`e719573`](https://github.com/OpenG2P/master-data-service/commit/e719573f56f3bf9f7ca3322e8de523ea0fcb4f41))
+
 <a id="v-0-0-0-develop-144"></a>
 
 ## master-data-service — develop 0.0.0-develop.144 (2026-12-10 <span class="time">08:16 UTC</span>)
@@ -926,28 +939,6 @@ _commit `ccf31bb` · changes since 0.0.0-develop.115_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) MDS loader test: ETH pack counts (69 datasets, 477 entries) for CROP_CATEGORY, the MoA crop list and the new agriculture lists ([`ccf31bb`](https://github.com/OpenG2P/master-data-service/commit/ccf31bbf830648c00e4a241f758d848ab8c92831))
-
-<a id="v-0-0-0-develop-115"></a>
-
-## master-data-service — develop 0.0.0-develop.115 (2026-10-16)
-
-_commit `a5e8945` · changes since 0.0.0-develop.112_
-<!-- build:0.0.0-develop.115 revision:a5e8945eb7c9e87fb48c32e20a357580132add92 ts:1792115277 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.115](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.115.tgz)
-
-### Summary
-
-- **Major:** Code immutability enforced for published entries in MDS, with read-only access in the Admin UI and fixes for legacy attributes and multi-select functionality.
-- OpenAPI documentation created, including a new JSON file and a script for generation, enhancing API usability.
-- Significant updates across the API, UI, and testing areas, with a total of 17,423 lines added and various improvements to existing functionality.
-- Docker configuration updated, ensuring compatibility with the latest changes in the codebase.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) MDS: codes fixed once published (G2P-CAT-CODE-IMMUTABLE) — draft edits, legacy /attributes, submit, publish (database) and the country-pack loader (fails clearly on a recode); Admin UI code read-only for published entries; list-of-reference attribute tests and multi-select fixes; OpenAPI regenerated ([`a5e8945`](https://github.com/OpenG2P/master-data-service/commit/a5e8945eb7c9e87fb48c32e20a357580132add92))
-- OpenAPI doc written for APIs. ([`f66c83f`](https://github.com/OpenG2P/master-data-service/commit/f66c83fb8b6d8e7738b88443423f0f5ae3167b10))
-- master-data-api/src/openg2p_gen2_master_data/controllers/g2p_attribute_controller.py ([`ceae4a5`](https://github.com/OpenG2P/master-data-service/commit/ceae4a5ff2d2fa6704b183a4c6d2dcd46dbe1ae4))
 
 ---
 
