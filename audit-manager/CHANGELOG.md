@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/audit-manager](https://github.com/OpenG2P/audit-manager) · **Container images:** [Container Registry](https://hub.docker.com/r/openg2p/openg2p-audit-manager)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-12-11 <span class="time">09:24</span> | develop |  |
 | [`0.0.0-develop.26`](#v-0-0-0-develop-26) | 2026-12-01 | develop |  |
 | [`1.2.0`](#v-1-2-0) | 2026-09-01 | release |  |
 | [`1.2.0-rc.26`](#v-1-2-0-rc-26) | 2026-09-01 | release candidate |  |
@@ -131,6 +132,26 @@ _commit `36dbf77` · changes since 0.0.0-develop.25_
 _No new commits since 0.0.0-develop.25._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-28"></a>
+
+## audit-manager — develop 0.0.0-develop.28 (2026-12-11 <span class="time">09:24 UTC</span>)
+
+_commit `613e2be` · changes since 0.0.0-develop.26_
+<!-- build:0.0.0-develop.28 revision:613e2be95418f2de97aa5ec4efe1ee5eb735587b ts:1796980932 -->
+
+**Chart:** [openg2p-audit-manager 0.0.0-develop.28](https://openg2p.github.io/openg2p-helm/openg2p-audit-manager-0.0.0-develop.28.tgz)
+
+### Summary
+
+- Performance improvements: Audit Manager now sends events to Kafka in batches, increasing throughput from approximately 19 to 1,000 events per second per pod, and includes mechanisms for resending failed writes and logging dropped events.
+- Reliability enhancements: The consumer now handles failed writes more robustly by retrying instead of skipping, and ensures proper commit behavior during rebalances and shutdowns, including a 60-second grace period.
+- Subscription management: The consumer subscribes to topics before starting, ensuring that partitions are created for events dated in a month with no existing partitions, preventing delays in processing.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Audit Manager consumer: subscribe before start (a new topic got no partitions until the next metadata refresh); an event dated in a month with no partition gets that partition created, and a row Postgres still refuses is dropped and logged instead of holding up its Kafka partition ([`613e2be`](https://github.com/OpenG2P/audit-manager/commit/613e2be95418f2de97aa5ec4efe1ee5eb735587b))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Audit Manager: send events to Kafka in batches (about 19 → 1,000 events/s per pod at 1 CPU), resend failed ones and log what is dropped; on stop, answer 503, send the queue, then close; consumer reads a failed write again instead of skipping it, writes and commits on rebalance and stop, and survives commit errors; chart grace period 60 s with a 5 s preStop ([`9fa006b`](https://github.com/OpenG2P/audit-manager/commit/9fa006bab7bb34acd944559ea91bc87e7f3300ca))
 
 <a id="v-0-0-0-develop-26"></a>
 
