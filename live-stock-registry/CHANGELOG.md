@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.24`](#v-0-0-0-develop-24) | 2026-12-13 <span class="time">12:47</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:46</span> | release |  |
 | [`0.0.0-develop.23`](#v-0-0-0-develop-23) | 2026-12-13 <span class="time">10:36</span> | develop |  |
 | [`0.0.0-develop.22`](#v-0-0-0-develop-22) | 2026-12-11 <span class="time">07:34</span> | develop |  |
@@ -80,6 +81,19 @@ First release: the livestock-department registry of animals and their events (va
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample animals read from the pack's samples/animals.json (shared with the Farmer Registry's sample herds) instead of being derived in the loader; animal codes test runs in checks ([`5747ca8`](https://github.com/OpenG2P/live-stock-registry/commit/5747ca802fd268e231e9e8b4c8f94c01f6e62853))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-24"></a>
+
+## live-stock-registry — develop 0.0.0-develop.24 (2026-12-13 <span class="time">12:47 UTC</span>)
+
+_commit `f99a9a4` · changes since 0.0.0-develop.23_
+<!-- build:0.0.0-develop.24 revision:f99a9a4d4b015b2fcb6e11f77cfabe4f8244d35b ts:1797165736 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.24](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.24.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.1 (was 1.3.0, images, chart and UI source); extension version 1.0.1, for the Agri Stack 1.0.0 release ([`f99a9a4`](https://github.com/OpenG2P/live-stock-registry/commit/f99a9a4d4b015b2fcb6e11f77cfabe4f8244d35b))
 
 <a id="v-0-0-0-develop-23"></a>
 
