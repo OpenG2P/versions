@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.74`](#v-0-0-0-develop-74) | 2026-12-13 <span class="time">12:45</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:44</span> | release |  |
 | [`0.0.0-develop.73`](#v-0-0-0-develop-73) | 2026-12-13 <span class="time">10:35</span> | develop |  |
 | [`0.0.0-develop.72`](#v-0-0-0-develop-72) | 2026-12-11 <span class="time">07:33</span> | develop |  |
@@ -26,7 +27,6 @@ _Published automatically._
 | [`0.0.0-develop.52`](#v-0-0-0-develop-52) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.51`](#v-0-0-0-develop-51) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.50`](#v-0-0-0-develop-50) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.49`](#v-0-0-0-develop-49) | 2026-11-24 | develop |  |
 
 # Releases
 
@@ -82,6 +82,19 @@ First release: the crops-department registry of crops sown, an activity register
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.856 ([`dcaa791`](https://github.com/OpenG2P/crop-sown-registry/commit/dcaa7915cf5526372a8bfc9673643fb8eaf38cca))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-74"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.74 (2026-12-13 <span class="time">12:45 UTC</span>)
+
+_commit `358d5be` · changes since 0.0.0-develop.73_
+<!-- build:0.0.0-develop.74 revision:358d5be28b12f85ff359c9b30fd7a6fdd3c5793d ts:1797165689 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.74](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.74.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.1 (was 1.3.0, images, chart and UI source); extension version 1.0.1, for the Agri Stack 1.0.0 release ([`358d5be`](https://github.com/OpenG2P/crop-sown-registry/commit/358d5be28b12f85ff359c9b30fd7a6fdd3c5793d))
 
 <a id="v-0-0-0-develop-73"></a>
 
@@ -362,19 +375,6 @@ _commit `7a32bc1` · changes since 0.0.0-develop.49_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.849: approval policies and demo staff users only with Load Sample Data; templates always uploaded (loadTemplates removed); Master Data token kept in threads ([`7a32bc1`](https://github.com/OpenG2P/crop-sown-registry/commit/7a32bc19612bb403e90b3ac791ac5366c24b9650))
-
-<a id="v-0-0-0-develop-49"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.49 (2026-11-24)
-
-_commit `cc96f2d` · changes since 0.0.0-develop.48_
-<!-- build:0.0.0-develop.49 revision:cc96f2d870435de784309c12ba02b7a483e7aee2 ts:1795495381 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.49](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.49.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample clusters only when Master Data holds their woredas (ETH): no fallback; db-seed stops with the reason ([`cc96f2d`](https://github.com/OpenG2P/crop-sown-registry/commit/cc96f2d870435de784309c12ba02b7a483e7aee2))
 
 ---
 
