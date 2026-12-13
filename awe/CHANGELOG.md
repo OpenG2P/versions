@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0`](#v-1-3-0) | 2026-12-13 <span class="time">02:18</span> | release |  |
 | [`0.0.0-develop.109`](#v-0-0-0-develop-109) | 2026-12-13 <span class="time">02:09</span> | develop |  |
 | [`0.0.0-develop.108`](#v-0-0-0-develop-108) | 2026-12-13 <span class="time">00:49</span> | develop |  |
 | [`0.0.0-develop.107`](#v-0-0-0-develop-107) | 2026-12-10 <span class="time">10:19</span> | develop |  |
@@ -35,6 +36,54 @@ _Published automatically._
 | [`1.1.0`](#v-1-1-0) | 2026-07-17 | release |  |
 
 # Releases
+
+<a id="v-1-3-0"></a>
+
+## awe 1.3.0 — 2026-12-13 <span class="time">02:18 UTC</span>
+
+<!-- build:1.3.0 revision:934912dbd7dae04ce5e91851973b1483228d73f5 ts:1797127630 -->
+
+_commit `934912d` · changes since release 1.2.3_
+
+**Same artifact as [`0.0.0-develop.109`](#v-0-0-0-develop-109)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-awe 1.3.0](https://openg2p.github.io/openg2p-helm/openg2p-awe-1.3.0.tgz)
+
+### Release notes
+
+AWE 1.3.0 (Agri Stack 1.0.0)
+
+Tasks list and stats take several policy keys (one AWE serves several registries) and a task_id filter; open-task queries filtered by status; Gunicorn as the server, connection pooling and query caching; search_path and pg_trgm index fixes; IAM registration as a regular resource when needed. Pinned: notification connector 1.0.0, Keycloak Init 1.3.0.
+
+### Summary
+
+- **Major:** Switched application server from Uvicorn to Gunicorn, updating related environment variables for improved performance.
+- Database enhancements: Refactored schema setup for simplified search_path, restored pg_trgm GIN index on approval_task search_text, and optimized connection pooling and query performance with caching.
+- Task management improvements: Updated task retrieval queries to include a status filter for open tasks and modified tasks list to support multiple policy_keys.
+- Notification and Helm updates: Pinned notification connector and Keycloak Init versions for Agri Stack release, and adjusted Helm configuration for IAM registration hooks.
+- Search functionality improvement: Enhanced search by trimming whitespace in search text.
+- Miscellaneous optimizations: Reduced Staff Portal tile icon size to meet chart limits and increased UVICORN workers for better concurrency.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin the notification connector 1.0.0 and Keycloak Init 1.3.0 (were develop), for the Agri Stack 1.0.0 release ([`934912d`](https://github.com/OpenG2P/awe/commit/934912dbd7dae04ce5e91851973b1483228d73f5))
+- chore: auto-generate OpenAPI spec [skip ci] ([`5df39a6`](https://github.com/OpenG2P/awe/commit/5df39a672175224e809b6ae4cc34b08aaa68125d))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Tasks list and stats take policy_key more than once (one AWE serves several registries; a registry passes its own policies to see only its own tasks), and the tasks list takes task_id to check a task is one of the caller's policies ([`67cae0a`](https://github.com/OpenG2P/awe/commit/67cae0a141def72321f6c6b56f7edf5eac900fd5))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 (was 1.2.0) ([`36aeef5`](https://github.com/OpenG2P/awe/commit/36aeef5cb482859aada90dd7d6a682da2e1acc19))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal tile icon 5 KB instead of 64 KB (the same image), keeping Commons Services under Rancher's 1 MiB chart limit ([`cf5689e`](https://github.com/OpenG2P/awe/commit/cf5689e2b8e474a0d07e66b262d5864b30034f2d))
+- chore: auto-generate OpenAPI spec [skip ci] ([`1bc907a`](https://github.com/OpenG2P/awe/commit/1bc907a8dece8762cc12925bd7bec0bc9f9624bd))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: iamRegister.runAsHook (default true); false renders the IAM registration Job and payload ConfigMap as regular resources, for umbrella charts where hooks are chained or skipped ([`717065c`](https://github.com/OpenG2P/awe/commit/717065c805858329a4216eb6ed34addcf249f045))
+- [G2P-5720](https://openg2p.atlassian.net/browse/G2P-5720) Update task retrieval queries to include status filter for open tasks ([`4f69b79`](https://github.com/OpenG2P/awe/commit/4f69b7943aae91d34556ebc2a9b487ed64a92e48))
+- Improve search functionality by trimming whitespace in search text ([`a5ae79c`](https://github.com/OpenG2P/awe/commit/a5ae79c9347634b4c226e2743db7d92c9cf234f3))
+- [G2P-5646](https://openg2p.atlassian.net/browse/G2P-5646) Switch from Uvicorn to Gunicorn as the application server and update related environment variables ([`4923e14`](https://github.com/OpenG2P/awe/commit/4923e1462c4900051ae6da16fcb4737791af9ad8))
+- chore: auto-generate OpenAPI spec [skip ci] ([`19e556c`](https://github.com/OpenG2P/awe/commit/19e556c70075c1d4338ac637bc24936f14f1826e))
+- Increase UVICORN workers to improve concurrency and adjust database connection pool settings for optimized performance ([`072e943`](https://github.com/OpenG2P/awe/commit/072e94325f467231b42b21b3b99e54d62f882f86))
+- Refactor database schema setup: simplify search_path and enhance public schema privileges ([`b70bf5f`](https://github.com/OpenG2P/awe/commit/b70bf5feb853efa4968259a505dac9da4b56fa91))
+- Restore pg_trgm GIN index on approval_task search_text. ([`96fa26f`](https://github.com/OpenG2P/awe/commit/96fa26fa37be77a425c70751c124fe2f0892d0c6))
+- Fix AWE startup when the Postgres role has an empty search_path. ([`b8ca14d`](https://github.com/OpenG2P/awe/commit/b8ca14d80092971c98b48a47c30b26c6f935a2d5))
+- Enhance database connection pooling and optimize query performance with caching ([`155463b`](https://github.com/OpenG2P/awe/commit/155463b2e0b7bdfe4eb0fe5a555efafc835071f2))
+- updated fastapi-common to 1.2.0 ([`5f393eb`](https://github.com/OpenG2P/awe/commit/5f393eb0e64c3ae444ce4c0a5de42f32277f698f))
 
 <a id="v-1-2-4"></a>
 
