@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-13 <span class="time">02:08</span> | develop |  |
 | [`0.0.0-develop.62`](#v-0-0-0-develop-62) | 2026-12-10 <span class="time">08:15</span> | develop |  |
 | [`0.0.0-develop.60`](#v-0-0-0-develop-60) | 2026-12-10 <span class="time">06:37</span> | develop |  |
 | [`0.0.0-develop.47`](#v-0-0-0-develop-47) | 2026-12-09 | develop |  |
@@ -25,7 +26,6 @@ _Published automatically._
 | [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.30`](#v-0-0-0-develop-30) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.29`](#v-0-0-0-develop-29) | 2026-10-05 | develop |  |
-| [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-10-05 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-11-18 | release |  |
 | [`1.0.3-rc.33`](#v-1-0-3-rc-33) | 2026-09-04 | release candidate |  |
 | [`1.0.3-rc.30`](#v-1-0-3-rc-30) | 2026-09-04 | release candidate |  |
@@ -286,6 +286,19 @@ _commit `bb96ff2` · changes since 0.0.0-develop.24_
 _No new commits since 0.0.0-develop.24._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-63"></a>
+
+## partner-management — develop 0.0.0-develop.63 (2026-12-13 <span class="time">02:08 UTC</span>)
+
+_commit `59ed026` · changes since 0.0.0-develop.62_
+<!-- build:0.0.0-develop.63 revision:59ed0264b6eb71c654c79d054b23e8ac01a9b3a3 ts:1797127536 -->
+
+**Chart:** [partner-management 0.0.0-develop.63](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.63.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin FastAPI Common 1.4.0 and Keycloak Init 1.3.0 (were develop); version 1.1.0, for the Agri Stack 1.0.0 release ([`59ed026`](https://github.com/OpenG2P/partner-management/commit/59ed0264b6eb71c654c79d054b23e8ac01a9b3a3))
 
 <a id="v-0-0-0-develop-62"></a>
 
@@ -560,19 +573,6 @@ _commit `d298af2` · changes since 0.0.0-develop.28_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: iamRegister.runAsHook (default true); false renders the IAM registration Job and payload ConfigMap as regular resources, for umbrella charts where hooks are chained or skipped ([`d298af2`](https://github.com/OpenG2P/partner-management/commit/d298af262e47c4b31a6b5cbc2cff7819f78c3c9a))
-
-<a id="v-0-0-0-develop-28"></a>
-
-## partner-management — develop 0.0.0-develop.28 (2026-10-05)
-
-_commit `7104730` · changes since 0.0.0-develop.27_
-<!-- build:0.0.0-develop.28 revision:71047300897587d87044fdac5ca812a73b8869f8 ts:1791171044 -->
-
-**Chart:** [partner-management 0.0.0-develop.28](https://openg2p.github.io/openg2p-helm/partner-management-0.0.0-develop.28.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin sqlalchemy[asyncio] &gt;=2.0,&lt;2.1: SQLAlchemy 2.1 no longer installs greenlet, so the staff and partner APIs crashed on start-up ([`7104730`](https://github.com/OpenG2P/partner-management/commit/71047300897587d87044fdac5ca812a73b8869f8))
 
 ---
 
