@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.32`](#v-0-0-0-develop-32) | 2026-12-13 <span class="time">10:37</span> | develop |  |
 | [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-12-11 <span class="time">07:34</span> | develop |  |
 | [`0.0.0-develop.29`](#v-0-0-0-develop-29) | 2026-12-10 <span class="time">08:36</span> | develop |  |
 | [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-12-10 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.9`](#v-0-0-0-develop-9) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.8`](#v-0-0-0-develop-8) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.7`](#v-0-0-0-develop-7) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.6`](#v-0-0-0-develop-6) | 2026-11-24 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-32"></a>
+
+## agents-registry — develop 0.0.0-develop.32 (2026-12-13 <span class="time">10:37 UTC</span>)
+
+_commit `a029223` · changes since 0.0.0-develop.31_
+<!-- build:0.0.0-develop.32 revision:a029223cd576d58841f1484bd026f9dea2ce1d15 ts:1797157998 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.32](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.32.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.0 (was 1.3.0-rc.917, images, chart and UI source) and OpenG2P Data 1.0.0 (was develop), for the Agri Stack 1.0.0 release ([`a029223`](https://github.com/OpenG2P/agents-registry/commit/a029223cd576d58841f1484bd026f9dea2ce1d15))
 
 <a id="v-0-0-0-develop-31"></a>
 
@@ -308,19 +321,6 @@ _commit `6028077` · changes since 0.0.0-develop.6_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample agents only for the country Master Data holds: no fallback without Master Data or for unknown areas; db-seed stops with the reason ([`6028077`](https://github.com/OpenG2P/agents-registry/commit/6028077f06851eb8079460802152f7a61f792055))
-
-<a id="v-0-0-0-develop-6"></a>
-
-## agents-registry — develop 0.0.0-develop.6 (2026-11-24)
-
-_commit `edc1881` · changes since 0.0.0-develop.5_
-<!-- build:0.0.0-develop.6 revision:edc1881f78a8eefab9e7e75795b928cd4f5af699 ts:1795482506 -->
-
-**Chart:** [openg2p-agents-registry 0.0.0-develop.6](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.6.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.847: API hostnames &lt;release&gt;-&lt;api&gt;-api, audit source per release ([`edc1881`](https://github.com/OpenG2P/agents-registry/commit/edc1881f78a8eefab9e7e75795b928cd4f5af699))
 
 ---
 
