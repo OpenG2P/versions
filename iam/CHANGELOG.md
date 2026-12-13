@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.5.0`](#v-1-5-0) | 2026-12-13 <span class="time">01:47</span> | release |  |
 | [`0.0.0-develop.181`](#v-0-0-0-develop-181) | 2026-12-13 <span class="time">01:44</span> | develop |  |
 | [`0.0.0-develop.180`](#v-0-0-0-develop-180) | 2026-12-10 <span class="time">10:33</span> | develop |  |
 | [`0.0.0-develop.179`](#v-0-0-0-develop-179) | 2026-12-10 <span class="time">08:07</span> | develop |  |
@@ -45,6 +46,84 @@ _Published automatically._
 | [`0.0.0-develop.97`](#v-0-0-0-develop-97) | 2026-08-28 | develop |  |
 
 # Releases
+
+<a id="v-1-5-0"></a>
+
+## iam 1.5.0 — 2026-12-13 <span class="time">01:47 UTC</span>
+
+<!-- build:1.5.0 revision:e2b8d0ca91367f6a6f852a16391fd744de2f1f4e ts:1797125921 -->
+
+_commit `e2b8d0c` · changes since release 1.4.3_
+
+**Same artifact as [`0.0.0-develop.181`](#v-0-0-0-develop-181)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-iam-service 1.5.0](https://openg2p.github.io/openg2p-helm/openg2p-iam-service-1.5.0.tgz)
+
+### Release notes
+
+IAM 1.5.0 (Agri Stack 1.0.0)
+
+Registry applications in data policies and the middleware; login provider keyed by application type; IAM services create and seed their tables one at a time at start-up (advisory lock in iam-core); iam-core validates partner JWTs with FastAPI Common's helpers (its partner_auth module removed); OIDC client secret no longer in the provider payload; MinIO tile removed from the Staff Portal. Pinned: FastAPI Common 1.4.0, Keycloak Init 1.3.0. iam-core 1.5.0 is released with this tag.
+
+### Summary
+
+- **Major:** IAM services now create and seed their tables sequentially at startup using a Postgres advisory lock, preventing duplicate key errors and ensuring complete database initialization. 
+- Security enhancements: updated session cookie handling to slide max age on refresh, removed Max-Age and Expires from CSRF cookies, and verified signed userinfo responses to match ID tokens.
+- Refactor and feature updates: login provider key changed from user_type to application_type; added support for registry applications in data policies; implemented soft delete functionality for applications, roles, and permissions; and enhanced application management with agent support and improved UX.
+- CI/CD improvements: switched CI to GitLab, pinned dependencies for compatibility, and built the iam-celery image with proper tagging.
+- Staff Portal updates: removed MinIO tile, adjusted built-in application tiles based on installation status, and restricted application and permission management in the staff UI.
+- Dependency management: pinned FastAPI Common and Keycloak Init versions for stability; removed openg2p-fastapi-common dependency; and updated SQLAlchemy version constraints to ensure compatibility with greenlet.
+- Testing improvements: added identity, auth, and user access tests; updated tests for renamed components; and fixed unit tests for better reliability.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin FastAPI Common 1.4.0 and Keycloak Init 1.3.0 (were develop) for the Agri Stack 1.0.0 release ([`e2b8d0c`](https://github.com/OpenG2P/iam/commit/e2b8d0ca91367f6a6f852a16391fd744de2f1f4e))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff realm admin (the super admin) gets IAM_ADMIN, so the Staff Portal's IAM tile opens for it, as every other service grants admin its role ([`6414c29`](https://github.com/OpenG2P/iam/commit/6414c2992b3f83c54d353e1a25a3ec7eb4430338))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 (was 1.2.0): iam-provision, defined in both the staff and agent realms, gets one Secret and one Job volume instead of failing the install ([`2e3d7d3`](https://github.com/OpenG2P/iam/commit/2e3d7d3a3bf3b28184f880ab2f9023ce75b78c79))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CI builds the iam-celery image (the chart's Celery worker and beat had no published image) and sets its tag in the chart on each build ([`3bb50e5`](https://github.com/OpenG2P/iam/commit/3bb50e55382367b2c025d6c991f9559c149f7cc7))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Dockerfiles build with openg2p-fastapi-common develop by default (was 1.3), as CI does ([`4b6338f`](https://github.com/OpenG2P/iam/commit/4b6338f656ec4633f23b6254431969564304389b))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) IAM services create and seed their tables one at a time at start-up (a Postgres advisory lock in iam-core shared by the staff, agent and bene APIs; replicas, workers and services starting together no longer fail with "duplicate key ... pg_type_typname_nsp_index" and leave the database half created); the staff API no longer prints the database URL with its password; chart renders again: the agent realm's redirect URIs read the agent API and IAM agent UI hostnames from new globals (agentPortalApiHostname, iamAgentUiHostname), as the keycloak-init subchart sees only globals; tests updated for the 1.5 rename (iam_staff_api, applications.json, new controllers and the data policy middleware) and pytest.ini points at the renamed test folders ([`623c49c`](https://github.com/OpenG2P/iam/commit/623c49c5a6b78259d9fc6af043de042211e9d8be))
+- [G2P-6013](https://openg2p.atlassian.net/browse/G2P-6013) Refactor login provider key from user_type to application_type and update related data handling in DataLoader and UI components ([`6816083`](https://github.com/OpenG2P/iam/commit/68160833a984242533d8d39be8f916a6e94d554f))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal: built-in tiles of applications not installed (IAM_STAFF_DATA_APPLICATIONS_NOT_INSTALLED, e.g. openg2p-superset) not added and switched off where seeded, back on once installed; tests ([`ffa6641`](https://github.com/OpenG2P/iam/commit/ffa6641b7132987b9ff9bdd2066c566d2bd5e246))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal: MinIO tile removed (replaced by Garage, which has no web console) and switched off where an earlier version seeded it; tests ([`b2c6275`](https://github.com/OpenG2P/iam/commit/b2c6275938dde64de3f691cb1c637a6efb7592ce))
+- Update IAM registration job to support new API URLs ([`0a711d7`](https://github.com/OpenG2P/iam/commit/0a711d7f0efe811647acc63ccf72e22fcbcbd931))
+- Just to trigger a build ([`ab6a1f8`](https://github.com/OpenG2P/iam/commit/ab6a1f801880534ef1c706edea858bc24b02a9da))
+- Add registry application support to data policies and middleware ([`838942f`](https://github.com/OpenG2P/iam/commit/838942f4a983d135ab9720c5356250f28a2ba2d4))
+-  Enhance application management with registry support ([`291487c`](https://github.com/OpenG2P/iam/commit/291487c964116cc7b5ceb5f7f65df38156f0aba7))
+- Refactor IAM agent portal API configuration and improve import structure in agent UI ([`5c92b4e`](https://github.com/OpenG2P/iam/commit/5c92b4e37e5b1d178c581fe192bab9e1567edf31))
+-  Restrict application and permission management in staff UI; enhance agency management ([`d09ce8b`](https://github.com/OpenG2P/iam/commit/d09ce8b41b619367f468ae55020423e1507f46b5))
+- Enhance IAM user management with pagination and partner API improvements ([`f2ce7f5`](https://github.com/OpenG2P/iam/commit/f2ce7f53722c631c52475f7d4acfaf461f4a6663))
+- Implement soft delete functionality for applications, roles, permissions, and data policies; update user and agency role management logic ([`08fd369`](https://github.com/OpenG2P/iam/commit/08fd369440f5a72af1c886dd533f6636f3245eca))
+- Enhance application management with agent support, status labels, improved data policy UX, and toast notifications ([`8d294e8`](https://github.com/OpenG2P/iam/commit/8d294e814922ddc68946dba8e9f1460954986fc0))
+- Add identity, auth, and user access tests with agency and admin management UI ([`e7cf65d`](https://github.com/OpenG2P/iam/commit/e7cf65d834ab6f709e6d7a5d6593cc9a7cbc3dd6))
+- [G2P-5963](https://openg2p.atlassian.net/browse/G2P-5963) IAM user provisioning through Celery, with agency API and renamed access tables ([`0e06a0e`](https://github.com/OpenG2P/iam/commit/0e06a0e4e0ae4fd2f85f5c9b4ff2adbcdab53a2f))
+- update FASTAPI_COMMON_REF to version 1.3 in portal API Dockerfiles ([`74030da`](https://github.com/OpenG2P/iam/commit/74030da55fee6fb715f5dbe566fb6d2f5eb9ce59))
+- [G2P-5956](https://openg2p.atlassian.net/browse/G2P-5956) refactor(auth): remove partner_auth module and update imports for JWT validation ([`1ce19e2`](https://github.com/OpenG2P/iam/commit/1ce19e2411f7f2a8ba4a56f08c0f1d8af9872c19))
+- fix(cookie_helper): update session cookie handling to slide max age on refresh ([`5696f75`](https://github.com/OpenG2P/iam/commit/5696f75347e2e884d4e50a197c711bf701ff7c15))
+- fix(values.yaml): update refresh token TTL to match Keycloak configuration and adjust cookie max age ([`4127cc5`](https://github.com/OpenG2P/iam/commit/4127cc56615103c992f6b24e411fc49a88ca35a5))
+- feat(auth): add OIDC client ID configuration and refactor token client ID retrieval ([`6ccc38f`](https://github.com/OpenG2P/iam/commit/6ccc38f74b1342a30d8aae9f7b0a474808fd904b))
+- fix(provider_repository): improve caching logic and handle None values in issuer cache ([`b3e4125`](https://github.com/OpenG2P/iam/commit/b3e4125e8dfadd08db2bf115dbe7323b0fe51d79))
+- [G2P-5948](https://openg2p.atlassian.net/browse/G2P-5948) Feat(auth): update OIDC client secret handling and remove client_secret from provider payload ([`4bba418`](https://github.com/OpenG2P/iam/commit/4bba418957734122a5bdfa0bedbd89cf2051df4a))
+- fix(values.yaml): update iamStaffUiApplicationUrl to use templated hostname ([`22a6801`](https://github.com/OpenG2P/iam/commit/22a680174771a2f316165ace43bb00e600c59b4a))
+- [G2P-5900](https://openg2p.atlassian.net/browse/G2P-5900) Fix(csrf): remove Max-Age and Expires from CSRF cookie to ensure persistence until logout ([`6f320a8`](https://github.com/OpenG2P/iam/commit/6f320a8f3fc6f8902ea3ef696c4f8b3b9986b85a))
+- fix(iam-core): decrypt eSignet encrypted userinfo JWT ([`3b1fb5a`](https://github.com/OpenG2P/iam/commit/3b1fb5a1c530c8fd0552b9474350dbe382609876))
+- [G2P-4929](https://openg2p.atlassian.net/browse/G2P-4929) Verify signed userinfo responses and require their subject to match the ID token ([`509f7ec`](https://github.com/OpenG2P/iam/commit/509f7ecd435839d8609736f25d40c5c9e8fc5b4c))
+- Add nameOverride for keycloak-init in values.yaml becuase it was conflicting with commons-services keycloak-init job. ([`3e6b362`](https://github.com/OpenG2P/iam/commit/3e6b362b0f971632518db54e10c0e8582e2d6c94))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) IAM APIs: pin sqlalchemy[asyncio] &gt;=2.0,&lt;2.1 so greenlet is installed (SQLAlchemy 2.1 no longer pulls it in, and the APIs crash on start) ([`125fbe9`](https://github.com/OpenG2P/iam/commit/125fbe94a708d764626c918e13a706d1d940d904))
+- Update FASTAPI_COMMON_REF to version 1.2 in Dockerfiles and workflow ([`3c5a49d`](https://github.com/OpenG2P/iam/commit/3c5a49d5d9fb3607d60674899745f385906daf1a))
+- Clean up staff portal SSO login flow documentation ([`a1e1156`](https://github.com/OpenG2P/iam/commit/a1e115645c0cccc27ef01f93a93f8212cc76abe6))
+- Update staff-portal-sso-login-flow.md ([`c63bb04`](https://github.com/OpenG2P/iam/commit/c63bb04fab000ef6a970df304471e858aa3ebba1))
+- Update keycloak-init redirect URI in values.yaml to use global application URL ([`fac8a03`](https://github.com/OpenG2P/iam/commit/fac8a03a5a69a4a90feb1e239e8ab9ddb45aae7a))
+- Remove openg2p-fastapi-common dependency from pyproject.toml ([`e65e4ac`](https://github.com/OpenG2P/iam/commit/e65e4ac4786482ed60dcc60568c9a64ba8ed845a))
+- [G2P-5647](https://openg2p.atlassian.net/browse/G2P-5647) Implement caching for JWKS and OIDC metadata ([`4c1888b`](https://github.com/OpenG2P/iam/commit/4c1888b5225dacca0f76c302c6ea2158aa157844))
+- Update fastapi-common version from 1.1 to develop ([`7a23b8c`](https://github.com/OpenG2P/iam/commit/7a23b8c7acb07b8b479bc49793f27d01e9bf42a1))
+- Fix unit tests ([`fd581c1`](https://github.com/OpenG2P/iam/commit/fd581c112bec4a8cd496ea0c99816413507eb1d3))
+- [G2P-5620](https://openg2p.atlassian.net/browse/G2P-5620) Refactor database session management to use get_async_session_maker across services ([`64b5920`](https://github.com/OpenG2P/iam/commit/64b59207abdced4ac19fcf48eadcaa3b81586d84))
+- [G2P-5605](https://openg2p.atlassian.net/browse/G2P-5605) Restore the role-permission caching work dropped by the merge ([`ef8d34b`](https://github.com/OpenG2P/iam/commit/ef8d34b9e26cdfe77832b552bcc1449499ecb3a4))
+- [G2P-5605](https://openg2p.atlassian.net/browse/G2P-5605) Align the performance-test branch with GitHub ([`7bfd957`](https://github.com/OpenG2P/iam/commit/7bfd95706afb7913699ac988818267c28a2bec1f))
+- [G2P-5335](https://openg2p.atlassian.net/browse/G2P-5335) Switch CI to GitLab (.gitlab-ci.yml); drop GitHub Actions build/publish ([`895fcc1`](https://github.com/OpenG2P/iam/commit/895fcc1c6086e9ebe81915f9481f8881b21b7599))
+- [G2P-5515](https://openg2p.atlassian.net/browse/G2P-5515) Add fastapi-cache dependency and implement caching for role permissions resolution ([`fe6d788`](https://github.com/OpenG2P/iam/commit/fe6d788cdb84ab07fdd510fb76a4b14ce7fdd6b0))
 
 <a id="v-1-4-4"></a>
 
