@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`2.4.1`](#v-2-4-1) | 2026-12-13 <span class="time">13:06</span> | release |  |
 | [`0.0.0-develop.424`](#v-0-0-0-develop-424) | 2026-12-13 <span class="time">12:55</span> | develop |  |
 | [`2.4.0`](#v-2-4-0) | 2026-12-13 <span class="time">11:53</span> | release |  |
 | [`0.0.0-develop.423`](#v-0-0-0-develop-423) | 2026-12-13 <span class="time">11:50</span> | develop |  |
@@ -52,6 +53,33 @@ _Published automatically._
 | [`2.1.0`](#v-2-1-0) | 2026-07-13 | release |  |
 
 # Releases
+
+<a id="v-2-4-1"></a>
+
+## commons 2.4.1 — 2026-12-13 <span class="time">13:06 UTC</span>
+
+<!-- build:2.4.1 revision:86b31a0a5376c1d2abddc79e7f07d2807298c69b ts:1797166418 -->
+
+_commit `86b31a0` · changes since release 2.4.0_
+
+**Same artifact as [`0.0.0-develop.424`](#v-0-0-0-develop-424)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Charts:** [openg2p-commons-base 2.4.1](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-2.4.1.tgz) · [openg2p-commons-services 2.4.1](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-2.4.1.tgz)
+
+### Release notes
+
+OpenG2P Commons 2.4.1 (Agri Stack 1.0.0)
+
+Pins Audit Manager 1.3.1 and Inji Certify and Inji Verify 1.0.1, whose Postgres Init is 1.2.0 (2.4.0's Audit Manager 1.3.0 and Inji Certify 1.0.0 ran the postgres-init develop image). Otherwise as 2.4.0.
+
+### Summary
+
+- Dependency updates: pinned Audit Manager to 1.3.1 and Inji Certify and Verify to 1.0.1 for Agri Stack 1.0.0 release, ensuring compatibility with Postgres Init.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Audit Manager 1.3.1 and Inji Certify and Inji Verify 1.0.1 (were 1.3.0 and 1.0.0, whose Postgres Init runs the postgres-init develop image), for the Agri Stack 1.0.0 release ([`86b31a0`](https://github.com/OpenG2P/commons/commit/86b31a0a5376c1d2abddc79e7f07d2807298c69b))
 
 <a id="v-2-4-0"></a>
 
