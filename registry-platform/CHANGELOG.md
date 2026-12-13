@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.1-rc.920`](#v-1-3-1-rc-920) | 2026-12-13 <span class="time">12:36</span> | release candidate |  |
 | [`1.3.0`](#v-1-3-0) | 2026-12-13 <span class="time">10:24</span> | release |  |
 | [`1.3.0-rc.919`](#v-1-3-0-rc-919) | 2026-12-13 <span class="time">10:21</span> | release candidate |  |
 | [`1.3.0-rc.917`](#v-1-3-0-rc-917) | 2026-12-11 <span class="time">04:53</span> | release candidate |  |
@@ -853,6 +854,60 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-1-rc-920"></a>
+
+## registry-platform 1.3.1-rc.920 — 2026-12-13 <span class="time">12:36 UTC</span>
+
+_commit `226a21f` · changes since 0.0.0-develop.881_
+<!-- build:1.3.1-rc.920 revision:226a21f45ad62e796be495b6e52238a6be456aa2 ts:1797165099 -->
+
+**Chart:** [openg2p-registry 1.3.1-rc.920](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.1-rc.920.tgz)
+
+### Summary
+
+- **Major:** Refactor storage configuration by renaming MinIO settings to S3 and updating related Helm installer questions; S3 host is now templated in service environment and CSP.
+- Security enhancement: Partner API data scope list is served without a signature, removing the Allow Unsigned Read switch; job execution is restricted to the upstream repository only.
+- API improvements: Enhanced agent authentication with AgentTokenMiddleware; new G2PChangeRequestCoreController added for core-data change requests; agent portal APIs for register and intake search functionalities introduced.
+- UI updates: Activity registers now trim stray spaces from record IDs, and the Add Record pop-up aligns date fields correctly; AWE inbox now restricts task visibility to the current registry's policy keys.
+- Dependency management: Pinned versions for FastAPI Common, iam-core, notification connector, and others for the Agri Stack 1.0.0 release; Dockerfiles and build-publish.yml updated to pin dependencies.
+- Testing adjustments: Removed e2e tier and its associated tests; smoke checks remain active; functional tests were not affected; DCI sync search functional tests updated to match partner API changes.
+- Miscellaneous: Object store defaults to the public Garage host; documentation updated with regenerated OpenAPI spec for the agent portal; various UI widget versions synchronized for npm dev publish.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin the Postgres Init image inside ID Generator to 1.2.0 (its chart 1.1.2 runs the postgres-init develop image); version 1.3.1, for the Agri Stack 1.0.0 release ([`226a21f`](https://github.com/OpenG2P/registry-platform/commit/226a21f45ad62e796be495b6e52238a6be456aa2))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin FastAPI Common 1.4.0, iam-core 1.5.0, notification connector 1.0.0, OpenG2P Data 1.0.0 (were branches) and the ID Generator 1.1.2, Keycloak Init 1.3.0, Registry Connector 1.1.0 charts (were develop); version 1.3.0, for the Agri Stack 1.0.0 release ([`24048ec`](https://github.com/OpenG2P/registry-platform/commit/24048ec227a1cf96f1c5c0580ccf317214a08f8c))
+- chore(ui-widgets): release v1.2.0, sync staff-ui ([`458aedc`](https://github.com/OpenG2P/registry-platform/commit/458aedcf6e99e21de6f551154b6ac6c156bbd0fc))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Object store defaults to the public Garage host (garage.&lt;baseDomain&gt;, 443, HTTPS): the staff, agent and partner screens open document links signed for this host, which a browser cannot reach as commons-garage:3900 ([G2P-5987](https://openg2p.atlassian.net/browse/G2P-5987)); S3 host now templated in the service env and CSP; Rancher questions follow ([`8858fe2`](https://github.com/OpenG2P/registry-platform/commit/8858fe2d446b6cdc9690e1d334a5d90c1769a9e7))
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.31 ([`1f9fefe`](https://github.com/OpenG2P/registry-platform/commit/1f9fefe085ddb77564cf77301899ecf777eee310))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner API: an activity register answers no record, not "The consent's subject is not the person searched", for a subject with no records in it (a farmer who sowed nothing); a subject whose records are another person's is still refused; tests ([`2424137`](https://github.com/OpenG2P/registry-platform/commit/242413728a76cdb42be20e059e9257cf5ee73568))
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.30 ([`4079408`](https://github.com/OpenG2P/registry-platform/commit/4079408fc777ef6f6fdfb488886fcfc170c58fb1))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) AWE inbox, task counts and a request's tasks only for this registry's own policy keys (an approver in both the Farmer and the Agents Registry saw agent intake forms in the Farmer Registry); claiming or deciding another registry's task, or opening its request, is refused as not found (new AWE-ERR-009) ([`6a3b94b`](https://github.com/OpenG2P/registry-platform/commit/6a3b94b9c38676c680381b97916e2f110a202519))
+- Restrict job execution to upstream repository only ([`1a35c04`](https://github.com/OpenG2P/registry-platform/commit/1a35c04f8c8a7507eefd288614a147de93a88c1d))
+- [G2P-6018](https://openg2p.atlassian.net/browse/G2P-6018) Docs: regenerate the agent portal OpenAPI spec so GitBook can resolve every route ([`babc1f9`](https://github.com/OpenG2P/registry-platform/commit/babc1f9345f27aa4b471bb5af9684cab9b9faa5b))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 (was develop.60) ([`a029d45`](https://github.com/OpenG2P/registry-platform/commit/a029d45affb10d53ad9197b57b125b5be5f08870))
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.29 ([`cb2af5c`](https://github.com/OpenG2P/registry-platform/commit/cb2af5c4408dd1e7bd7dad973ce30bec2eeb615e))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) [G2P-6002](https://openg2p.atlassian.net/browse/G2P-6002) Add Record pop-up: a date field's DD / MM / YYYY parts keep their own widths, so the Birth Date field lines up with the other fields again (since the custom date picker of [G2P-5968](https://openg2p.atlassian.net/browse/G2P-5968) replaced the browser's date input, the pop-up's 180px input width was applied to each of its three parts) ([`8585be1`](https://github.com/OpenG2P/registry-platform/commit/8585be1d68471d5b20d584689cdafe536df97682))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Activity registers: reference checks trim stray spaces from record IDs, codes and locations (and store them trimmed); the record form's button is Save, disabled until the required fields are filled, with the missing ones listed (also in the correction form); server messages shown with the form's field names ([`e313ba4`](https://github.com/OpenG2P/registry-platform/commit/e313ba43f07941653aaf14c0e0c0bcdd3a20efa9))
+- Refactor S3 configuration in environment files and Helm values for agent portal API ([`b265ecc`](https://github.com/OpenG2P/registry-platform/commit/b265ecc053912eb9c766f75fd2c217bcc231baf9))
+- Update IAM staff API image version and refactor database seeding scripts for application and role management ([`0d18d19`](https://github.com/OpenG2P/registry-platform/commit/0d18d196569825240796a37cdc1fa78bf3b5fb0f))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner API: the data scope list (GET /partner/data_scopes) is always served without a signature, for Partner Management's policy checklist; the Allow Unsigned Read of Data Scope Catalogue switch removed from the code, chart and Rancher form ([`fc658d2`](https://github.com/OpenG2P/registry-platform/commit/fc658d21c0fd94375f9cbfac314eed0cfbda759e))
+- Update Dockerfiles and build-publish.yml to pin dependencies to specific versions ([`604f1f7`](https://github.com/OpenG2P/registry-platform/commit/604f1f7a6dbcbe562a5fd08ff063fc9e1823f4f9))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sanity: e2e tier removed (its tests and harness, the PM and data seed Jobs, the Run Full E2E and AWE Settle Timeout questions and their values); the smoke checks stay on by default and the image runs tests/test_smoke.py only. Functional tests untouched ([`c9ad50f`](https://github.com/OpenG2P/registry-platform/commit/c9ad50fdbfb8d737590ddd053e72ff0479599834))
+- Refactor IAM registration job configuration to separate staff and agent API URLs ([`5e78302`](https://github.com/OpenG2P/registry-platform/commit/5e78302af138050441d0a704960fdb2d893639ab))
+- Enhance API configuration and add AgentTokenMiddleware for agent authentication ([`713b7a3`](https://github.com/OpenG2P/registry-platform/commit/713b7a3ba8184b0fb627bf4c10ac1d75f722375d))
+- Add G2PChangeRequestCoreController for core-data change requests ([`911dd52`](https://github.com/OpenG2P/registry-platform/commit/911dd529652f83652934446465f9633f7226f6b1))
+- [G2P-6009](https://openg2p.atlassian.net/browse/G2P-6009) Agent portal APIs for register and intake search, open, and edit ([`96cc4c6`](https://github.com/OpenG2P/registry-platform/commit/96cc4c6bb6e1a928d6df4e31fc109d1e807fe5c8))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Activity registers: ODK Central pull on by default (it reads only activated form mappings, so it is idle without one); "Pull submissions from ODK Central" removed from the form ([`908c8dc`](https://github.com/OpenG2P/registry-platform/commit/908c8dc116f8a68ad2c4f9e1b230f856bf9941fe))
+- feat(tests): fix DCI sync search func tests and update seed data to match partner api changes ([`74aeea0`](https://github.com/OpenG2P/registry-platform/commit/74aeea0ccffe85ed9785ea82b9f19c3174051697))
+- feat(gate): enhance Garage initialization and configuration ([`84e3581`](https://github.com/OpenG2P/registry-platform/commit/84e35816d0cbe755b39578fd7c8c884df588fdc1))
+- feat(utils): introduce pg_index_name helper for Postgres index naming ([`222f362`](https://github.com/OpenG2P/registry-platform/commit/222f3620b401df5db1dfcb2e26aeb9d0d2302e36))
+- feat(workflow): add support for branch 1.3 in functional gate ([`3a18d64`](https://github.com/OpenG2P/registry-platform/commit/3a18d646ec03e75e1da2e8fdf6970480d022d549))
+- [G2P-6012](https://openg2p.atlassian.net/browse/G2P-6012) test(functional): replace MinIO with Garage in compose gate ([`b6402a0`](https://github.com/OpenG2P/registry-platform/commit/b6402a01b4fa2059c65f3d161f42eedeba889620))
+- [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) fix(helm): add s3Port to installer questions ([`fc4032e`](https://github.com/OpenG2P/registry-platform/commit/fc4032e29e51e0c6b63c0e571652d65784dc94bb))
+- [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) refactor(storage)!: rename MinIO settings to S3 ([`a337aea`](https://github.com/OpenG2P/registry-platform/commit/a337aea262ab58ea0afd725d32e69fcb370c08a8))
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.28 [skip ci] ([`144a0e7`](https://github.com/OpenG2P/registry-platform/commit/144a0e725535d3f69ca51536f7ce42037c60bbf1))
 
 <a id="v-1-3-0-rc-919"></a>
 
