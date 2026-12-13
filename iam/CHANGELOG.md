@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.181`](#v-0-0-0-develop-181) | 2026-12-13 <span class="time">01:44</span> | develop |  |
 | [`0.0.0-develop.180`](#v-0-0-0-develop-180) | 2026-12-10 <span class="time">10:33</span> | develop |  |
 | [`0.0.0-develop.179`](#v-0-0-0-develop-179) | 2026-12-10 <span class="time">08:07</span> | develop |  |
 | [`0.0.0-develop.178`](#v-0-0-0-develop-178) | 2026-12-10 <span class="time">04:52</span> | develop |  |
@@ -641,6 +642,19 @@ _commit `f8bccfe` · changes since v1.3.0_
 - [G2P-5313](https://openg2p.atlassian.net/browse/G2P-5313) Improve unit test coverage for core IAM functionality ([`c762c7b`](https://github.com/OpenG2P/iam/commit/c762c7b741a5c9d19bbd30b6875daacbd5d88717))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-181"></a>
+
+## iam — develop 0.0.0-develop.181 (2026-12-13 <span class="time">01:44 UTC</span>)
+
+_commit `e2b8d0c` · changes since 0.0.0-develop.180_
+<!-- build:0.0.0-develop.181 revision:e2b8d0ca91367f6a6f852a16391fd744de2f1f4e ts:1797125921 -->
+
+**Chart:** [openg2p-iam-service 0.0.0-develop.181](https://openg2p.github.io/openg2p-helm/openg2p-iam-service-0.0.0-develop.181.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin FastAPI Common 1.4.0 and Keycloak Init 1.3.0 (were develop) for the Agri Stack 1.0.0 release ([`e2b8d0c`](https://github.com/OpenG2P/iam/commit/e2b8d0ca91367f6a6f852a16391fd744de2f1f4e))
 
 <a id="v-0-0-0-develop-180"></a>
 
