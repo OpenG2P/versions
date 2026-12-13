@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.466`](#v-0-0-0-develop-466) | 2026-12-13 <span class="time">12:45</span> | develop |  |
 | [`1.4.0`](#v-1-4-0) | 2026-12-13 <span class="time">10:43</span> | release |  |
 | [`0.0.0-develop.465`](#v-0-0-0-develop-465) | 2026-12-13 <span class="time">10:35</span> | develop |  |
 | [`0.0.0-develop.464`](#v-0-0-0-develop-464) | 2026-12-11 <span class="time">07:33</span> | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.295`](#v-0-0-0-develop-295) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.294`](#v-0-0-0-develop-294) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.293`](#v-0-0-0-develop-293) | 2026-11-26 | develop |  |
-| [`0.0.0-develop.290`](#v-0-0-0-develop-290) | 2026-11-24 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-11-18 | release |  |
 | [`1.2.1-rc.347`](#v-1-2-1-rc-347) | 2026-11-18 | release candidate |  |
 | [`1.2.1-rc.345`](#v-1-2-1-rc-345) | 2026-11-17 | release candidate |  |
@@ -880,6 +880,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-466"></a>
+
+## farmer-registry — develop 0.0.0-develop.466 (2026-12-13 <span class="time">12:45 UTC</span>)
+
+_commit `2f8998f` · changes since 0.0.0-develop.465_
+<!-- build:0.0.0-develop.466 revision:2f8998fa15a33e84f168971858ca2268a081e2e7 ts:1797165641 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.466](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.466.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.1 (was 1.3.0, images, chart and UI source); extension version 1.4.1, for the Agri Stack 1.0.0 release ([`2f8998f`](https://github.com/OpenG2P/farmer-registry/commit/2f8998fa15a33e84f168971858ca2268a081e2e7))
+
 <a id="v-0-0-0-develop-465"></a>
 
 ## farmer-registry — develop 0.0.0-develop.465 (2026-12-13 <span class="time">10:35 UTC</span>)
@@ -1285,19 +1298,6 @@ _commit `34d0665` · changes since 0.0.0-develop.290_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.856 ([`34d0665`](https://github.com/OpenG2P/farmer-registry/commit/34d06659cb5e0171776e2e2e6264d006f7809237))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff and agent portal UIs built in this repo: ui/staff-ui (from 1.2) and ui/agent-ui wrappers on registry-platform develop with overrides/; images in CI and the chart ([`5b4458d`](https://github.com/OpenG2P/farmer-registry/commit/5b4458dd465b62f0e696c84d0ffcb4934bb16ab5))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Dashboards imported by the platform chart's Job (registry.dashboards): FR ships only its bundle ConfigMap; own dashboards Job and Superset Secret removed; uninstall defaults the Superset connection to the release name ([`0f5d3c5`](https://github.com/OpenG2P/farmer-registry/commit/0f5d3c544f37afd50be4d620a65bb7fea6914076))
-
-<a id="v-0-0-0-develop-290"></a>
-
-## farmer-registry — develop 0.0.0-develop.290 (2026-11-24)
-
-_commit `4ae2787` · changes since 0.0.0-develop.289_
-<!-- build:0.0.0-develop.290 revision:4ae2787a50ef06ad61db54a06296254edce16a74 ts:1795495768 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.290](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.290.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.849: approval policies and demo staff users only with Load Sample Data; templates always uploaded (loadTemplates removed); Master Data token kept in threads ([`4ae2787`](https://github.com/OpenG2P/farmer-registry/commit/4ae2787a50ef06ad61db54a06296254edce16a74))
 
 ---
 
