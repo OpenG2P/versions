@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">12:58</span> | release |  |
 | [`0.0.0-develop.74`](#v-0-0-0-develop-74) | 2026-12-13 <span class="time">12:45</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:44</span> | release |  |
 | [`0.0.0-develop.73`](#v-0-0-0-develop-73) | 2026-12-13 <span class="time">10:35</span> | develop |  |
@@ -29,6 +30,33 @@ _Published automatically._
 | [`0.0.0-develop.50`](#v-0-0-0-develop-50) | 2026-11-24 | develop |  |
 
 # Releases
+
+<a id="v-1-0-1"></a>
+
+## crop-sown-registry 1.0.1 — 2026-12-13 <span class="time">12:58 UTC</span>
+
+<!-- build:1.0.1 revision:358d5be28b12f85ff359c9b30fd7a6fdd3c5793d ts:1797165689 -->
+
+_commit `358d5be` · changes since release 1.0.0_
+
+**Same artifact as [`0.0.0-develop.74`](#v-0-0-0-develop-74)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-crop-sown-registry 1.0.1](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-1.0.1.tgz)
+
+### Release notes
+
+Crop Sown Registry 1.0.1 (Agri Stack 1.0.0)
+
+On Registry Platform 1.3.1, which pins the Postgres Init image inside ID Generator. Otherwise as 1.0.0.
+
+### Summary
+
+- Dependency update: pinned Registry Platform to version 1.3.1 and extension to version 1.0.1 for compatibility with Agri Stack 1.0.0.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.1 (was 1.3.0, images, chart and UI source); extension version 1.0.1, for the Agri Stack 1.0.0 release ([`358d5be`](https://github.com/OpenG2P/crop-sown-registry/commit/358d5be28b12f85ff359c9b30fd7a6fdd3c5793d))
 
 <a id="v-1-0-0"></a>
 
