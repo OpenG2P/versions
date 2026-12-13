@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/agri-stack](https://github.com/OpenG2P/agri-stack) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.89`](#v-0-0-0-develop-89) | 2026-12-13 <span class="time">00:50</span> | develop |  |
 | [`0.0.0-develop.86`](#v-0-0-0-develop-86) | 2026-12-07 | develop |  |
 | [`0.0.0-develop.84`](#v-0-0-0-develop-84) | 2026-12-01 | develop |  |
 | [`0.0.0-develop.82`](#v-0-0-0-develop-82) | 2026-11-30 | develop |  |
@@ -25,9 +26,28 @@ _Published automatically._
 | [`0.0.0-develop.53`](#v-0-0-0-develop-53) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.50`](#v-0-0-0-develop-50) | 2026-10-12 | develop |  |
 | [`0.0.0-develop.46`](#v-0-0-0-develop-46) | 2026-10-10 | develop |  |
-| [`0.0.0-develop.43`](#v-0-0-0-develop-43) | 2026-10-09 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-89"></a>
+
+## agri-stack — develop 0.0.0-develop.89 (2026-12-13 <span class="time">00:50 UTC</span>)
+
+_commit `7617536` · changes since 0.0.0-develop.86_
+<!-- build:0.0.0-develop.89 revision:76175365c97bd418a02fad74ea1575255e7a486a ts:1797058427 -->
+
+**Chart:** [openg2p-agri-composite 0.0.0-develop.89](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.89.tgz)
+
+### Summary
+
+- Testing enhancements: introduced a composite load test script with stepped concurrency, real signed partner queries, and detailed reporting on throughput, latency, and errors.
+- Minor updates: included comments improvements for better code clarity.
+
+### Changes
+
+- Just to trigger a build ([`7617536`](https://github.com/OpenG2P/agri-stack/commit/76175365c97bd418a02fad74ea1575255e7a486a))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite load test script: stepped concurrency with real signed partner queries (a consent per request), reporting throughput, latency and errors per step ([`48dad94`](https://github.com/OpenG2P/agri-stack/commit/48dad948a0e7eec2211e600ed81f48a25128c70c))
+- Minor comments update. ([`5e6ce30`](https://github.com/OpenG2P/agri-stack/commit/5e6ce30a69773ff9ef43adda363c0bd115039c90))
 
 <a id="v-0-0-0-develop-86"></a>
 
@@ -394,19 +414,6 @@ _commit `9cc27d3` · changes since 0.0.0-develop.43_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) scripts: retire e2e.py — shared helpers in partner_kit, new setup_exchange.py (composite signing key, its PM entries, department CM policies from the published use cases, receipt-trust check), tests renamed to test_scripts.py ([`9cc27d3`](https://github.com/OpenG2P/agri-stack/commit/9cc27d3857634160473b36e7aee1c56c6dc1dbc4))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite: queries may carry message.consent_id (exchange mode; scope rules applied to what the exchange CM grants); chart corsAllowOrigins; Agri Exchange bundle turns on the CM partner portal and lets it read the composite's use cases ([`0cbdf0a`](https://github.com/OpenG2P/agri-stack/commit/0cbdf0a5bd3dd55f94aa7163fbd7c81f43eaefe7))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite console: detail pages decode their route segment once (useParams returns it encoded; "loan-profile@1" reached the API double-encoded as "loan-profile%401") ([`310043e`](https://github.com/OpenG2P/agri-stack/commit/310043e242b152b86f86e3e51a01eafdbcc9e2d8))
-
-<a id="v-0-0-0-develop-43"></a>
-
-## agri-stack — develop 0.0.0-develop.43 (2026-10-09)
-
-_commit `1570399` · changes since 0.0.0-develop.42_
-<!-- build:0.0.0-develop.43 revision:1570399f5ed1d5ab0ba627f137e454cce902e33e ts:1791537449 -->
-
-**Chart:** [openg2p-agri-composite 0.0.0-develop.43](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.43.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite console: login redirect is an absolute URL on the console's public origin (forwarded host/proto) — a relative "/" sent users to IAM's own host (404) ([`1570399`](https://github.com/OpenG2P/agri-stack/commit/1570399f5ed1d5ab0ba627f137e454cce902e33e))
 
 ---
 
