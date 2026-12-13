@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.73`](#v-0-0-0-develop-73) | 2026-12-13 <span class="time">10:35</span> | develop |  |
 | [`0.0.0-develop.72`](#v-0-0-0-develop-72) | 2026-12-11 <span class="time">07:33</span> | develop |  |
 | [`0.0.0-develop.70`](#v-0-0-0-develop-70) | 2026-12-10 <span class="time">08:36</span> | develop |  |
 | [`0.0.0-develop.69`](#v-0-0-0-develop-69) | 2026-12-10 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.51`](#v-0-0-0-develop-51) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.50`](#v-0-0-0-develop-50) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.49`](#v-0-0-0-develop-49) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.48`](#v-0-0-0-develop-48) | 2026-11-24 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-73"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.73 (2026-12-13 <span class="time">10:35 UTC</span>)
+
+_commit `ca3b02a` · changes since 0.0.0-develop.72_
+<!-- build:0.0.0-develop.73 revision:ca3b02a8fe8429193cff29432832a1a48d433e05 ts:1797157904 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.73](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.73.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.0 (was 1.3.0-rc.917, images, chart and UI source), for the Agri Stack 1.0.0 release ([`ca3b02a`](https://github.com/OpenG2P/crop-sown-registry/commit/ca3b02a8fe8429193cff29432832a1a48d433e05))
 
 <a id="v-0-0-0-develop-72"></a>
 
@@ -308,19 +321,6 @@ _commit `cc96f2d` · changes since 0.0.0-develop.48_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample clusters only when Master Data holds their woredas (ETH): no fallback; db-seed stops with the reason ([`cc96f2d`](https://github.com/OpenG2P/crop-sown-registry/commit/cc96f2d870435de784309c12ba02b7a483e7aee2))
-
-<a id="v-0-0-0-develop-48"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.48 (2026-11-24)
-
-_commit `b3ef0fc` · changes since 0.0.0-develop.47_
-<!-- build:0.0.0-develop.48 revision:b3ef0fc7441f782709dbed974c1d7cbd7f319a9e ts:1795482491 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.48](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.48.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.847: API hostnames &lt;release&gt;-&lt;api&gt;-api, audit source per release ([`b3ef0fc`](https://github.com/OpenG2P/crop-sown-registry/commit/b3ef0fc7441f782709dbed974c1d7cbd7f319a9e))
 
 ---
 
