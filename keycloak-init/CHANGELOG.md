@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0`](#v-1-3-0) | 2026-12-13 <span class="time">01:28</span> | release |  |
 | [`0.0.0-develop.62`](#v-0-0-0-develop-62) | 2026-12-10 <span class="time">05:55</span> | develop |  |
 | [`0.0.0-develop.61`](#v-0-0-0-develop-61) | 2026-10-31 | develop |  |
 | [`1.2.0`](#v-1-2-0) | 2026-09-01 | release |  |
@@ -13,6 +14,35 @@ _Published automatically._
 | [`0.0.0-develop.60`](#v-0-0-0-develop-60) | 2026-08-28 | develop |  |
 
 # Releases
+
+<a id="v-1-3-0"></a>
+
+## keycloak-init 1.3.0 — 2026-12-13 <span class="time">01:28 UTC</span>
+
+<!-- build:1.3.0 revision:58fb55dcdab5c7117d0ab7000784de81f73cd218 ts:1796881989 -->
+
+_commit `58fb55d` · changes since release 1.2.0_
+
+**Same artifact as [`0.0.0-develop.62`](#v-0-0-0-develop-62)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [keycloak-init 1.3.0](https://openg2p.github.io/openg2p-helm/keycloak-init-1.3.0.tgz)
+
+### Release notes
+
+Keycloak Init 1.3.0 (Agri Stack 1.0.0)
+
+Realm user-profile attributes and client protocol mappers and attributes, also applied to existing clients. One Secret and one Job volume per client ID, so a client defined in more than one realm installs.
+
+### Summary
+
+- Keycloak enhancements: support for one Secret and one Job volume per client ID across multiple realms, and improved handling of user profile attributes and client protocol mappers with upsert functionality.
+- Configuration updates: all realm keys are now passed through the ConfigMap, ensuring that previously dropped attributes like displayName are retained.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) One Secret and one Job volume per client ID: a client defined in more than one realm (IAM's iam-provision in staff and agent) shares one Secret, instead of failing the install with a duplicate ([`58fb55d`](https://github.com/OpenG2P/keycloak-init/commit/58fb55dcdab5c7117d0ab7000784de81f73cd218))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init: realm userProfileAttributes and client protocolMappers/attributes (upserted, also on existing clients); pass every realm key through the ConfigMap (displayName was dropped) ([`247cbe7`](https://github.com/OpenG2P/keycloak-init/commit/247cbe74c82eb47d7cd6bf841894d1a1480f3fdc))
 
 <a id="v-1-2-0"></a>
 
