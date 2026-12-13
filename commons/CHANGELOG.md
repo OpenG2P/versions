@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.424`](#v-0-0-0-develop-424) | 2026-12-13 <span class="time">12:55</span> | develop |  |
 | [`2.4.0`](#v-2-4-0) | 2026-12-13 <span class="time">11:53</span> | release |  |
 | [`0.0.0-develop.423`](#v-0-0-0-develop-423) | 2026-12-13 <span class="time">11:50</span> | develop |  |
 | [`0.0.0-develop.422`](#v-0-0-0-develop-422) | 2026-12-11 <span class="time">09:36</span> | develop |  |
@@ -33,7 +34,6 @@ _Published automatically._
 | [`2.3.4-rc.260`](#v-2-3-4-rc-260) | 2026-11-18 | release candidate |  |
 | [`2.3.4-rc.257`](#v-2-3-4-rc-257) | 2026-11-18 | release candidate |  |
 | [`2.3.4-rc.249`](#v-2-3-4-rc-249) | 2026-11-17 | release candidate |  |
-| [`0.0.0-develop.340`](#v-0-0-0-develop-340) | 2026-11-16 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -887,6 +887,19 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-424"></a>
+
+## commons — develop 0.0.0-develop.424 (2026-12-13 <span class="time">12:55 UTC</span>)
+
+_commit `86b31a0` · changes since 0.0.0-develop.423_
+<!-- build:0.0.0-develop.424 revision:86b31a0a5376c1d2abddc79e7f07d2807298c69b ts:1797166418 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.424](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.424.tgz) · [openg2p-commons-services 0.0.0-develop.424](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.424.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Audit Manager 1.3.1 and Inji Certify and Inji Verify 1.0.1 (were 1.3.0 and 1.0.0, whose Postgres Init runs the postgres-init develop image), for the Agri Stack 1.0.0 release ([`86b31a0`](https://github.com/OpenG2P/commons/commit/86b31a0a5376c1d2abddc79e7f07d2807298c69b))
+
 <a id="v-0-0-0-develop-423"></a>
 
 ## commons — develop 0.0.0-develop.423 (2026-12-13 <span class="time">11:50 UTC</span>)
@@ -1233,27 +1246,6 @@ _commit `56935af` · changes since 0.0.0-develop.340_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Master Data 0.0.0-develop.128 (Agents Registry lists) ([`56935af`](https://github.com/OpenG2P/commons/commit/56935af950cea26b8def15b1ad4cb2804056abd9))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Consent Manager question "Allow Assisted Confirmation (no form)?" ([`8b65f6e`](https://github.com/OpenG2P/commons/commit/8b65f6e27fb1135b4db5dea2387c40b81eb65285))
-
-<a id="v-0-0-0-develop-340"></a>
-
-## commons — develop 0.0.0-develop.340 (2026-11-16)
-
-_commit `add7a5c` · changes since 0.0.0-develop.337_
-<!-- build:0.0.0-develop.340 revision:add7a5c017cc7d7d5e85edd5019c1b115ef936d9 ts:1794800311 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.340](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.340.tgz) · [openg2p-commons-services 0.0.0-develop.340](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.340.tgz)
-
-### Summary
-
-- **Major:** Introduced consent-manager and partner-management updates, addressing use cases and consent templates, and adding purposes to use-case policies.
-- Streamlined partner portal functionality by removing the Composite URL question, enhancing consent template handling within the cluster.
-- CI improvements implemented to enhance verification processes.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: consent-manager develop.93 (CM unaware of use cases, consent templates), partner-management develop.38 (no purposes on use-case policies), master-data develop.121 ([`add7a5c`](https://github.com/OpenG2P/commons/commit/add7a5c017cc7d7d5e85edd5019c1b115ef936d9))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: remove the partner portal's Composite URL question (CM reads consent templates in-cluster) ([`f89d163`](https://github.com/OpenG2P/commons/commit/f89d16384fd093f0fc24b97345e0dc6101d6fc08))
-- ci: verify ([`88e6340`](https://github.com/OpenG2P/commons/commit/88e6340e7e0cdb96b175771fd44f9680a24eda80))
 
 ---
 
