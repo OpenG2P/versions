@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.423`](#v-0-0-0-develop-423) | 2026-12-13 <span class="time">11:50</span> | develop |  |
 | [`0.0.0-develop.422`](#v-0-0-0-develop-422) | 2026-12-11 <span class="time">09:36</span> | develop |  |
 | [`0.0.0-develop.419`](#v-0-0-0-develop-419) | 2026-12-10 <span class="time">08:29</span> | develop |  |
 | [`0.0.0-develop.417`](#v-0-0-0-develop-417) | 2026-12-10 <span class="time">06:24</span> | develop |  |
@@ -32,7 +33,6 @@ _Published automatically._
 | [`2.3.4-rc.257`](#v-2-3-4-rc-257) | 2026-11-18 | release candidate |  |
 | [`2.3.4-rc.249`](#v-2-3-4-rc-249) | 2026-11-17 | release candidate |  |
 | [`0.0.0-develop.340`](#v-0-0-0-develop-340) | 2026-11-16 | develop |  |
-| [`0.0.0-develop.337`](#v-0-0-0-develop-337) | 2026-11-10 | develop |  |
 | [`2.3.4-rc.247`](#v-2-3-4-rc-247) | 2026-10-15 | release candidate |  |
 | [`2.3.4-rc.245`](#v-2-3-4-rc-245) | 2026-10-08 | release candidate |  |
 | [`2.3.4-rc.244`](#v-2-3-4-rc-244) | 2026-10-07 | release candidate |  |
@@ -723,6 +723,19 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-423"></a>
+
+## commons — develop 0.0.0-develop.423 (2026-12-13 <span class="time">11:50 UTC</span>)
+
+_commit `3cb6e59` · changes since 0.0.0-develop.422_
+<!-- build:0.0.0-develop.423 revision:3cb6e5974d003751058351503d3b824b8c1b2da9 ts:1797162533 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.423](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.423.tgz) · [openg2p-commons-services 0.0.0-develop.423](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.423.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin the released subcharts (were develop): Master Data 1.2.0, IAM 1.5.0, Consent Manager 1.1.0, Partner Management 1.1.0, AWE 1.3.0, Audit Manager 1.3.0, Staff Portal 1.3.0, Inji Certify and Verify 1.0.0, Mock ID System 1.0.0, Keycloak Init 1.3.0, for the Agri Stack 1.0.0 release ([`3cb6e59`](https://github.com/OpenG2P/commons/commit/3cb6e5974d003751058351503d3b824b8c1b2da9))
+
 <a id="v-0-0-0-develop-422"></a>
 
 ## commons — develop 0.0.0-develop.422 (2026-12-11 <span class="time">09:36 UTC</span>)
@@ -1077,19 +1090,6 @@ _commit `add7a5c` · changes since 0.0.0-develop.337_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: consent-manager develop.93 (CM unaware of use cases, consent templates), partner-management develop.38 (no purposes on use-case policies), master-data develop.121 ([`add7a5c`](https://github.com/OpenG2P/commons/commit/add7a5c017cc7d7d5e85edd5019c1b115ef936d9))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: remove the partner portal's Composite URL question (CM reads consent templates in-cluster) ([`f89d163`](https://github.com/OpenG2P/commons/commit/f89d16384fd093f0fc24b97345e0dc6101d6fc08))
 - ci: verify ([`88e6340`](https://github.com/OpenG2P/commons/commit/88e6340e7e0cdb96b175771fd44f9680a24eda80))
-
-<a id="v-0-0-0-develop-337"></a>
-
-## commons — develop 0.0.0-develop.337 (2026-11-10)
-
-_commit `5c15f6d` · changes since 0.0.0-develop.336_
-<!-- build:0.0.0-develop.337 revision:5c15f6dbc244a9f7c51ef706abfcda46be3fe987 ts:1794301477 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.337](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.337.tgz) · [openg2p-commons-services 0.0.0-develop.337](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.337.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: partner-management develop.37 (use-case policy asks only for the use case), master-data develop.120 (Start new version, Dataset settings) ([`5c15f6d`](https://github.com/OpenG2P/commons/commit/5c15f6dbc244a9f7c51ef706abfcda46be3fe987))
 
 ---
 
