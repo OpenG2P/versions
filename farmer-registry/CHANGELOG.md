@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.465`](#v-0-0-0-develop-465) | 2026-12-13 <span class="time">10:35</span> | develop |  |
 | [`0.0.0-develop.464`](#v-0-0-0-develop-464) | 2026-12-11 <span class="time">07:33</span> | develop |  |
 | [`0.0.0-develop.462`](#v-0-0-0-develop-462) | 2026-12-10 <span class="time">08:37</span> | develop |  |
 | [`0.0.0-develop.461`](#v-0-0-0-develop-461) | 2026-12-10 | develop |  |
@@ -26,7 +27,6 @@ _Published automatically._
 | [`0.0.0-develop.294`](#v-0-0-0-develop-294) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.293`](#v-0-0-0-develop-293) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.290`](#v-0-0-0-develop-290) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.289`](#v-0-0-0-develop-289) | 2026-11-24 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-11-18 | release |  |
 | [`1.2.1-rc.347`](#v-1-2-1-rc-347) | 2026-11-18 | release candidate |  |
 | [`1.2.1-rc.345`](#v-1-2-1-rc-345) | 2026-11-17 | release candidate |  |
@@ -738,6 +738,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-465"></a>
+
+## farmer-registry — develop 0.0.0-develop.465 (2026-12-13 <span class="time">10:35 UTC</span>)
+
+_commit `8ff9cf8` · changes since 0.0.0-develop.464_
+<!-- build:0.0.0-develop.465 revision:8ff9cf816295edb0c0f04490f997f14a0149bc91 ts:1797157857 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.465](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.465.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.0 (was 1.3.0-rc.917, images, chart and UI source) and OpenG2P Data 1.0.0 (was develop); extension version 1.4.0, for the Agri Stack 1.0.0 release ([`8ff9cf8`](https://github.com/OpenG2P/farmer-registry/commit/8ff9cf816295edb0c0f04490f997f14a0149bc91))
+
 <a id="v-0-0-0-develop-464"></a>
 
 ## farmer-registry — develop 0.0.0-develop.464 (2026-12-11 <span class="time">07:33 UTC</span>)
@@ -1143,19 +1156,6 @@ _commit `4ae2787` · changes since 0.0.0-develop.289_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.849: approval policies and demo staff users only with Load Sample Data; templates always uploaded (loadTemplates removed); Master Data token kept in threads ([`4ae2787`](https://github.com/OpenG2P/farmer-registry/commit/4ae2787a50ef06ad61db54a06296254edce16a74))
-
-<a id="v-0-0-0-develop-289"></a>
-
-## farmer-registry — develop 0.0.0-develop.289 (2026-11-24)
-
-_commit `9ac487a` · changes since 0.0.0-develop.288_
-<!-- build:0.0.0-develop.289 revision:9ac487a6e57354391de43b3f428f6ab2ff693dfb ts:1795495357 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.289](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.289.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample farmers only from Master Data's sample people and geography: no demography CSV or slug-path fallback; db-seed stops with the reason ([`9ac487a`](https://github.com/OpenG2P/farmer-registry/commit/9ac487a6e57354391de43b3f428f6ab2ff693dfb))
 
 ---
 
