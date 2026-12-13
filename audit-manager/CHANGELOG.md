@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.29`](#v-0-0-0-develop-29) | 2026-12-13 <span class="time">12:27</span> | develop |  |
 | [`1.3.0`](#v-1-3-0) | 2026-12-13 <span class="time">01:28</span> | release |  |
 | [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-12-11 <span class="time">09:24</span> | develop |  |
 | [`0.0.0-develop.26`](#v-0-0-0-develop-26) | 2026-12-01 | develop |  |
@@ -169,6 +170,19 @@ _commit `36dbf77` · changes since 0.0.0-develop.25_
 _No new commits since 0.0.0-develop.25._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-29"></a>
+
+## audit-manager — develop 0.0.0-develop.29 (2026-12-13 <span class="time">12:27 UTC</span>)
+
+_commit `2110684` · changes since 0.0.0-develop.28_
+<!-- build:0.0.0-develop.29 revision:21106840eb0f60ed7e9abb6c2eac30bcf8965172 ts:1797164751 -->
+
+**Chart:** [openg2p-audit-manager 0.0.0-develop.29](https://openg2p.github.io/openg2p-helm/openg2p-audit-manager-0.0.0-develop.29.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Postgres Init 1.2.0 (was 1.1.0, which runs the postgres-init develop image), for the Agri Stack 1.0.0 release ([`2110684`](https://github.com/OpenG2P/audit-manager/commit/21106840eb0f60ed7e9abb6c2eac30bcf8965172))
 
 <a id="v-0-0-0-develop-28"></a>
 
