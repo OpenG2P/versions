@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.1.0`](#v-1-1-0) | 2026-12-13 <span class="time">02:15</span> | release |  |
 | [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-13 <span class="time">02:08</span> | develop |  |
 | [`0.0.0-develop.62`](#v-0-0-0-develop-62) | 2026-12-10 <span class="time">08:15</span> | develop |  |
 | [`0.0.0-develop.60`](#v-0-0-0-develop-60) | 2026-12-10 <span class="time">06:37</span> | develop |  |
@@ -38,6 +39,64 @@ _Published automatically._
 | [`1.0.0-rc.24`](#v-1-0-0-rc-24) | 2026-09-01 | release candidate |  |
 
 # Releases
+
+<a id="v-1-1-0"></a>
+
+## partner-management 1.1.0 — 2026-12-13 <span class="time">02:15 UTC</span>
+
+<!-- build:1.1.0 revision:59ed0264b6eb71c654c79d054b23e8ac01a9b3a3 ts:1797127536 -->
+
+_commit `59ed026` · changes since release 1.0.3_
+
+**Same artifact as [`0.0.0-develop.63`](#v-0-0-0-develop-63)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [partner-management 1.1.0](https://openg2p.github.io/openg2p-helm/partner-management-1.1.0.tgz)
+
+### Release notes
+
+Partner Management 1.1.0 (Agri Stack 1.0.0)
+
+Partner access policies, versioned per partner and data controller, granting data scopes or use cases (one policy per use case, keyed by use_case); catalogue sources for the policy form; allow_partner_consents and allow_assisted_confirmation; partner keys read from the partner's JWKS URL when needed. Staff UI: Partners first, Approvals, selects for fixed values. Staff API hostname partner-management-staff-api. Pinned: FastAPI Common 1.4.0, Keycloak Init 1.3.0.
+
+### Summary
+
+- **Major:** Policy management overhaul: introduction of per-use-case policies, allowing assisted confirmation by default, and a new structure for partner access policies with versioning and data scope management.
+- Keycloak and FastAPI updates: pinned Keycloak Init to 1.3.0 and FastAPI Common to 1.4.0, ensuring compatibility and stability for the Agri Stack release.
+- UI enhancements: streamlined Partner Management interface with renamed elements and improved navigation, including a new button for onboarding partners and reduced image sizes for compliance with chart limits.
+- Security improvements: updated dependencies to address open security advisories and ensured that partner keys are read from JWKS URLs with caching mechanisms for resilience.
+- Refactoring and session management: PolicyService refactored to utilize asynchronous session management, enhancing performance and reliability.
+- Testing and validation: expanded test coverage for new policies and UI components, ensuring robustness in the partner management workflows.
+- Metadata API enhancements: introduced new endpoints for fixed-value fields in the staff UI, improving data validation and user experience.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin FastAPI Common 1.4.0 and Keycloak Init 1.3.0 (were develop); version 1.1.0, for the Agri Stack 1.0.0 release ([`59ed026`](https://github.com/OpenG2P/partner-management/commit/59ed0264b6eb71c654c79d054b23e8ac01a9b3a3))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) keycloak-init develop.62 ([`5c80d80`](https://github.com/OpenG2P/partner-management/commit/5c80d8066e86ca505ca3fbc8afa812d7673c06a2))
+- Refactor PolicyService to use get_async_session_maker for session management ([`7abd069`](https://github.com/OpenG2P/partner-management/commit/7abd069d579c3ff266149ae270aaac49e4bd1e4a))
+- Update FASTAPI_COMMON_REF to 'develop' in workflows and Dockerfiles ([`a5f75cc`](https://github.com/OpenG2P/partner-management/commit/a5f75cc1b091666725e06792b181c2a31b3fbc56))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Catalogue Sources: registries serve their data scope list without a signature; only an older registry needs its unsigned read switched on ([`fd3ca01`](https://github.com/OpenG2P/partner-management/commit/fd3ca01ffca5f5971e26fe791205a5282a55615b))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner Management: example Composite JWKS URL at agri-composite-partner-api ([`3e8ea41`](https://github.com/OpenG2P/partner-management/commit/3e8ea410bc17910fe3c0979f4d540bdecae3f490))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff API hostname partner-management-staff-api (was partner-management-staff-portal-api) ([`577d1c7`](https://github.com/OpenG2P/partner-management/commit/577d1c7fe5602a8bc9ca3530b9cb1536e134bcf1))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) loan-profile: plain-language description (shown to partner staff and the farmer as the consent template's description), crop_year and season details moved to the parameters; Partner Consent Portal in the Composite's API texts ([`d5aa5ae`](https://github.com/OpenG2P/partner-management/commit/d5aa5aedefc23868752b3ac783e02249d022015f))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal tile icon 5 KB instead of 64 KB (the same image), keeping Commons Services under Rancher's 1 MiB chart limit ([`3d06911`](https://github.com/OpenG2P/partner-management/commit/3d06911fa0240b7d30b4c4f77bd78ff30561f04c))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Use-case policies: assisted confirmation on by default for new policies; clearer help for partner-signed consents; tests ([`6068f57`](https://github.com/OpenG2P/partner-management/commit/6068f577a145fbe19932af1c5a7a997fc6f369d4))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Use-case catalogue source example: http://composite-api (the Composite's release is now composite) ([`b92fad3`](https://github.com/OpenG2P/partner-management/commit/b92fad309ab0c84b36a708605c5e3ef23849db92))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Policy: allow_assisted_confirmation (scope and use-case policies): column, schema, tests, "May collect consents by assisted confirmation" in the policy form ([`6b27013`](https://github.com/OpenG2P/partner-management/commit/6b270133d40ecb4af26e44f80717db1f72e73691))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) PM UI: Partners first, Requests renamed Approvals, Onboard partner a button on Partners instead of a menu item, home is Partners ([`4209fb8`](https://github.com/OpenG2P/partner-management/commit/4209fb84c4a63f8fcf0160362c07525b88b4f82f))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) PM: use-case policies take no allowed_purposes (refused on requests, cleared on existing rows, served as []); UI drops purposes for use cases ([`33dd782`](https://github.com/OpenG2P/partner-management/commit/33dd7822e3b8333cf52f644821a3568a9f448312))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) PM UI: use-case policy asks only for the use case (and signing algorithm); purposes, ID types and other limits folded under "Optional limits" ([`3ef9b31`](https://github.com/OpenG2P/partner-management/commit/3ef9b31e363e302827c282e67550e603f9aac7f7))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Dockerfiles build fastapi-common develop by default, as CI does ([`32d27cc`](https://github.com/OpenG2P/partner-management/commit/32d27cc6167c36992597ede81eb08ac05c661ae3))
+- Keycloak init bumped up. ([`71bef19`](https://github.com/OpenG2P/partner-management/commit/71bef1920e60fe4197deeba65877cad4ab1703a6))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) PM: partner keys read from its JWKS URL when needed (keys_from_jwks_url; cached, last good kept while the URL fails); bootstrapPartners onboarded and approved at startup (actor bootstrap, no policy); UI checkbox and labels; tests ([`3094b70`](https://github.com/OpenG2P/partner-management/commit/3094b7082557e5d4015595c2640b4f5e1f33439c))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Policy field allow_partner_consents (default false): model/migration, PolicyInput/PolicyOut, UI checkbox and summaries, tests ([`b17b200`](https://github.com/OpenG2P/partner-management/commit/b17b200598c7d020861e16927ea8cfdc2e9b9f74))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) PM: one policy per use case (use_case key replaces allowed_use_cases; revoke by key; GET /policies/{partner}?use_case= and no-filter = all; PolicyOut carries the version id); partner page: one row per policy with Edit/Revoke, Add policy ([`c7f6952`](https://github.com/OpenG2P/partner-management/commit/c7f695203ed3e115c1e79824eaa3d1cd075d5585))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) PM policy form: catalogue sources (registry scopes, Composite use cases; GET /catalogue; checked on submit, warning when a source is down); purposes and subject ID types from Master Data code lists; signing algorithms pre-filled from partner keys; console: any 401 means log in again ([`9d488cd`](https://github.com/OpenG2P/partner-management/commit/9d488cdf0ecdfa5fa0bd229a70703b1424223793))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner access policies: versioned per (partner, data controller), granting data scopes or use cases (name@major); set via onboarding or policy requests (active partners only); internal GET /policies read API (fail closed, filter required, cached); staff UI and Helm cache setting ([`5c8f747`](https://github.com/OpenG2P/partner-management/commit/5c8f7474ae36cc26abc5af0667e5ac941ee7f6c1))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Helm: iamRegister.runAsHook (default true); false renders the IAM registration Job and payload ConfigMap as regular resources, for umbrella charts where hooks are chained or skipped ([`d298af2`](https://github.com/OpenG2P/partner-management/commit/d298af262e47c4b31a6b5cbc2cff7819f78c3c9a))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin sqlalchemy[asyncio] &gt;=2.0,&lt;2.1: SQLAlchemy 2.1 no longer installs greenlet, so the staff and partner APIs crashed on start-up ([`7104730`](https://github.com/OpenG2P/partner-management/commit/71047300897587d87044fdac5ca812a73b8869f8))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Selects for fixed-value fields in the staff UI (key algorithm, partner on key update, keys to revoke, status/type filters) fed by a new GET /metadata; API validates the same sets (algorithm, partner_id/kid format, jwks_url, revoke_kids, list filters); stored rows still load; tests ([`84b0ffd`](https://github.com/OpenG2P/partner-management/commit/84b0ffd29cdbb5845ce667583f5338efddfec4c0))
+- [G2P-5605](https://openg2p.atlassian.net/browse/G2P-5605) bump ui dependencies to clear open security advisories ([`f383795`](https://github.com/OpenG2P/partner-management/commit/f383795af4f9fb9a607c5dcc78859be945584706))
 
 <a id="v-1-0-3"></a>
 
