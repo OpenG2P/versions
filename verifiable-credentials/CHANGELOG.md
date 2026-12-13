@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">12:33</span> | release |  |
 | [`0.0.0-develop.19`](#v-0-0-0-develop-19) | 2026-12-13 <span class="time">12:29</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">01:29</span> | release |  |
 | [`0.0.0-develop.18`](#v-0-0-0-develop-18) | 2026-12-09 | develop |  |
@@ -15,6 +16,33 @@ _Published automatically._
 | [`0.0.0-develop.14`](#v-0-0-0-develop-14) | 2026-08-28 | develop |  |
 
 # Releases
+
+<a id="v-1-0-1"></a>
+
+## verifiable-credentials 1.0.1 — 2026-12-13 <span class="time">12:33 UTC</span>
+
+<!-- build:1.0.1 revision:8b7b65438bcd400963620796ea8d1b4a20ba7a95 ts:1797164813 -->
+
+_commit `8b7b654` · changes since release 1.0.0_
+
+**Same artifact as [`0.0.0-develop.19`](#v-0-0-0-develop-19)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Charts:** [openg2p-inji-certify 1.0.1](https://openg2p.github.io/openg2p-helm/openg2p-inji-certify-1.0.1.tgz) · [openg2p-inji-verify 1.0.1](https://openg2p.github.io/openg2p-helm/openg2p-inji-verify-1.0.1.tgz)
+
+### Release notes
+
+Verifiable Credentials 1.0.1 (Agri Stack 1.0.0)
+
+Inji Certify pins Postgres Init 1.2.0 (1.0.0 had Postgres Init 1.1.0, which runs the postgres-init develop image). Inji Verify unchanged. Otherwise as 1.0.0.
+
+### Summary
+
+- Dependency management: pinned Postgres Init to version 1.2.0 for the Agri Stack 1.0.0 release, ensuring compatibility and stability.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Inji Certify: pin Postgres Init 1.2.0 (was 1.1.0, which runs the postgres-init develop image), for the Agri Stack 1.0.0 release ([`8b7b654`](https://github.com/OpenG2P/verifiable-credentials/commit/8b7b65438bcd400963620796ea8d1b4a20ba7a95))
 
 <a id="v-1-0-0"></a>
 
