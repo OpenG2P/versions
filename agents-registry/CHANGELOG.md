@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.33`](#v-0-0-0-develop-33) | 2026-12-13 <span class="time">12:46</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:48</span> | release |  |
 | [`0.0.0-develop.32`](#v-0-0-0-develop-32) | 2026-12-13 <span class="time">10:37</span> | develop |  |
 | [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-12-11 <span class="time">07:34</span> | develop |  |
@@ -26,7 +27,6 @@ _Published automatically._
 | [`0.0.0-develop.10`](#v-0-0-0-develop-10) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.9`](#v-0-0-0-develop-9) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.8`](#v-0-0-0-develop-8) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.7`](#v-0-0-0-develop-7) | 2026-11-24 | develop |  |
 
 # Releases
 
@@ -81,6 +81,19 @@ First release: the generic reference registry of field agents on Registry Platfo
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`a4f88aa`](https://github.com/OpenG2P/agents-registry/commit/a4f88aa1973c5092803a3c3bdc399096abbe41d5))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-33"></a>
+
+## agents-registry — develop 0.0.0-develop.33 (2026-12-13 <span class="time">12:46 UTC</span>)
+
+_commit `f52a134` · changes since 0.0.0-develop.32_
+<!-- build:0.0.0-develop.33 revision:f52a134a23f8b6c25c8dd37b8cfdeb8cf58df243 ts:1797165783 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.33](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.33.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.1 (was 1.3.0, images, chart and UI source); extension version 1.0.1, for the Agri Stack 1.0.0 release ([`f52a134`](https://github.com/OpenG2P/agents-registry/commit/f52a134a23f8b6c25c8dd37b8cfdeb8cf58df243))
 
 <a id="v-0-0-0-develop-32"></a>
 
@@ -361,19 +374,6 @@ _commit `a29d2e2` · changes since 0.0.0-develop.7_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.849: approval policies and demo staff users only with Load Sample Data; templates always uploaded (loadTemplates removed); Master Data token kept in threads ([`a29d2e2`](https://github.com/OpenG2P/agents-registry/commit/a29d2e282a24cdf670db752432ad81e5263dbe4b))
-
-<a id="v-0-0-0-develop-7"></a>
-
-## agents-registry — develop 0.0.0-develop.7 (2026-11-24)
-
-_commit `6028077` · changes since 0.0.0-develop.6_
-<!-- build:0.0.0-develop.7 revision:6028077f06851eb8079460802152f7a61f792055 ts:1795495399 -->
-
-**Chart:** [openg2p-agents-registry 0.0.0-develop.7](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.7.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample agents only for the country Master Data holds: no fallback without Master Data or for unknown areas; db-seed stops with the reason ([`6028077`](https://github.com/OpenG2P/agents-registry/commit/6028077f06851eb8079460802152f7a61f792055))
 
 ---
 
