@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">12:59</span> | release |  |
 | [`0.0.0-develop.24`](#v-0-0-0-develop-24) | 2026-12-13 <span class="time">12:47</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:46</span> | release |  |
 | [`0.0.0-develop.23`](#v-0-0-0-develop-23) | 2026-12-13 <span class="time">10:36</span> | develop |  |
@@ -28,6 +29,33 @@ _Published automatically._
 | [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-26 | develop |  |
 
 # Releases
+
+<a id="v-1-0-1"></a>
+
+## live-stock-registry 1.0.1 — 2026-12-13 <span class="time">12:59 UTC</span>
+
+<!-- build:1.0.1 revision:f99a9a4d4b015b2fcb6e11f77cfabe4f8244d35b ts:1797165736 -->
+
+_commit `f99a9a4` · changes since release 1.0.0_
+
+**Same artifact as [`0.0.0-develop.24`](#v-0-0-0-develop-24)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-livestock-registry 1.0.1](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-1.0.1.tgz)
+
+### Release notes
+
+Livestock Registry 1.0.1 (Agri Stack 1.0.0)
+
+On Registry Platform 1.3.1, which pins the Postgres Init image inside ID Generator. Otherwise as 1.0.0.
+
+### Summary
+
+- Dependency updates: pinned Registry Platform to version 1.3.1 and extension to version 1.0.1 for compatibility with Agri Stack 1.0.0.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.1 (was 1.3.0, images, chart and UI source); extension version 1.0.1, for the Agri Stack 1.0.0 release ([`f99a9a4`](https://github.com/OpenG2P/live-stock-registry/commit/f99a9a4d4b015b2fcb6e11f77cfabe4f8244d35b))
 
 <a id="v-1-0-0"></a>
 
