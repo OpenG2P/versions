@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.1`](#v-1-3-1) | 2026-12-13 <span class="time">12:31</span> | release |  |
 | [`0.0.0-develop.29`](#v-0-0-0-develop-29) | 2026-12-13 <span class="time">12:27</span> | develop |  |
 | [`1.3.0`](#v-1-3-0) | 2026-12-13 <span class="time">01:28</span> | release |  |
 | [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-12-11 <span class="time">09:24</span> | develop |  |
@@ -18,6 +19,33 @@ _Published automatically._
 | [`1.0.0`](#v-1-0-0) | 2026-07-13 | release |  |
 
 # Releases
+
+<a id="v-1-3-1"></a>
+
+## audit-manager 1.3.1 — 2026-12-13 <span class="time">12:31 UTC</span>
+
+<!-- build:1.3.1 revision:21106840eb0f60ed7e9abb6c2eac30bcf8965172 ts:1797164751 -->
+
+_commit `2110684` · changes since release 1.3.0_
+
+**Same artifact as [`0.0.0-develop.29`](#v-0-0-0-develop-29)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-audit-manager 1.3.1](https://openg2p.github.io/openg2p-helm/openg2p-audit-manager-1.3.1.tgz)
+
+### Release notes
+
+Audit Manager 1.3.1 (Agri Stack 1.0.0)
+
+Pins Postgres Init 1.2.0 (1.3.0 had Postgres Init 1.1.0, which runs the postgres-init develop image). Otherwise as 1.3.0.
+
+### Summary
+
+- **Major:** Pinning Postgres Init to version 1.2.0 for the Agri Stack 1.0.0 release, ensuring compatibility and stability.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Postgres Init 1.2.0 (was 1.1.0, which runs the postgres-init develop image), for the Agri Stack 1.0.0 release ([`2110684`](https://github.com/OpenG2P/audit-manager/commit/21106840eb0f60ed7e9abb6c2eac30bcf8965172))
 
 <a id="v-1-3-0"></a>
 
