@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.146`](#v-0-0-0-develop-146) | 2026-12-13 <span class="time">02:10</span> | develop |  |
 | [`0.0.0-develop.145`](#v-0-0-0-develop-145) | 2026-12-11 <span class="time">09:26</span> | develop |  |
 | [`0.0.0-develop.144`](#v-0-0-0-develop-144) | 2026-12-10 <span class="time">08:16</span> | develop |  |
 | [`0.0.0-develop.142`](#v-0-0-0-develop-142) | 2026-12-10 <span class="time">07:15</span> | develop |  |
@@ -29,7 +30,6 @@ _Published automatically._
 | [`1.1.4-rc.108`](#v-1-1-4-rc-108) | 2026-11-02 | release candidate |  |
 | [`0.0.0-develop.118`](#v-0-0-0-develop-118) | 2026-10-21 | develop |  |
 | [`0.0.0-develop.117`](#v-0-0-0-develop-117) | 2026-10-19 | develop |  |
-| [`0.0.0-develop.116`](#v-0-0-0-develop-116) | 2026-10-19 | develop |  |
 | [`1.1.4-rc.106`](#v-1-1-4-rc-106) | 2026-10-15 | release candidate |  |
 | [`1.1.4-rc.104`](#v-1-1-4-rc-104) | 2026-10-05 | release candidate |  |
 | [`1.1.4-rc.102`](#v-1-1-4-rc-102) | 2026-10-02 | release candidate |  |
@@ -660,6 +660,19 @@ _commit `4ffaad7` · changes since the start (showing the latest 20 commits)_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-146"></a>
+
+## master-data-service — develop 0.0.0-develop.146 (2026-12-13 <span class="time">02:10 UTC</span>)
+
+_commit `139fd47` · changes since 0.0.0-develop.145_
+<!-- build:0.0.0-develop.146 revision:139fd47bd14d0901edbde9f9d37bda4d5f4acbfe ts:1797127583 -->
+
+**Chart:** [openg2p-master-data 0.0.0-develop.146](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.146.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin FastAPI Common 1.4.0, iam-core 1.5.0, OpenG2P Data 1.0.0 and Keycloak Init 1.3.0 (were develop); version 1.2.0, for the Agri Stack 1.0.0 release ([`139fd47`](https://github.com/OpenG2P/master-data-service/commit/139fd47bd14d0901edbde9f9d37bda4d5f4acbfe))
+
 <a id="v-0-0-0-develop-145"></a>
 
 ## master-data-service — develop 0.0.0-develop.145 (2026-12-11 <span class="time">09:26 UTC</span>)
@@ -926,19 +939,6 @@ _commit `53c141d` · changes since 0.0.0-develop.116_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) MDS loader test: black formatting ([`53c141d`](https://github.com/OpenG2P/master-data-service/commit/53c141deedebb12eab806da33e229de5a764c60d))
-
-<a id="v-0-0-0-develop-116"></a>
-
-## master-data-service — develop 0.0.0-develop.116 (2026-10-19)
-
-_commit `ccf31bb` · changes since 0.0.0-develop.115_
-<!-- build:0.0.0-develop.116 revision:ccf31bbf830648c00e4a241f758d848ab8c92831 ts:1792373739 -->
-
-**Chart:** [openg2p-master-data 0.0.0-develop.116](https://openg2p.github.io/openg2p-helm/openg2p-master-data-0.0.0-develop.116.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) MDS loader test: ETH pack counts (69 datasets, 477 entries) for CROP_CATEGORY, the MoA crop list and the new agriculture lists ([`ccf31bb`](https://github.com/OpenG2P/master-data-service/commit/ccf31bbf830648c00e4a241f758d848ab8c92831))
 
 ---
 
