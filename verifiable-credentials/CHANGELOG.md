@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.19`](#v-0-0-0-develop-19) | 2026-12-13 <span class="time">12:29</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">01:29</span> | release |  |
 | [`0.0.0-develop.18`](#v-0-0-0-develop-18) | 2026-12-09 | develop |  |
 | [`0.0.0-develop.17`](#v-0-0-0-develop-17) | 2026-09-10 | develop |  |
@@ -64,6 +65,19 @@ First release: Inji Certify and Inji Verify charts with OpenG2P's configuration,
 - Initial commit ([`04a65e5`](https://github.com/OpenG2P/verifiable-credentials/commit/04a65e566a0934adeb109540ab8631f8d6d3291a))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-19"></a>
+
+## verifiable-credentials — develop 0.0.0-develop.19 (2026-12-13 <span class="time">12:29 UTC</span>)
+
+_commit `8b7b654` · changes since 0.0.0-develop.18_
+<!-- build:0.0.0-develop.19 revision:8b7b65438bcd400963620796ea8d1b4a20ba7a95 ts:1797164813 -->
+
+**Charts:** [openg2p-inji-certify 0.0.0-develop.19](https://openg2p.github.io/openg2p-helm/openg2p-inji-certify-0.0.0-develop.19.tgz) · [openg2p-inji-verify 0.0.0-develop.19](https://openg2p.github.io/openg2p-helm/openg2p-inji-verify-0.0.0-develop.19.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Inji Certify: pin Postgres Init 1.2.0 (was 1.1.0, which runs the postgres-init develop image), for the Agri Stack 1.0.0 release ([`8b7b654`](https://github.com/OpenG2P/verifiable-credentials/commit/8b7b65438bcd400963620796ea8d1b4a20ba7a95))
 
 <a id="v-0-0-0-develop-18"></a>
 
