@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">13:01</span> | release |  |
 | [`0.0.0-develop.33`](#v-0-0-0-develop-33) | 2026-12-13 <span class="time">12:46</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:48</span> | release |  |
 | [`0.0.0-develop.32`](#v-0-0-0-develop-32) | 2026-12-13 <span class="time">10:37</span> | develop |  |
@@ -29,6 +30,33 @@ _Published automatically._
 | [`0.0.0-develop.8`](#v-0-0-0-develop-8) | 2026-11-24 | develop |  |
 
 # Releases
+
+<a id="v-1-0-1"></a>
+
+## agents-registry 1.0.1 — 2026-12-13 <span class="time">13:01 UTC</span>
+
+<!-- build:1.0.1 revision:f52a134a23f8b6c25c8dd37b8cfdeb8cf58df243 ts:1797165783 -->
+
+_commit `f52a134` · changes since release 1.0.0_
+
+**Same artifact as [`0.0.0-develop.33`](#v-0-0-0-develop-33)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-agents-registry 1.0.1](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-1.0.1.tgz)
+
+### Release notes
+
+Agents Registry 1.0.1 (Agri Stack 1.0.0)
+
+On Registry Platform 1.3.1, which pins the Postgres Init image inside ID Generator. Otherwise as 1.0.0.
+
+### Summary
+
+- Dependency updates: pinned Registry Platform to version 1.3.1, updated extension to version 1.0.1 for Agri Stack 1.0.0 release.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.1 (was 1.3.0, images, chart and UI source); extension version 1.0.1, for the Agri Stack 1.0.0 release ([`f52a134`](https://github.com/OpenG2P/agents-registry/commit/f52a134a23f8b6c25c8dd37b8cfdeb8cf58df243))
 
 <a id="v-1-0-0"></a>
 
