@@ -45,8 +45,5 @@ See the **[versioning & CI docs](https://docs.openg2p.org/operations/deployment/
 ### Libraries
 
 - **[g2p-bridge-connectors](./g2p-bridge-connectors/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/g2p-bridge-connectors)
-<<<<<<< Updated upstream
-- **[openg2p-fastapi-common](./openg2p-fastapi-common/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/openg2p-fastapi-common)
-=======
 - **[openg2p-data](./openg2p-data/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/openg2p-data)
->>>>>>> Stashed changes
+- **[openg2p-fastapi-common](./openg2p-fastapi-common/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/openg2p-fastapi-common)
