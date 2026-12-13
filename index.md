@@ -45,3 +45,4 @@ See the **[versioning & CI docs](https://docs.openg2p.org/operations/deployment/
 ### Libraries
 
 - **[g2p-bridge-connectors](./g2p-bridge-connectors/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/g2p-bridge-connectors)
+- **[openg2p-fastapi-common](./openg2p-fastapi-common/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/openg2p-fastapi-common)
