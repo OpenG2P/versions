@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.90`](#v-0-0-0-develop-90) | 2026-12-13 <span class="time">10:38</span> | develop |  |
 | [`0.0.0-develop.89`](#v-0-0-0-develop-89) | 2026-12-13 <span class="time">00:50</span> | develop |  |
 | [`0.0.0-develop.86`](#v-0-0-0-develop-86) | 2026-12-07 | develop |  |
 | [`0.0.0-develop.84`](#v-0-0-0-develop-84) | 2026-12-01 | develop |  |
@@ -25,9 +26,21 @@ _Published automatically._
 | [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.53`](#v-0-0-0-develop-53) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.50`](#v-0-0-0-develop-50) | 2026-10-12 | develop |  |
-| [`0.0.0-develop.46`](#v-0-0-0-develop-46) | 2026-10-10 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-90"></a>
+
+## agri-stack — develop 0.0.0-develop.90 (2026-12-13 <span class="time">10:38 UTC</span>)
+
+_commit `7892361` · changes since 0.0.0-develop.89_
+<!-- build:0.0.0-develop.90 revision:7892361632e527b415a495c071cdff6af7e8dd3e ts:1797158045 -->
+
+**Chart:** [openg2p-agri-composite 0.0.0-develop.90](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.90.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite: pin FastAPI Common 1.4.0 and iam-core 1.5.0 (were develop); version 1.0.0, for the Agri Stack 1.0.0 release ([`7892361`](https://github.com/OpenG2P/agri-stack/commit/7892361632e527b415a495c071cdff6af7e8dd3e))
 
 <a id="v-0-0-0-develop-89"></a>
 
@@ -392,28 +405,6 @@ _commit `efff75d` · changes since 0.0.0-develop.46_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite chart: AGRI_COMPOSITE_CORS_ALLOW_ORIGINS rendered as a JSON list (agriComposite.corsOriginsJson) — the setting is a list, so an empty or plain-URL value stopped the API at start ([`d5e9710`](https://github.com/OpenG2P/agri-stack/commit/d5e9710331e3e42ad283b6e623e34e0017335299))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) agri-exchange: bundle pins commons-base/services 0.0.0-develop.309 (CM develop.65: partner portal, consent_id) and composite 0.0.0-develop.46; README: CM partner portal ([`1f61a14`](https://github.com/OpenG2P/agri-stack/commit/1f61a14cc73914d7f1a7a7bd68ee864c8a8e7335))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) agri-exchange README: CM partner portal in commons-services ([`ea15439`](https://github.com/OpenG2P/agri-stack/commit/ea1543979d947c1b4ea3a819978048ac44b2711b))
-
-<a id="v-0-0-0-develop-46"></a>
-
-## agri-stack — develop 0.0.0-develop.46 (2026-10-10)
-
-_commit `9cc27d3` · changes since 0.0.0-develop.43_
-<!-- build:0.0.0-develop.46 revision:9cc27d3857634160473b36e7aee1c56c6dc1dbc4 ts:1791591353 -->
-
-**Chart:** [openg2p-agri-composite 0.0.0-develop.46](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.46.tgz)
-
-### Summary
-
-- **Major:** Retirement of `e2e.py` in favor of `setup_exchange.py`, which introduces a composite signing key, PM entries, and department CM policies based on published use cases, along with a receipt-trust check.
-- Composite enhancements: Queries now support `message.consent_id` in exchange mode with applied scope rules; the Agri Exchange bundle activates the CM partner portal for reading composite use cases.
-- Console improvements: Detail pages in the composite console now decode their route segments only once, resolving double-encoding issues for API calls. 
-- Test suite updates: Renamed tests to `test_scripts.py` to align with new helper structure.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) scripts: retire e2e.py — shared helpers in partner_kit, new setup_exchange.py (composite signing key, its PM entries, department CM policies from the published use cases, receipt-trust check), tests renamed to test_scripts.py ([`9cc27d3`](https://github.com/OpenG2P/agri-stack/commit/9cc27d3857634160473b36e7aee1c56c6dc1dbc4))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite: queries may carry message.consent_id (exchange mode; scope rules applied to what the exchange CM grants); chart corsAllowOrigins; Agri Exchange bundle turns on the CM partner portal and lets it read the composite's use cases ([`0cbdf0a`](https://github.com/OpenG2P/agri-stack/commit/0cbdf0a5bd3dd55f94aa7163fbd7c81f43eaefe7))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite console: detail pages decode their route segment once (useParams returns it encoded; "loan-profile@1" reached the API double-encoded as "loan-profile%401") ([`310043e`](https://github.com/OpenG2P/agri-stack/commit/310043e242b152b86f86e3e51a01eafdbcc9e2d8))
 
 ---
 
