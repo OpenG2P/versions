@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.109`](#v-0-0-0-develop-109) | 2026-12-13 <span class="time">02:09</span> | develop |  |
 | [`0.0.0-develop.108`](#v-0-0-0-develop-108) | 2026-12-13 <span class="time">00:49</span> | develop |  |
 | [`0.0.0-develop.107`](#v-0-0-0-develop-107) | 2026-12-10 <span class="time">10:19</span> | develop |  |
 | [`0.0.0-develop.106`](#v-0-0-0-develop-106) | 2026-12-10 <span class="time">08:07</span> | develop |  |
@@ -359,6 +360,19 @@ _commit `27c7f19` · changes since 1.1.0_
 - Update version to 1.1.0 in Chart.yaml, pyproject.toml, package.json, and package-lock.json ([`e5a25b4`](https://github.com/OpenG2P/awe/commit/e5a25b441a5d04671b55f035b126c0a0c7ab5632))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-109"></a>
+
+## awe — develop 0.0.0-develop.109 (2026-12-13 <span class="time">02:09 UTC</span>)
+
+_commit `934912d` · changes since 0.0.0-develop.108_
+<!-- build:0.0.0-develop.109 revision:934912dbd7dae04ce5e91851973b1483228d73f5 ts:1797127630 -->
+
+**Chart:** [openg2p-awe 0.0.0-develop.109](https://openg2p.github.io/openg2p-helm/openg2p-awe-0.0.0-develop.109.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin the notification connector 1.0.0 and Keycloak Init 1.3.0 (were develop), for the Agri Stack 1.0.0 release ([`934912d`](https://github.com/OpenG2P/awe/commit/934912dbd7dae04ce5e91851973b1483228d73f5))
 
 <a id="v-0-0-0-develop-108"></a>
 
