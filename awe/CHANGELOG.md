@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.108`](#v-0-0-0-develop-108) | 2026-12-13 <span class="time">00:49</span> | develop |  |
 | [`0.0.0-develop.107`](#v-0-0-0-develop-107) | 2026-12-10 <span class="time">10:19</span> | develop |  |
 | [`0.0.0-develop.106`](#v-0-0-0-develop-106) | 2026-12-10 <span class="time">08:07</span> | develop |  |
 | [`0.0.0-develop.105`](#v-0-0-0-develop-105) | 2026-11-30 | develop |  |
@@ -358,6 +359,19 @@ _commit `27c7f19` · changes since 1.1.0_
 - Update version to 1.1.0 in Chart.yaml, pyproject.toml, package.json, and package-lock.json ([`e5a25b4`](https://github.com/OpenG2P/awe/commit/e5a25b441a5d04671b55f035b126c0a0c7ab5632))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-108"></a>
+
+## awe — develop 0.0.0-develop.108 (2026-12-13 <span class="time">00:49 UTC</span>)
+
+_commit `5df39a6` · changes since 0.0.0-develop.107_
+<!-- build:0.0.0-develop.108 revision:5df39a672175224e809b6ae4cc34b08aaa68125d ts:1796897850 -->
+
+**Chart:** [openg2p-awe 0.0.0-develop.108](https://openg2p.github.io/openg2p-helm/openg2p-awe-0.0.0-develop.108.tgz)
+
+### Changes
+
+- chore: auto-generate OpenAPI spec [skip ci] ([`5df39a6`](https://github.com/OpenG2P/awe/commit/5df39a672175224e809b6ae4cc34b08aaa68125d))
 
 <a id="v-0-0-0-develop-107"></a>
 
