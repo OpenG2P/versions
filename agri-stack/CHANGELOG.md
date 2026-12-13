@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:49</span> | release |  |
 | [`0.0.0-develop.90`](#v-0-0-0-develop-90) | 2026-12-13 <span class="time">10:38</span> | develop |  |
 | [`0.0.0-develop.89`](#v-0-0-0-develop-89) | 2026-12-13 <span class="time">00:50</span> | develop |  |
 | [`0.0.0-develop.86`](#v-0-0-0-develop-86) | 2026-12-07 | develop |  |
@@ -26,6 +27,58 @@ _Published automatically._
 | [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.53`](#v-0-0-0-develop-53) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.50`](#v-0-0-0-develop-50) | 2026-10-12 | develop |  |
+
+# Releases
+
+<a id="v-1-0-0"></a>
+
+## agri-stack 1.0.0 — 2026-12-13 <span class="time">10:49 UTC</span>
+
+<!-- build:1.0.0 revision:7892361632e527b415a495c071cdff6af7e8dd3e ts:1797158045 -->
+
+_commit `7892361` · first release_
+
+**Same artifact as [`0.0.0-develop.90`](#v-0-0-0-develop-90)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-agri-composite 1.0.0](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-1.0.0.tgz)
+
+### Release notes
+
+Agri Stack Composite 1.0.0 (Agri Stack 1.0.0)
+
+First release of the Composite at the Exchange: use cases (consent templates) that combine data from the department registries, the partner API at agri-composite-partner-api.<domain> and the console at agri-composite.<domain>. Pinned: FastAPI Common 1.4.0, iam-core 1.5.0.
+
+### Summary
+
+- **Major:** Composite release 1.0.0 includes significant updates such as new host names for the console and partner API, circuit breaker implementation, and a revamped loan-profile feature with optional livestock data integration.
+- Enhanced testing capabilities: introduced a load test script with stepped concurrency, real signed partner queries, and improved test installation scripts for better validation of configurations and user profiles.
+- API improvements: added plain-language descriptions in loan profiles, refined consent templates, and ensured compliance with CORS policies while maintaining internal APIs off the public host.
+- Dependency management: pinned FastAPI Common to version 1.4.0 and iam-core to 1.5.0 to stabilize the Agri Stack environment.
+- Miscellaneous updates: reduced the size of the Staff Portal tile icon, fixed YAML validation issues in the Composite chart, and made minor documentation updates.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite: pin FastAPI Common 1.4.0 and iam-core 1.5.0 (were develop); version 1.0.0, for the Agri Stack 1.0.0 release ([`7892361`](https://github.com/OpenG2P/agri-stack/commit/7892361632e527b415a495c071cdff6af7e8dd3e))
+- Just to trigger a build ([`7617536`](https://github.com/OpenG2P/agri-stack/commit/76175365c97bd418a02fad74ea1575255e7a486a))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite load test script: stepped concurrency with real signed partner queries (a consent per request), reporting throughput, latency and errors per step ([`48dad94`](https://github.com/OpenG2P/agri-stack/commit/48dad948a0e7eec2211e600ed81f48a25128c70c))
+- Minor comments update. ([`5e6ce30`](https://github.com/OpenG2P/agri-stack/commit/5e6ce30a69773ff9ef43adda363c0bd115039c90))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite: console at agri-composite.&lt;domain&gt; (was agri-composite-console), partner API at agri-composite-partner-api.&lt;domain&gt; (was agri-composite); test script defaults for the new hosts ([`07284b8`](https://github.com/OpenG2P/agri-stack/commit/07284b88786a2607fee25dcdb5dfdab6d9992bb8))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Test script: Partner Management staff API at partner-management-staff-api.&lt;domain&gt; ([`2a70bbe`](https://github.com/OpenG2P/agri-stack/commit/2a70bbe39d961c2469d1c27ce03355c320376152))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) loan-profile: plain-language description (shown to partner staff and the farmer as the consent template's description), crop_year and season details moved to the parameters; Partner Consent Portal in the Composite's API texts ([`72ba0d7`](https://github.com/OpenG2P/agri-stack/commit/72ba0d7a332dbd173fc9b44df7fe970f54ab9b1a))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) loan-profile: plain-language description (shown to partner staff and the farmer as the consent template's description); the crop_year and season details moved to the parameters' descriptions ([`ec9224f`](https://github.com/OpenG2P/agri-stack/commit/ec9224fd7ea155377ee4b78ddb3999871c98b9d5))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff Portal tile icon 5 KB instead of 64 KB (the same image), keeping Commons Services under Rancher's 1 MiB chart limit ([`ec3ddb2`](https://github.com/OpenG2P/agri-stack/commit/ec3ddb2d34b0f00d7efb3a89fc1c9bae9c32d329))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite: circuit breaker per registry (5 failures in a row → unavailable at once for 30 s, then one try); limit on Partner Management key lookups for senders not seen recently (429 sender_lookup_throttled; format check; failed lookups not cached); admin API not routed on the public host; optional PodDisruptionBudget (off by default); tests; OpenAPI regenerated ([`e630a54`](https://github.com/OpenG2P/agri-stack/commit/e630a545bd481274b59835041f64c203692c8368))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite release name composite: uninstall script default, console UI BACKEND_URL example ([`6c37e30`](https://github.com/OpenG2P/agri-stack/commit/6c37e30eb210bea66af315b385a3b5f8c2d62de6))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite chart: questions.yaml valid YAML again (CORS description quoted), so Rancher can read the form ([`0c0d26c`](https://github.com/OpenG2P/agri-stack/commit/0c0d26c99cb88b06d90fce65bbad08964f0a8c01))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) loan-profile 1.1.0: the farmer's animals from the Livestock Registry, as an optional source by the owner's farmer ID (species, breed, sex, birth date); livestock-registry endpoint in values and the Rancher form; install test config lists the Livestock Registry in dept1; tests ([`fc69972`](https://github.com/OpenG2P/agri-stack/commit/fc699720e8c9a2564ac1d3fae786d72ebdc06de0))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite test: FR partner URL in the new hostname form ([`58ae81e`](https://github.com/OpenG2P/agri-stack/commit/58ae81e666bf728b442605eb56abc26a557fcd60))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite: allow_assisted_confirmation from the use-case policy in consent templates and validate limits; tests ([`309febe`](https://github.com/OpenG2P/agri-stack/commit/309febe64cac787da21c0e32844927bf253e2788))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite: only grant check; sends purpose, scopes and policy limits to the Exchange CM; internal consent-templates API kept off the public host; CORS empty by default; test_install: no purposes on use-case policies, internal path checked ([`1c0591a`](https://github.com/OpenG2P/agri-stack/commit/1c0591a76f92b9a8bb300039a17ecf417f07f9b8))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) test_install: Composite key checked in departments' PMs only; response verified against the Composite's JWKS, as partners do ([`f4e5ed8`](https://github.com/OpenG2P/agri-stack/commit/f4e5ed8327634d9381d7e3aec247438f5bf55d74))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite on current fastapi-common: crypto from openg2p_fastapi_common.crypto (CryptoFactory.build, PartnerMgmtKeyStore) ([`441af8f`](https://github.com/OpenG2P/agri-stack/commit/441af8f3a7addfa0f18cd9a447b65804698a04bc))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) test_install: partner portal user created with email, first and last name (Keycloak's required profile); an existing one is completed, password kept ([`aadfabb`](https://github.com/OpenG2P/agri-stack/commit/aadfabba74786eec93578e43c771177e04314d39))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) One install test: scripts/test_install.py with test_install.yaml (namespaces, domains, registries, credentials from config); removed setup_exchange.py, exchange_test.sh, partner_test.py, partner_kit.py; tests ([`48c63fe`](https://github.com/OpenG2P/agri-stack/commit/48c63fe4339dc3174897b35b5eb71d86974aacc7))
 
 # Develop builds
 
