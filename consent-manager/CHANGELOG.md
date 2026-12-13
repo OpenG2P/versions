@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.119`](#v-0-0-0-develop-119) | 2026-12-13 <span class="time">02:07</span> | develop |  |
 | [`0.0.0-develop.118`](#v-0-0-0-develop-118) | 2026-12-11 <span class="time">09:25</span> | develop |  |
 | [`0.0.0-develop.117`](#v-0-0-0-develop-117) | 2026-12-10 <span class="time">08:13</span> | develop |  |
 | [`0.0.0-develop.115`](#v-0-0-0-develop-115) | 2026-12-10 <span class="time">06:37</span> | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.89`](#v-0-0-0-develop-89) | 2026-11-02 | develop |  |
 | [`0.0.0-develop.87`](#v-0-0-0-develop-87) | 2026-10-31 | develop |  |
 | [`0.0.0-develop.86`](#v-0-0-0-develop-86) | 2026-10-28 | develop |  |
-| [`0.0.0-develop.83`](#v-0-0-0-develop-83) | 2026-10-21 | develop |  |
 | [`1.0.3`](#v-1-0-3) | 2026-09-04 | release |  |
 | [`1.0.3-rc.63`](#v-1-0-3-rc-63) | 2026-09-04 | release candidate |  |
 | [`1.0.2`](#v-1-0-2) | 2026-09-01 | release |  |
@@ -333,6 +333,19 @@ _No new commits since 0.0.0-develop.57._
 
 # Develop builds
 
+<a id="v-0-0-0-develop-119"></a>
+
+## consent-manager — develop 0.0.0-develop.119 (2026-12-13 <span class="time">02:07 UTC</span>)
+
+_commit `727bbbc` · changes since 0.0.0-develop.118_
+<!-- build:0.0.0-develop.119 revision:727bbbc29f6a561da26576fb45db5dd6db24a6cb ts:1797127488 -->
+
+**Chart:** [openg2p-consent-manager 0.0.0-develop.119](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.119.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin FastAPI Common 1.4.0 and Keycloak Init 1.3.0 (were develop); version 1.1.0, for the Agri Stack 1.0.0 release ([`727bbbc`](https://github.com/OpenG2P/consent-manager/commit/727bbbc29f6a561da26576fb45db5dd6db24a6cb))
+
 <a id="v-0-0-0-develop-118"></a>
 
 ## consent-manager — develop 0.0.0-develop.118 (2026-12-11 <span class="time">09:25 UTC</span>)
@@ -617,19 +630,6 @@ _commit `efc351c` · changes since 0.0.0-develop.83_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM: staff consent page and revoke on the subject's request (reason recorded); farmer pages removed from the staff console; receipt withdrawal method is a setting ([`efc351c`](https://github.com/OpenG2P/consent-manager/commit/efc351c5132f85c38b0de4e31784ce14accba8ff))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM: partner API routes only JWKS (+ optional token status) publicly; partner policy TTLs in Rancher form; console tabs Consent Approvals / Access Log; partner portal purposes and subject ID types from Master Data code lists ([`6615b6d`](https://github.com/OpenG2P/consent-manager/commit/6615b6d5b74e17e67bda8ddc225de53b072003b6))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Consent token typ renamed to consent-token+jwt (consent-receipt+jwt still recognised, so the Exchange and departments can upgrade separately) ([`054f310`](https://github.com/OpenG2P/consent-manager/commit/054f3109f7b6a01b467954d95a5ea9bb86db78f3))
-
-<a id="v-0-0-0-develop-83"></a>
-
-## consent-manager — develop 0.0.0-develop.83 (2026-10-21)
-
-_commit `b4fe457` · changes since 0.0.0-develop.82_
-<!-- build:0.0.0-develop.83 revision:b4fe45703aa7d488f6595928344a96b1ed984212 ts:1792559331 -->
-
-**Chart:** [openg2p-consent-manager 0.0.0-develop.83](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-0.0.0-develop.83.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) CM: one PM policy per use case (?use_case=, use_case_not_granted); full policy reference (policy_id + kind:key) recorded on decisions, consents and grants; Decisions page shows it and links to PM ([`b4fe457`](https://github.com/OpenG2P/consent-manager/commit/b4fe45703aa7d488f6595928344a96b1ed984212))
 
 ---
 
