@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.1`](#v-1-3-1) | 2026-12-13 <span class="time">12:39</span> | release |  |
 | [`1.3.1-rc.920`](#v-1-3-1-rc-920) | 2026-12-13 <span class="time">12:36</span> | release candidate |  |
 | [`1.3.0`](#v-1-3-0) | 2026-12-13 <span class="time">10:24</span> | release |  |
 | [`1.3.0-rc.919`](#v-1-3-0-rc-919) | 2026-12-13 <span class="time">10:21</span> | release candidate |  |
@@ -65,6 +66,33 @@ _Published automatically._
 | [`1.2.0-rc.434`](#v-1-2-0-rc-434) | 2026-08-28 | release candidate |  |
 
 # Releases
+
+<a id="v-1-3-1"></a>
+
+## registry-platform 1.3.1 — 2026-12-13 <span class="time">12:39 UTC</span>
+
+<!-- build:1.3.1 revision:226a21f45ad62e796be495b6e52238a6be456aa2 ts:1797165099 -->
+
+_commit `226a21f` · changes since release 1.3.0_
+
+**Same artifact as [`1.3.1-rc.920`](#v-1-3-1-rc-920)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-registry 1.3.1](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.1.tgz)
+
+### Release notes
+
+Registry Platform 1.3.1 (Agri Stack 1.0.0)
+
+Pins the Postgres Init image inside the ID Generator subchart to 1.2.0 (ID Generator 1.1.2 runs the postgres-init develop image). Otherwise as 1.3.0.
+
+### Summary
+
+- Dependency management: pinned the Postgres Init image in the ID Generator to version 1.2.0 to ensure compatibility with the Agri Stack 1.0.0 release.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin the Postgres Init image inside ID Generator to 1.2.0 (its chart 1.1.2 runs the postgres-init develop image); version 1.3.1, for the Agri Stack 1.0.0 release ([`226a21f`](https://github.com/OpenG2P/registry-platform/commit/226a21f45ad62e796be495b6e52238a6be456aa2))
 
 <a id="v-1-3-0"></a>
 
