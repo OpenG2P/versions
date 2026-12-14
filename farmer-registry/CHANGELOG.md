@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.467`](#v-0-0-0-develop-467) | 2026-12-14 <span class="time">17:04</span> | develop |  |
 | [`1.4.1`](#v-1-4-1) | 2026-12-13 <span class="time">12:56</span> | release |  |
 | [`0.0.0-develop.466`](#v-0-0-0-develop-466) | 2026-12-13 <span class="time">12:45</span> | develop |  |
 | [`1.4.0`](#v-1-4-0) | 2026-12-13 <span class="time">10:43</span> | release |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.296`](#v-0-0-0-develop-296) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.295`](#v-0-0-0-develop-295) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.294`](#v-0-0-0-develop-294) | 2026-11-26 | develop |  |
-| [`0.0.0-develop.293`](#v-0-0-0-develop-293) | 2026-11-26 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-11-18 | release |  |
 | [`1.2.1-rc.347`](#v-1-2-1-rc-347) | 2026-11-18 | release candidate |  |
 | [`1.2.1-rc.345`](#v-1-2-1-rc-345) | 2026-11-17 | release candidate |  |
@@ -908,6 +908,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-467"></a>
+
+## farmer-registry — develop 0.0.0-develop.467 (2026-12-14 <span class="time">17:04 UTC</span>)
+
+_commit `9844616` · changes since 0.0.0-develop.466_
+<!-- build:0.0.0-develop.467 revision:9844616acbcb495ce58dd38748790fb18b86c349 ts:1797266853 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.467](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.467.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.2 (was 1.3.1, images, chart and UI source); extension version 1.4.2, for the Agri Stack 1.0.1 release ([`9844616`](https://github.com/OpenG2P/farmer-registry/commit/9844616acbcb495ce58dd38748790fb18b86c349))
+
 <a id="v-0-0-0-develop-466"></a>
 
 ## farmer-registry — develop 0.0.0-develop.466 (2026-12-13 <span class="time">12:45 UTC</span>)
@@ -1305,27 +1318,6 @@ _commit `134edc2` · changes since 0.0.0-develop.293_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample herds from the pack's sample animals (openg2p-data samples/animals.json, the Livestock Registry's), with Master Data codes; livestocks.json fixture removed; bulk livestock type and breed as codes; db-seed fetches openg2p-data at build; herd test in checks ([`134edc2`](https://github.com/OpenG2P/farmer-registry/commit/134edc2868753695ef706c01de50655250c2f35e))
-
-<a id="v-0-0-0-develop-293"></a>
-
-## farmer-registry — develop 0.0.0-develop.293 (2026-11-26)
-
-_commit `34d0665` · changes since 0.0.0-develop.290_
-<!-- build:0.0.0-develop.293 revision:34d06659cb5e0171776e2e2e6264d006f7809237 ts:1795680692 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.293](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.293.tgz)
-
-### Summary
-
-- **Major:** Migration to Registry platform 0.0.0-develop.856, introducing significant updates to the underlying architecture.
-- UI enhancements: Integration of staff and agent portal UIs as wrappers on the new registry platform, with updated images in CI and chart configurations.
-- Dashboard management: Streamlined dashboard imports via the platform chart's Job, with removal of the previous dashboards Job and Superset Secret, and defaulting Superset connection to the release name.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.856 ([`34d0665`](https://github.com/OpenG2P/farmer-registry/commit/34d06659cb5e0171776e2e2e6264d006f7809237))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff and agent portal UIs built in this repo: ui/staff-ui (from 1.2) and ui/agent-ui wrappers on registry-platform develop with overrides/; images in CI and the chart ([`5b4458d`](https://github.com/OpenG2P/farmer-registry/commit/5b4458dd465b62f0e696c84d0ffcb4934bb16ab5))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Dashboards imported by the platform chart's Job (registry.dashboards): FR ships only its bundle ConfigMap; own dashboards Job and Superset Secret removed; uninstall defaults the Superset connection to the release name ([`0f5d3c5`](https://github.com/OpenG2P/farmer-registry/commit/0f5d3c544f37afd50be4d620a65bb7fea6914076))
 
 ---
 
