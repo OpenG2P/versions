@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.37`](#v-0-0-0-develop-37) | 2026-12-14 <span class="time">17:04</span> | develop |  |
 | [`0.0.0-develop.34`](#v-0-0-0-develop-34) | 2026-12-14 <span class="time">05:19</span> | develop |  |
 | [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">13:01</span> | release |  |
 | [`0.0.0-develop.33`](#v-0-0-0-develop-33) | 2026-12-13 <span class="time">12:46</span> | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.13`](#v-0-0-0-develop-13) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.10`](#v-0-0-0-develop-10) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.9`](#v-0-0-0-develop-9) | 2026-11-24 | develop |  |
 
 # Releases
 
@@ -109,6 +109,26 @@ First release: the generic reference registry of field agents on Registry Platfo
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`a4f88aa`](https://github.com/OpenG2P/agents-registry/commit/a4f88aa1973c5092803a3c3bdc399096abbe41d5))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-37"></a>
+
+## agents-registry — develop 0.0.0-develop.37 (2026-12-14 <span class="time">17:04 UTC</span>)
+
+_commit `f955519` · changes since 0.0.0-develop.34_
+<!-- build:0.0.0-develop.37 revision:f9555192e8babc831d8cdcbde8eea3086587cc15 ts:1797266853 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.37](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.37.tgz)
+
+### Summary
+
+- Enhancements to user interface: improved readability with human-friendly names for the Agent list and change requests, and updated the agent intake form display in the staff portal menus.
+- Registry updates: pinned Registry Platform to version 1.3.2 and extension version to 1.0.2 for compatibility with Agri Stack 1.0.1 release.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.2 (was 1.3.1, images, chart and UI source); extension version 1.0.2, for the Agri Stack 1.0.1 release ([`f955519`](https://github.com/OpenG2P/agents-registry/commit/f9555192e8babc831d8cdcbde8eea3086587cc15))
+- [G2P-6050](https://openg2p.atlassian.net/browse/G2P-6050) Readable names on the Agent list and in change requests: the generator adds the list columns, the child sections' columns (by field name) and the sections (by section mnemonic) to the registry's translations, and stops if two registers label a field differently ([`d47d13e`](https://github.com/OpenG2P/agents-registry/commit/d47d13e8f142edc60de47bd81993b5410902de6c))
+- [G2P-6040](https://openg2p.atlassian.net/browse/G2P-6040) The agent intake form shows as "Agent Intake Form" (was agent_intake_form) in the staff portal menus: the seed generator adds the intake form's name to the registry's translations ([`b47f3c1`](https://github.com/OpenG2P/agents-registry/commit/b47f3c183473c8096ce3cc486f390d1ed1db0dc1))
 
 <a id="v-0-0-0-develop-34"></a>
 
@@ -389,19 +409,6 @@ _commit `3f82c28` · changes since 0.0.0-develop.9_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Agents Registry theme: teal colours and an illustration of agents at work; admin's theme choice kept on upgrade; existing installs switched once ([`3f82c28`](https://github.com/OpenG2P/agents-registry/commit/3f82c28b4a39c4af6b45a3146f04072ba0b6c8b4))
-
-<a id="v-0-0-0-develop-9"></a>
-
-## agents-registry — develop 0.0.0-develop.9 (2026-11-24)
-
-_commit `1f9c227` · changes since 0.0.0-develop.8_
-<!-- build:0.0.0-develop.9 revision:1f9c227e139cc53a62bf876539c23da968d492f0 ts:1795499995 -->
-
-**Chart:** [openg2p-agents-registry 0.0.0-develop.9](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.9.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Agent ID read-only in the form: no section-editable on a section with a read-only field (it overrode widget-readonly) ([`1f9c227`](https://github.com/OpenG2P/agents-registry/commit/1f9c227e139cc53a62bf876539c23da968d492f0))
 
 ---
 
