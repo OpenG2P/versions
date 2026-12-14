@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:09</span> | release |  |
 | [`0.0.0-develop.79`](#v-0-0-0-develop-79) | 2026-12-14 <span class="time">17:02</span> | develop |  |
 | [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">12:58</span> | release |  |
 | [`0.0.0-develop.74`](#v-0-0-0-develop-74) | 2026-12-13 <span class="time">12:45</span> | develop |  |
@@ -30,6 +31,43 @@ _Published automatically._
 | [`0.0.0-develop.51`](#v-0-0-0-develop-51) | 2026-11-24 | develop |  |
 
 # Releases
+
+<a id="v-1-0-2"></a>
+
+## crop-sown-registry 1.0.2 — 2026-12-14 <span class="time">17:09 UTC</span>
+
+<!-- build:1.0.2 revision:ddfd52b3221eae10cd6d02d0942339588403bdd2 ts:1797266853 -->
+
+_commit `ddfd52b` · changes since release 1.0.1_
+
+**Same artifact as [`0.0.0-develop.79`](#v-0-0-0-develop-79)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-crop-sown-registry 1.0.2](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-1.0.2.tgz)
+
+### Release notes
+
+Crop Sown Registry 1.0.2 (Agri Stack 1.0.1)
+
+On Registry Platform 1.3.2, with its fixes: changing the activity type keeps only the new type's fields ([G2P-6039](https://openg2p.atlassian.net/browse/G2P-6039), [G2P-6047](https://openg2p.atlassian.net/browse/G2P-6047)); approving a change keeps a generated record ID ([G2P-6043](https://openg2p.atlassian.net/browse/G2P-6043)); change requests are listed under the record's current name ([G2P-6051](https://openg2p.atlassian.net/browse/G2P-6051)); recording from a page whose record is not the activity's subject no longer links that record ([G2P-6054](https://openg2p.atlassian.net/browse/G2P-6054)); missing translations no longer flood the browser console ([G2P-6048](https://openg2p.atlassian.net/browse/G2P-6048)); the Staff Portal retries a read on a dropped connection ([G2P-6053](https://openg2p.atlassian.net/browse/G2P-6053)); long values wrap on the crop season page ([G2P-6042](https://openg2p.atlassian.net/browse/G2P-6042)).
+
+Also: the cluster intake form and first tab show readable names ([G2P-6040](https://openg2p.atlassian.net/browse/G2P-6040), [G2P-6042](https://openg2p.atlassian.net/browse/G2P-6042)); the coordinator phone takes a phone number only, and an upgrade script adds the check to existing installs ([G2P-6044](https://openg2p.atlassian.net/browse/G2P-6044)); readable Cluster list column and section names ([G2P-6050](https://openg2p.atlassian.net/browse/G2P-6050)).
+
+### Summary
+
+- **Major:** Registry Platform pinned to version 1.3.2, updating images, chart, and UI source for Agri Stack 1.0.1 release; extension version updated to 1.0.2.
+- Enhancements to user interface: added readable translations for Cluster list and change request fields, improving clarity for users.
+- Integration testing re-enabled with updated test database configuration, ensuring registry theme and configuration tables are included.
+- Validation improvements: Cluster coordinator phone number now accepts a specific format (optional + and 7 to 20 digits), with an upgrade script to enforce this on existing installations while preserving stored numbers.
+- User experience improvements: cluster intake form and record tabs renamed for better clarity in menus and submissions.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.2 (was 1.3.1, images, chart and UI source); extension version 1.0.2, for the Agri Stack 1.0.1 release ([`ddfd52b`](https://github.com/OpenG2P/crop-sown-registry/commit/ddfd52b3221eae10cd6d02d0942339588403bdd2))
+- [G2P-6050](https://openg2p.atlassian.net/browse/G2P-6050) Readable names on the Cluster list and change requests: translations for the list's column fields (Cluster ID, Programme Cluster Code, Cluster Name, Crop, Woreda, Smallholders, Area (ha)) and the Cluster's two sections (Cluster, Location and resources) ([`5e438e4`](https://github.com/OpenG2P/crop-sown-registry/commit/5e438e43c790053388c5ac39a68f19a73e1996e8))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Integration tests start again: the test database also gets the registry theme and configuration tables, which zz-upgrades/registry_theme.sql updates (missing since that script was added on 2026-11-24) ([`75e986e`](https://github.com/OpenG2P/crop-sown-registry/commit/75e986e5951471b334270310cbb8c440e644012a))
+- [G2P-6044](https://openg2p.atlassian.net/browse/G2P-6044) Cluster coordinator phone takes a phone number only: an optional + and 7 to 20 digits or spaces, as in the other registries; an upgrade script adds the check to existing installs (stored numbers kept) ([`a193c3f`](https://github.com/OpenG2P/crop-sown-registry/commit/a193c3f3b854dda622ad39ae0914e7d6caf75811))
+- [G2P-6040](https://openg2p.atlassian.net/browse/G2P-6040) [G2P-6042](https://openg2p.atlassian.net/browse/G2P-6042) The cluster intake form shows as "Cluster Intake Form" (was cluster_intake_form) in the Form Submissions and Intake Forms menus, and the cluster record's first tab as "Cluster details" (was cluster_details_tab): both added to the registry's translations ([`75961b6`](https://github.com/OpenG2P/crop-sown-registry/commit/75961b67c18b843b3b20be6e12c06e3fd8cd5794))
 
 <a id="v-1-0-1"></a>
 
