@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-12-14 <span class="time">17:03</span> | develop |  |
 | [`0.0.0-develop.25`](#v-0-0-0-develop-25) | 2026-12-14 <span class="time">05:18</span> | develop |  |
 | [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">12:59</span> | release |  |
 | [`0.0.0-develop.24`](#v-0-0-0-develop-24) | 2026-12-13 <span class="time">12:47</span> | develop |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.6`](#v-0-0-0-develop-6) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.5`](#v-0-0-0-develop-5) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.4`](#v-0-0-0-develop-4) | 2026-11-26 | develop |  |
-| [`0.0.0-develop.2`](#v-0-0-0-develop-2) | 2026-11-26 | develop |  |
 
 # Releases
 
@@ -110,6 +110,26 @@ First release: the livestock-department registry of animals and their events (va
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample animals read from the pack's samples/animals.json (shared with the Farmer Registry's sample herds) instead of being derived in the loader; animal codes test runs in checks ([`5747ca8`](https://github.com/OpenG2P/live-stock-registry/commit/5747ca802fd268e231e9e8b4c8f94c01f6e62853))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-28"></a>
+
+## live-stock-registry — develop 0.0.0-develop.28 (2026-12-14 <span class="time">17:03 UTC</span>)
+
+_commit `268cc74` · changes since 0.0.0-develop.25_
+<!-- build:0.0.0-develop.28 revision:268cc74e16cf767c751087b3a8b61c5abd4934fe ts:1797266853 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.28](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.28.tgz)
+
+### Summary
+
+- User interface enhancements: improved readability with human-friendly names for Animal and Veterinarian lists, and updated intake form labels in the staff portal menus.
+- Registry updates: pinned Registry Platform to version 1.3.2 and extension version to 1.0.2 for Agri Stack 1.0.1 release, ensuring compatibility and stability.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.2 (was 1.3.1, images, chart and UI source); extension version 1.0.2, for the Agri Stack 1.0.1 release ([`268cc74`](https://github.com/OpenG2P/live-stock-registry/commit/268cc74e16cf767c751087b3a8b61c5abd4934fe))
+- [G2P-6050](https://openg2p.atlassian.net/browse/G2P-6050) Readable names on the Animal and Veterinarian lists and in change requests: the generator adds the list columns (by field name) and the sections (by section mnemonic) to the registry's translations; fields the two lists label differently get one shared name (ID, Name, Area), and the generator stops if a new one has none ([`8864d04`](https://github.com/OpenG2P/live-stock-registry/commit/8864d045c020ca76f86362d7e899e48c7dcba7f7))
+- [G2P-6040](https://openg2p.atlassian.net/browse/G2P-6040) Intake forms show as "Animal Intake Form" and "Veterinarian Intake Form" (were their snake_case mnemonics) in the staff portal menus: the seed generator adds each intake form's name to the registry's translations ([`897285a`](https://github.com/OpenG2P/live-stock-registry/commit/897285a55402d82eddc79968e8e200177d7560a5))
 
 <a id="v-0-0-0-develop-25"></a>
 
@@ -383,28 +403,6 @@ _commit `5747ca8` · changes since 0.0.0-develop.2_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample animals read from the pack's samples/animals.json (shared with the Farmer Registry's sample herds) instead of being derived in the loader; animal codes test runs in checks ([`5747ca8`](https://github.com/OpenG2P/live-stock-registry/commit/5747ca802fd268e231e9e8b4c8f94c01f6e62853))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample Superset dashboards, loaded by default: Livestock Overview, Vaccination and Animal Health, Sales and Deaths on the reporting views (bundle built by scripts/build_dashboards.py, shipped as a ConfigMap for the platform's dashboards Job); occurred_month on lsr_rpt_event; uninstall removes the release's dashboards; tests ([`20ef13f`](https://github.com/OpenG2P/live-stock-registry/commit/20ef13f0853c93332c4a26b46616f31633780a92))
-
-<a id="v-0-0-0-develop-2"></a>
-
-## live-stock-registry — develop 0.0.0-develop.2 (2026-11-26)
-
-_commit `e03d487` · changes since the start (showing the latest 20 commits)_
-<!-- build:0.0.0-develop.2 revision:e03d4879be37c3b845570a653f7f274dbba38bc4 ts:1795684451 -->
-
-**Chart:** [openg2p-livestock-registry 0.0.0-develop.2](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.2.tgz)
-
-### Summary
-
-- **Major:** Introduction of the Livestock Registry feature, including comprehensive animal and veterinarian registers with unique IDs, activity tracking, and consent-based data scopes.
-- Enhanced reporting capabilities with new views and visualizations for livestock activities.
-- Implementation of a staff-ui wrapper to streamline user interactions within the Livestock Registry.
-- Addition of sample data for veterinarians and animals, including images and charts, to facilitate testing and demonstration.
-- Comprehensive testing suite established to ensure functionality and reliability of the new features.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Livestock Registry: Animal register (10-digit Animal ID, owner's Farmer ID and national ID, AWE approvals), Veterinarian register (8-digit Vet ID), LivestockEvent activity register (born, vaccinated, treated, sold, died; each animal's current state); data scopes and DCI output with consent; reporting views; Livestock Registry Theme; staff-ui wrapper; sample vets and animals; images, chart, CI; tests ([`e03d487`](https://github.com/OpenG2P/live-stock-registry/commit/e03d4879be37c3b845570a653f7f274dbba38bc4))
-- Initial commit ([`39ce403`](https://github.com/OpenG2P/live-stock-registry/commit/39ce4033ebb5e648daee66c67ee1d5df045e877b))
 
 ---
 
