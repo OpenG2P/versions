@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:08</span> | release |  |
 | [`0.0.0-develop.37`](#v-0-0-0-develop-37) | 2026-12-14 <span class="time">17:04</span> | develop |  |
 | [`0.0.0-develop.34`](#v-0-0-0-develop-34) | 2026-12-14 <span class="time">05:19</span> | develop |  |
 | [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">13:01</span> | release |  |
@@ -30,6 +31,40 @@ _Published automatically._
 | [`0.0.0-develop.10`](#v-0-0-0-develop-10) | 2026-11-24 | develop |  |
 
 # Releases
+
+<a id="v-1-0-2"></a>
+
+## agents-registry 1.0.2 — 2026-12-14 <span class="time">17:08 UTC</span>
+
+<!-- build:1.0.2 revision:f9555192e8babc831d8cdcbde8eea3086587cc15 ts:1797266853 -->
+
+_commit `f955519` · changes since release 1.0.1_
+
+**Same artifact as [`0.0.0-develop.37`](#v-0-0-0-develop-37)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-agents-registry 1.0.2](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-1.0.2.tgz)
+
+### Release notes
+
+Agents Registry 1.0.2 (Agri Stack 1.0.1)
+
+On Registry Platform 1.3.2, with its fixes: changing the activity type keeps only the new type's fields ([G2P-6039](https://openg2p.atlassian.net/browse/G2P-6039), [G2P-6047](https://openg2p.atlassian.net/browse/G2P-6047)); approving a change keeps a generated record ID ([G2P-6043](https://openg2p.atlassian.net/browse/G2P-6043)); change requests are listed under the record's current name ([G2P-6051](https://openg2p.atlassian.net/browse/G2P-6051)); recording from a page whose record is not the activity's subject no longer links that record ([G2P-6054](https://openg2p.atlassian.net/browse/G2P-6054)); missing translations no longer flood the browser console ([G2P-6048](https://openg2p.atlassian.net/browse/G2P-6048)); the Staff Portal retries a read on a dropped connection ([G2P-6053](https://openg2p.atlassian.net/browse/G2P-6053)); long values wrap on the crop season page ([G2P-6042](https://openg2p.atlassian.net/browse/G2P-6042)).
+
+Also: the intake form shows a readable name ([G2P-6040](https://openg2p.atlassian.net/browse/G2P-6040)); readable Agent list column and section names ([G2P-6050](https://openg2p.atlassian.net/browse/G2P-6050)).
+
+### Summary
+
+- Registry updates: pinned Registry Platform to version 1.3.2 and extension to 1.0.2 for Agri Stack 1.0.1 compatibility.
+- User interface enhancements: improved readability with translated names for the Agent list and change requests, and updated the agent intake form display in the staff portal menus.
+- Documentation improvements: updated README with new links to the Agents Registry's location under the Registry product.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.2 (was 1.3.1, images, chart and UI source); extension version 1.0.2, for the Agri Stack 1.0.1 release ([`f955519`](https://github.com/OpenG2P/agents-registry/commit/f9555192e8babc831d8cdcbde8eea3086587cc15))
+- [G2P-6050](https://openg2p.atlassian.net/browse/G2P-6050) Readable names on the Agent list and in change requests: the generator adds the list columns, the child sections' columns (by field name) and the sections (by section mnemonic) to the registry's translations, and stops if two registers label a field differently ([`d47d13e`](https://github.com/OpenG2P/agents-registry/commit/d47d13e8f142edc60de47bd81993b5410902de6c))
+- [G2P-6040](https://openg2p.atlassian.net/browse/G2P-6040) The agent intake form shows as "Agent Intake Form" (was agent_intake_form) in the staff portal menus: the seed generator adds the intake form's name to the registry's translations ([`b47f3c1`](https://github.com/OpenG2P/agents-registry/commit/b47f3c183473c8096ce3cc486f390d1ed1db0dc1))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) README: docs links to the Agents Registry's new place under the Registry product ([`23bc3b5`](https://github.com/OpenG2P/agents-registry/commit/23bc3b517793c881bfa98a439fddb0a9c103dd63))
 
 <a id="v-1-0-1"></a>
 
