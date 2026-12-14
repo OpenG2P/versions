@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.2-rc.926`](#v-1-3-2-rc-926) | 2026-12-14 <span class="time">16:52</span> | release candidate |  |
 | [`1.3.1`](#v-1-3-1) | 2026-12-13 <span class="time">12:39</span> | release |  |
 | [`1.3.1-rc.920`](#v-1-3-1-rc-920) | 2026-12-13 <span class="time">12:36</span> | release candidate |  |
 | [`1.3.0`](#v-1-3-0) | 2026-12-13 <span class="time">10:24</span> | release |  |
@@ -882,6 +883,32 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-2-rc-926"></a>
+
+## registry-platform 1.3.2-rc.926 — 2026-12-14 <span class="time">16:52 UTC</span>
+
+_commit `18c49c0` · changes since 1.3.1_
+<!-- build:1.3.2-rc.926 revision:18c49c01f2c376c17375cbccff38b06a8e0d65cc ts:1797266820 -->
+
+**Chart:** [openg2p-registry 1.3.2-rc.926](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.2-rc.926.tgz)
+
+### Summary
+
+- **Major:** Version 1.3.2 released for Agri Stack 1.0.1; staff-ui reverted to Registry Widgets 1.2.0 due to CI issues with 1.2.1-dev.0.
+- UI enhancements: Change requests now display under the current record name; long tab and section names wrap correctly; activity register and crop season page titles and values now wrap within cards for better readability.
+- Backend improvements: Approval process retains generated record IDs; console flooding from missing translations resolved; Staff Portal now logs backend call failures with 500 errors and resends dropped connections.
+- Activity register updates: Changing activity types in the Record form now retains only relevant fields; "Filled from" note clarifies the source of values.
+- Dependency updates: Multiple package-lock.json and package.json files modified across ui/agent-ui, ui/staff-ui, and ui/ui-widgets, reflecting updates to six dependencies.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Version 1.3.2, for the Agri Stack 1.0.1 release; staff-ui back on Registry Widgets 1.2.0 (CI moved it to 1.2.1-dev.0 with no widget change, and npm does not serve that version) ([`18c49c0`](https://github.com/OpenG2P/registry-platform/commit/18c49c01f2c376c17375cbccff38b06a8e0d65cc))
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.2.1-dev.0 ([`cad2116`](https://github.com/OpenG2P/registry-platform/commit/cad211667daaa9d7b91284aa91f9c932169d0864))
+- [G2P-6050](https://openg2p.atlassian.net/browse/G2P-6050) [G2P-6051](https://openg2p.atlassian.net/browse/G2P-6051) [G2P-6054](https://openg2p.atlassian.net/browse/G2P-6054) Change requests are listed under the record's current name; recording from a Cluster or Veterinarian page no longer files the activity under that record; long tab and section names wrap in the change request header ([`1301911`](https://github.com/OpenG2P/registry-platform/commit/13019110fe3ffa865d3738d7921fcde47695b52b))
+- [G2P-6043](https://openg2p.atlassian.net/browse/G2P-6043) [G2P-6048](https://openg2p.atlassian.net/browse/G2P-6048) [G2P-6053](https://openg2p.atlassian.net/browse/G2P-6053) Approval keeps a generated record ID; missing translations no longer flood the browser console; the Staff Portal logs why a backend call failed with 500 and resends a read once when its connection was dropped ([`0a1878c`](https://github.com/OpenG2P/registry-platform/commit/0a1878c5dad3deb78f050adcc55ea89737080981))
+- [G2P-6042](https://openg2p.atlassian.net/browse/G2P-6042) Activity register, crop season page: the title and long values wrap inside the card (the season key ran into the timeline, pushing the Close button over it and covering the "Show superseded" checkbox); the card shows labels and the forms' field titles instead of codes and generated names; the timeline's details leave out the season's own farmer, plot and crop and wrap instead of widening the table. The Ethiopian date input's "Use Gregorian" link wraps instead of running into the next field ([`8060f9f`](https://github.com/OpenG2P/registry-platform/commit/8060f9f62b8896f480a11b73d50dbcb4d6646ebf))
+- [G2P-6039](https://openg2p.atlassian.net/browse/G2P-6039) [G2P-6047](https://openg2p.atlassian.net/browse/G2P-6047) Activity register: changing the activity type in the Record form keeps only the fields the new type has (a crop plan's planned seed, fertilisers and expected yield were sent unseen with a Sown entry and refused as additional properties); the "Filled from" note names the type the values came from ([`2e05e2b`](https://github.com/OpenG2P/registry-platform/commit/2e05e2bc34f2cc4be289c76a839fad7ef2916b8c))
 
 <a id="v-1-3-1-rc-920"></a>
 
