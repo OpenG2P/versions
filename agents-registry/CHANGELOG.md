@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.34`](#v-0-0-0-develop-34) | 2026-12-14 <span class="time">05:19</span> | develop |  |
 | [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">13:01</span> | release |  |
 | [`0.0.0-develop.33`](#v-0-0-0-develop-33) | 2026-12-13 <span class="time">12:46</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:48</span> | release |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.10`](#v-0-0-0-develop-10) | 2026-11-24 | develop |  |
 | [`0.0.0-develop.9`](#v-0-0-0-develop-9) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.8`](#v-0-0-0-develop-8) | 2026-11-24 | develop |  |
 
 # Releases
 
@@ -109,6 +109,19 @@ First release: the generic reference registry of field agents on Registry Platfo
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`a4f88aa`](https://github.com/OpenG2P/agents-registry/commit/a4f88aa1973c5092803a3c3bdc399096abbe41d5))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-34"></a>
+
+## agents-registry — develop 0.0.0-develop.34 (2026-12-14 <span class="time">05:19 UTC</span>)
+
+_commit `23bc3b5` · changes since 0.0.0-develop.33_
+<!-- build:0.0.0-develop.34 revision:23bc3b517793c881bfa98a439fddb0a9c103dd63 ts:1797225254 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.34](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.34.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) README: docs links to the Agents Registry's new place under the Registry product ([`23bc3b5`](https://github.com/OpenG2P/agents-registry/commit/23bc3b517793c881bfa98a439fddb0a9c103dd63))
 
 <a id="v-0-0-0-develop-33"></a>
 
@@ -389,19 +402,6 @@ _commit `1f9c227` · changes since 0.0.0-develop.8_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Agent ID read-only in the form: no section-editable on a section with a read-only field (it overrode widget-readonly) ([`1f9c227`](https://github.com/OpenG2P/agents-registry/commit/1f9c227e139cc53a62bf876539c23da968d492f0))
-
-<a id="v-0-0-0-develop-8"></a>
-
-## agents-registry — develop 0.0.0-develop.8 (2026-11-24)
-
-_commit `a29d2e2` · changes since 0.0.0-develop.7_
-<!-- build:0.0.0-develop.8 revision:a29d2e282a24cdf670db752432ad81e5263dbe4b ts:1795495768 -->
-
-**Chart:** [openg2p-agents-registry 0.0.0-develop.8](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.8.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) RP 0.0.0-develop.849: approval policies and demo staff users only with Load Sample Data; templates always uploaded (loadTemplates removed); Master Data token kept in threads ([`a29d2e2`](https://github.com/OpenG2P/agents-registry/commit/a29d2e282a24cdf670db752432ad81e5263dbe4b))
 
 ---
 
