@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:07</span> | release |  |
 | [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-12-14 <span class="time">17:03</span> | develop |  |
 | [`0.0.0-develop.25`](#v-0-0-0-develop-25) | 2026-12-14 <span class="time">05:18</span> | develop |  |
 | [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">12:59</span> | release |  |
@@ -30,6 +31,40 @@ _Published automatically._
 | [`0.0.0-develop.4`](#v-0-0-0-develop-4) | 2026-11-26 | develop |  |
 
 # Releases
+
+<a id="v-1-0-2"></a>
+
+## live-stock-registry 1.0.2 — 2026-12-14 <span class="time">17:07 UTC</span>
+
+<!-- build:1.0.2 revision:268cc74e16cf767c751087b3a8b61c5abd4934fe ts:1797266853 -->
+
+_commit `268cc74` · changes since release 1.0.1_
+
+**Same artifact as [`0.0.0-develop.28`](#v-0-0-0-develop-28)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-livestock-registry 1.0.2](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-1.0.2.tgz)
+
+### Release notes
+
+Livestock Registry 1.0.2 (Agri Stack 1.0.1)
+
+On Registry Platform 1.3.2, with its fixes: changing the activity type keeps only the new type's fields ([G2P-6039](https://openg2p.atlassian.net/browse/G2P-6039), [G2P-6047](https://openg2p.atlassian.net/browse/G2P-6047)); approving a change keeps a generated record ID ([G2P-6043](https://openg2p.atlassian.net/browse/G2P-6043)); change requests are listed under the record's current name ([G2P-6051](https://openg2p.atlassian.net/browse/G2P-6051)); recording from a page whose record is not the activity's subject no longer links that record ([G2P-6054](https://openg2p.atlassian.net/browse/G2P-6054)); missing translations no longer flood the browser console ([G2P-6048](https://openg2p.atlassian.net/browse/G2P-6048)); the Staff Portal retries a read on a dropped connection ([G2P-6053](https://openg2p.atlassian.net/browse/G2P-6053)); long values wrap on the crop season page ([G2P-6042](https://openg2p.atlassian.net/browse/G2P-6042)).
+
+Also: the intake forms show readable names ([G2P-6040](https://openg2p.atlassian.net/browse/G2P-6040)); readable Animal and Veterinarian list column and section names ([G2P-6050](https://openg2p.atlassian.net/browse/G2P-6050)).
+
+### Summary
+
+- Enhancements to user interface: improved readability with named columns for Animal and Veterinarian lists, and updated intake form labels in the staff portal menus.
+- Documentation updates: README now includes links to the Livestock Registry's new location under the Registry product.
+- Dependency management: pinned Registry Platform to version 1.3.2 and updated extension version to 1.0.2 for the Agri Stack 1.0.1 release.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.2 (was 1.3.1, images, chart and UI source); extension version 1.0.2, for the Agri Stack 1.0.1 release ([`268cc74`](https://github.com/OpenG2P/live-stock-registry/commit/268cc74e16cf767c751087b3a8b61c5abd4934fe))
+- [G2P-6050](https://openg2p.atlassian.net/browse/G2P-6050) Readable names on the Animal and Veterinarian lists and in change requests: the generator adds the list columns (by field name) and the sections (by section mnemonic) to the registry's translations; fields the two lists label differently get one shared name (ID, Name, Area), and the generator stops if a new one has none ([`8864d04`](https://github.com/OpenG2P/live-stock-registry/commit/8864d045c020ca76f86362d7e899e48c7dcba7f7))
+- [G2P-6040](https://openg2p.atlassian.net/browse/G2P-6040) Intake forms show as "Animal Intake Form" and "Veterinarian Intake Form" (were their snake_case mnemonics) in the staff portal menus: the seed generator adds each intake form's name to the registry's translations ([`897285a`](https://github.com/OpenG2P/live-stock-registry/commit/897285a55402d82eddc79968e8e200177d7560a5))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) README: docs links to the Livestock Registry's new place under the Registry product ([`47349b9`](https://github.com/OpenG2P/live-stock-registry/commit/47349b9ffc9e1a082e4ea9aa4cfa0c3035686d39))
 
 <a id="v-1-0-1"></a>
 
