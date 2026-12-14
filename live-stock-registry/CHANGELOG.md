@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.25`](#v-0-0-0-develop-25) | 2026-12-14 <span class="time">05:18</span> | develop |  |
 | [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">12:59</span> | release |  |
 | [`0.0.0-develop.24`](#v-0-0-0-develop-24) | 2026-12-13 <span class="time">12:47</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:46</span> | release |  |
@@ -109,6 +110,19 @@ First release: the livestock-department registry of animals and their events (va
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample animals read from the pack's samples/animals.json (shared with the Farmer Registry's sample herds) instead of being derived in the loader; animal codes test runs in checks ([`5747ca8`](https://github.com/OpenG2P/live-stock-registry/commit/5747ca802fd268e231e9e8b4c8f94c01f6e62853))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-25"></a>
+
+## live-stock-registry — develop 0.0.0-develop.25 (2026-12-14 <span class="time">05:18 UTC</span>)
+
+_commit `47349b9` · changes since 0.0.0-develop.24_
+<!-- build:0.0.0-develop.25 revision:47349b9ffc9e1a082e4ea9aa4cfa0c3035686d39 ts:1797225307 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.25](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.25.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) README: docs links to the Livestock Registry's new place under the Registry product ([`47349b9`](https://github.com/OpenG2P/live-stock-registry/commit/47349b9ffc9e1a082e4ea9aa4cfa0c3035686d39))
 
 <a id="v-0-0-0-develop-24"></a>
 
