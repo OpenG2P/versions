@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.4.2`](#v-1-4-2) | 2026-12-14 <span class="time">17:08</span> | release |  |
 | [`0.0.0-develop.467`](#v-0-0-0-develop-467) | 2026-12-14 <span class="time">17:04</span> | develop |  |
 | [`1.4.1`](#v-1-4-1) | 2026-12-13 <span class="time">12:56</span> | release |  |
 | [`0.0.0-develop.466`](#v-0-0-0-develop-466) | 2026-12-13 <span class="time">12:45</span> | develop |  |
@@ -44,6 +45,33 @@ _Published automatically._
 | [`1.2.0`](#v-1-2-0) | 2026-07-25 | release |  |
 
 # Releases
+
+<a id="v-1-4-2"></a>
+
+## farmer-registry 1.4.2 — 2026-12-14 <span class="time">17:08 UTC</span>
+
+<!-- build:1.4.2 revision:9844616acbcb495ce58dd38748790fb18b86c349 ts:1797266853 -->
+
+_commit `9844616` · changes since release 1.4.1_
+
+**Same artifact as [`0.0.0-develop.467`](#v-0-0-0-develop-467)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-farmer-registry 1.4.2](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-1.4.2.tgz)
+
+### Release notes
+
+Farmer Registry 1.4.2 (Agri Stack 1.0.1)
+
+On Registry Platform 1.3.2, with its fixes: changing the activity type keeps only the new type's fields ([G2P-6039](https://openg2p.atlassian.net/browse/G2P-6039), [G2P-6047](https://openg2p.atlassian.net/browse/G2P-6047)); approving a change keeps a generated record ID ([G2P-6043](https://openg2p.atlassian.net/browse/G2P-6043)); change requests are listed under the record's current name ([G2P-6051](https://openg2p.atlassian.net/browse/G2P-6051)); recording from a page whose record is not the activity's subject no longer links that record ([G2P-6054](https://openg2p.atlassian.net/browse/G2P-6054)); missing translations no longer flood the browser console ([G2P-6048](https://openg2p.atlassian.net/browse/G2P-6048)); the Staff Portal retries a read on a dropped connection ([G2P-6053](https://openg2p.atlassian.net/browse/G2P-6053)); long values wrap on the crop season page ([G2P-6042](https://openg2p.atlassian.net/browse/G2P-6042)). Otherwise as 1.4.1.
+
+### Summary
+
+- Dependency updates: pinned Registry Platform to version 1.3.2 and extension to version 1.4.2 for Agri Stack 1.0.1 release.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Pin Registry Platform 1.3.2 (was 1.3.1, images, chart and UI source); extension version 1.4.2, for the Agri Stack 1.0.1 release ([`9844616`](https://github.com/OpenG2P/farmer-registry/commit/9844616acbcb495ce58dd38748790fb18b86c349))
 
 <a id="v-1-4-1"></a>
 
