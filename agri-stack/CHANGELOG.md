@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.0.1`](#v-1-0-1) | 2026-12-15 <span class="time">04:45</span> | release |  |
 | [`0.0.0-develop.92`](#v-0-0-0-develop-92) | 2026-12-15 <span class="time">04:38</span> | develop |  |
 | [`0.0.0-develop.91`](#v-0-0-0-develop-91) | 2026-12-15 <span class="time">04:31</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:49</span> | release |  |
@@ -29,6 +30,36 @@ _Published automatically._
 | [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-10-13 | develop |  |
 
 # Releases
+
+<a id="v-1-0-1"></a>
+
+## agri-stack 1.0.1 — 2026-12-15 <span class="time">04:45 UTC</span>
+
+<!-- build:1.0.1 revision:47da210ded9c3cd1a014e30ef593943893774b4d ts:1797309395 -->
+
+_commit `47da210` · changes since release 1.0.0_
+
+**Same artifact as [`0.0.0-develop.92`](#v-0-0-0-develop-92)** — built from the
+same commit and *promoted* (retagged), not rebuilt. No code changed between them.
+
+**Chart:** [openg2p-agri-composite 1.0.1](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-1.0.1.tgz)
+
+### Release notes
+
+Agri Stack Composite 1.0.1
+
+Fixes: a source whose query template renders a DCI idtype-value query goes to the registry as written (it failed with an internal AttributeError), and one with an empty value is not sent (GitHub issue #7); an upgrade that changes the use cases restarts the API pods, so the change takes effect at once (issue #8). Console UI on Next.js 16.4.6 (was 16.4.0), with updated build tooling. Otherwise as 1.0.0. Pinned: FastAPI Common 1.4.0, iam-core 1.5.0.
+
+### Summary
+
+- **Major:** Upgraded Next.js from 16.4.0 to 16.4.6, enhancing build tooling with updates to cross-spawn, typescript-eslint, and zod, while ensuring npm audit is clean.
+- Composite console improvements: Resolved issues with DCI idtype-value queries to the registry, preventing internal errors and ensuring empty values are not sent; API pods restart on significant use case upgrades.
+- Versioning: Released Composite 1.0.1 as part of Agri Stack 1.0.0, consolidating recent changes and fixes.
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite console: Next.js 16.4.0 → 16.4.6 (with eslint-config-next); build tooling cross-spawn, typescript-eslint (and its minimatch) and zod updated in the lock file; npm audit clean ([`47da210`](https://github.com/OpenG2P/agri-stack/commit/47da210ded9c3cd1a014e30ef593943893774b4d))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite 1.0.1: a source with a DCI idtype-value query goes to the registry as written instead of failing with an internal error, and one with an empty value is not sent (issue #7); an upgrade that changes the use cases restarts the API pods (issue #8); version 1.0.1, for the Agri Stack 1.0.0 release ([`7229ff5`](https://github.com/OpenG2P/agri-stack/commit/7229ff598aa82c64666b38fdfd3c3705edbf6b85))
 
 <a id="v-1-0-0"></a>
 
