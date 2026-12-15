@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.92`](#v-0-0-0-develop-92) | 2026-12-15 <span class="time">04:38</span> | develop |  |
 | [`0.0.0-develop.91`](#v-0-0-0-develop-91) | 2026-12-15 <span class="time">04:31</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:49</span> | release |  |
 | [`0.0.0-develop.90`](#v-0-0-0-develop-90) | 2026-12-13 <span class="time">10:38</span> | develop |  |
@@ -26,7 +27,6 @@ _Published automatically._
 | [`0.0.0-develop.59`](#v-0-0-0-develop-59) | 2026-10-19 | develop |  |
 | [`0.0.0-develop.58`](#v-0-0-0-develop-58) | 2026-10-14 | develop |  |
 | [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-10-13 | develop |  |
-| [`0.0.0-develop.53`](#v-0-0-0-develop-53) | 2026-10-13 | develop |  |
 
 # Releases
 
@@ -81,6 +81,19 @@ First release of the Composite at the Exchange: use cases (consent templates) th
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) One install test: scripts/test_install.py with test_install.yaml (namespaces, domains, registries, credentials from config); removed setup_exchange.py, exchange_test.sh, partner_test.py, partner_kit.py; tests ([`48c63fe`](https://github.com/OpenG2P/agri-stack/commit/48c63fe4339dc3174897b35b5eb71d86974aacc7))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-92"></a>
+
+## agri-stack — develop 0.0.0-develop.92 (2026-12-15 <span class="time">04:38 UTC</span>)
+
+_commit `47da210` · changes since 0.0.0-develop.91_
+<!-- build:0.0.0-develop.92 revision:47da210ded9c3cd1a014e30ef593943893774b4d ts:1797309395 -->
+
+**Chart:** [openg2p-agri-composite 0.0.0-develop.92](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.92.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite console: Next.js 16.4.0 → 16.4.6 (with eslint-config-next); build tooling cross-spawn, typescript-eslint (and its minimatch) and zod updated in the lock file; npm audit clean ([`47da210`](https://github.com/OpenG2P/agri-stack/commit/47da210ded9c3cd1a014e30ef593943893774b4d))
 
 <a id="v-0-0-0-develop-91"></a>
 
@@ -428,27 +441,6 @@ _commit `aa2dfdc` · changes since 0.0.0-develop.53_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite and setup script: "consent token" for the exchange CM's per-registry token in comments, chart descriptions and script messages ([`aa2dfdc`](https://github.com/OpenG2P/agri-stack/commit/aa2dfdc71cfcb2dba5ab8a87bc86451681d509d8))
-
-<a id="v-0-0-0-develop-53"></a>
-
-## agri-stack — develop 0.0.0-develop.53 (2026-10-13)
-
-_commit `2584627` · changes since 0.0.0-develop.50_
-<!-- build:0.0.0-develop.53 revision:2584627fcf52f5ef3f5dc357ce67dcf03aac1367 ts:1791856171 -->
-
-**Chart:** [openg2p-agri-composite 0.0.0-develop.53](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.53.tgz)
-
-### Summary
-
-- **Major:** Removal of the helmfile-based Agri Exchange bundle; manual installation in Rancher is now required.
-- New features: Default consent mode set to "exchange" in the composite chart, with updated README for clarity on the Agri Stack use case.
-- Testing enhancements: Introduction of `setup_exchange.py` for idempotent setup, along with new options in `partner_test.py` for automated testing and setup configurations.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite chart comment: exchange is the default consent mode; README title "Agri Stack use-case composite" ([`2584627`](https://github.com/OpenG2P/agri-stack/commit/2584627fcf52f5ef3f5dc357ce67dcf03aac1367))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) scripts/exchange_test.sh: one shot after installing an exchange — setup_exchange.py (idempotent), PM/CM admin secrets from the cluster, partner_test.py --auto-approve; --dry-run, --setup-only, --test-only, --consent-id ([`7d125b9`](https://github.com/OpenG2P/agri-stack/commit/7d125b994f59005dbd85f433d86100a5f06b3e5f))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) remove the helmfile-based Agri Exchange bundle (deploy/); the exchange is installed by hand in Rancher for now ([`caadf5d`](https://github.com/OpenG2P/agri-stack/commit/caadf5d69ed37b5cbaf4407fe573768681502f56))
 
 ---
 
