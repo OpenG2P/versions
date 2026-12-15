@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.91`](#v-0-0-0-develop-91) | 2026-12-15 <span class="time">04:31</span> | develop |  |
 | [`1.0.0`](#v-1-0-0) | 2026-12-13 <span class="time">10:49</span> | release |  |
 | [`0.0.0-develop.90`](#v-0-0-0-develop-90) | 2026-12-13 <span class="time">10:38</span> | develop |  |
 | [`0.0.0-develop.89`](#v-0-0-0-develop-89) | 2026-12-13 <span class="time">00:50</span> | develop |  |
@@ -26,7 +27,6 @@ _Published automatically._
 | [`0.0.0-develop.58`](#v-0-0-0-develop-58) | 2026-10-14 | develop |  |
 | [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-10-13 | develop |  |
 | [`0.0.0-develop.53`](#v-0-0-0-develop-53) | 2026-10-13 | develop |  |
-| [`0.0.0-develop.50`](#v-0-0-0-develop-50) | 2026-10-12 | develop |  |
 
 # Releases
 
@@ -81,6 +81,19 @@ First release of the Composite at the Exchange: use cases (consent templates) th
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) One install test: scripts/test_install.py with test_install.yaml (namespaces, domains, registries, credentials from config); removed setup_exchange.py, exchange_test.sh, partner_test.py, partner_kit.py; tests ([`48c63fe`](https://github.com/OpenG2P/agri-stack/commit/48c63fe4339dc3174897b35b5eb71d86974aacc7))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-91"></a>
+
+## agri-stack — develop 0.0.0-develop.91 (2026-12-15 <span class="time">04:31 UTC</span>)
+
+_commit `7229ff5` · changes since 0.0.0-develop.90_
+<!-- build:0.0.0-develop.91 revision:7229ff598aa82c64666b38fdfd3c3705edbf6b85 ts:1797308927 -->
+
+**Chart:** [openg2p-agri-composite 0.0.0-develop.91](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.91.tgz)
+
+### Changes
+
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Composite 1.0.1: a source with a DCI idtype-value query goes to the registry as written instead of failing with an internal error, and one with an empty value is not sent (issue #7); an upgrade that changes the use cases restarts the API pods (issue #8); version 1.0.1, for the Agri Stack 1.0.0 release ([`7229ff5`](https://github.com/OpenG2P/agri-stack/commit/7229ff598aa82c64666b38fdfd3c3705edbf6b85))
 
 <a id="v-0-0-0-develop-90"></a>
 
@@ -436,28 +449,6 @@ _commit `2584627` · changes since 0.0.0-develop.50_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite chart comment: exchange is the default consent mode; README title "Agri Stack use-case composite" ([`2584627`](https://github.com/OpenG2P/agri-stack/commit/2584627fcf52f5ef3f5dc357ce67dcf03aac1367))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) scripts/exchange_test.sh: one shot after installing an exchange — setup_exchange.py (idempotent), PM/CM admin secrets from the cluster, partner_test.py --auto-approve; --dry-run, --setup-only, --test-only, --consent-id ([`7d125b9`](https://github.com/OpenG2P/agri-stack/commit/7d125b994f59005dbd85f433d86100a5f06b3e5f))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) remove the helmfile-based Agri Exchange bundle (deploy/); the exchange is installed by hand in Rancher for now ([`caadf5d`](https://github.com/OpenG2P/agri-stack/commit/caadf5d69ed37b5cbaf4407fe573768681502f56))
-
-<a id="v-0-0-0-develop-50"></a>
-
-## agri-stack — develop 0.0.0-develop.50 (2026-10-12)
-
-_commit `efff75d` · changes since 0.0.0-develop.46_
-<!-- build:0.0.0-develop.50 revision:efff75d411d8d351410ba2af84593447bde3db68 ts:1791770960 -->
-
-**Chart:** [openg2p-agri-composite 0.0.0-develop.50](https://openg2p.github.io/openg2p-helm/openg2p-agri-composite-0.0.0-develop.50.tgz)
-
-### Summary
-
-- Composite chart updates: introduced consent mode exchange with passthrough opt-in, and enhanced CORS configuration to render as a JSON list, addressing API startup issues with empty or plain-URL values.
-- Dependency management: pinned commons-base/services to version 0.0.0-develop.309 and composite to 0.0.0-develop.46 to ensure compatibility with the CM partner portal and consent_id.
-- Documentation improvements: updated README to include details about the CM partner portal integration in commons-services.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite chart defaults for the exchange: consent mode exchange (passthrough opt-in), exchange CM URL http://commons-services-cm-partner-api, CORS origin the CM partner portal (new Rancher field); CORS rendered as a JSON list ([`efff75d`](https://github.com/OpenG2P/agri-stack/commit/efff75d411d8d351410ba2af84593447bde3db68))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) composite chart: AGRI_COMPOSITE_CORS_ALLOW_ORIGINS rendered as a JSON list (agriComposite.corsOriginsJson) — the setting is a list, so an empty or plain-URL value stopped the API at start ([`d5e9710`](https://github.com/OpenG2P/agri-stack/commit/d5e9710331e3e42ad283b6e623e34e0017335299))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) agri-exchange: bundle pins commons-base/services 0.0.0-develop.309 (CM develop.65: partner portal, consent_id) and composite 0.0.0-develop.46; README: CM partner portal ([`1f61a14`](https://github.com/OpenG2P/agri-stack/commit/1f61a14cc73914d7f1a7a7bd68ee864c8a8e7335))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) agri-exchange README: CM partner portal in commons-services ([`ea15439`](https://github.com/OpenG2P/agri-stack/commit/ea1543979d947c1b4ea3a819978048ac44b2711b))
 
 ---
 
