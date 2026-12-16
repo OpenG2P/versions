@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.3-rc.927`](#v-1-3-3-rc-927) | 2026-12-16 <span class="time">10:45</span> | release candidate |  |
 | [`1.3.2`](#v-1-3-2) | 2026-12-14 <span class="time">16:55</span> | release |  |
 | [`1.3.2-rc.926`](#v-1-3-2-rc-926) | 2026-12-14 <span class="time">16:52</span> | release candidate |  |
 | [`1.3.1`](#v-1-3-1) | 2026-12-13 <span class="time">12:39</span> | release |  |
@@ -920,6 +921,19 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-3-rc-927"></a>
+
+## registry-platform 1.3.3-rc.927 — 2026-12-16 <span class="time">10:45 UTC</span>
+
+_commit `4fbcda4` · changes since 1.3.2_
+<!-- build:1.3.3-rc.927 revision:4fbcda475180923089d3b366de79439df6167167 ts:1797417637 -->
+
+**Chart:** [openg2p-registry 1.3.3-rc.927](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.3-rc.927.tgz)
+
+### Changes
+
+- [G2P-6059](https://openg2p.atlassian.net/browse/G2P-6059) [G2P-6060](https://openg2p.atlassian.net/browse/G2P-6060) [G2P-6061](https://openg2p.atlassian.net/browse/G2P-6061) [G2P-6062](https://openg2p.atlassian.net/browse/G2P-6062) [G2P-6063](https://openg2p.atlassian.net/browse/G2P-6063) [G2P-6064](https://openg2p.atlassian.net/browse/G2P-6064) Activity registers: an activity type can require its prior types to be verified (a prior awaiting verification otherwise warns); a rejected once-only activity must be corrected or voided before another of its type; rule messages name activities by display name; each context close, reopen and replacement is kept in a status history (get_context_status_history); staff portal: status filter and Columns menu on Current state, status history and unavailable once-only types on a context's page; Change Request card shows Attached Documents only when there are documents; sample corrections are verified again ([`4fbcda4`](https://github.com/OpenG2P/registry-platform/commit/4fbcda475180923089d3b366de79439df6167167))
 
 <a id="v-1-3-2-rc-926"></a>
 
