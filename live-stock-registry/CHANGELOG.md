@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-12-17 <span class="time">10:05</span> | develop |  |
 | [`0.0.0-develop.30`](#v-0-0-0-develop-30) | 2026-12-17 <span class="time">01:28</span> | develop |  |
 | [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:07</span> | release |  |
 | [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-12-14 <span class="time">17:03</span> | develop |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.8`](#v-0-0-0-develop-8) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.7`](#v-0-0-0-develop-7) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.6`](#v-0-0-0-develop-6) | 2026-11-29 | develop |  |
-| [`0.0.0-develop.5`](#v-0-0-0-develop-5) | 2026-11-28 | develop |  |
 
 # Releases
 
@@ -145,6 +145,19 @@ First release: the livestock-department registry of animals and their events (va
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample animals read from the pack's samples/animals.json (shared with the Farmer Registry's sample herds) instead of being derived in the loader; animal codes test runs in checks ([`5747ca8`](https://github.com/OpenG2P/live-stock-registry/commit/5747ca802fd268e231e9e8b4c8f94c01f6e62853))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-31"></a>
+
+## live-stock-registry — develop 0.0.0-develop.31 (2026-12-17 <span class="time">10:05 UTC</span>)
+
+_commit `c578e30` · changes since 0.0.0-develop.30_
+<!-- build:0.0.0-develop.31 revision:c578e301dbc4b3aa5de0fcec46b230df07e0b8f4 ts:1797492714 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.31](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.31.tgz)
+
+### Changes
+
+- [G2P-6066](https://openg2p.atlassian.net/browse/G2P-6066) Bumped up RP to 1.3.3-rc.929 (images and chart); the same vaccination, the same treatment, or a sale can no longer be recorded twice on one day for an animal ([`c578e30`](https://github.com/OpenG2P/live-stock-registry/commit/c578e301dbc4b3aa5de0fcec46b230df07e0b8f4))
 
 <a id="v-0-0-0-develop-30"></a>
 
@@ -426,19 +439,6 @@ _commit `08a794d` · changes since 0.0.0-develop.5_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry Connector on by default (Redis DB 4); registry platform develop.859 ([`08a794d`](https://github.com/OpenG2P/live-stock-registry/commit/08a794d9f29fd496bce07a1169fa9de53f081421))
-
-<a id="v-0-0-0-develop-5"></a>
-
-## live-stock-registry — develop 0.0.0-develop.5 (2026-11-28)
-
-_commit `77f787a` · changes since 0.0.0-develop.4_
-<!-- build:0.0.0-develop.5 revision:77f787a3b26ecfe3ff7e10d3e9498e1c620bfb46 ts:1795831275 -->
-
-**Chart:** [openg2p-livestock-registry 0.0.0-develop.5](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.5.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`77f787a`](https://github.com/OpenG2P/live-stock-registry/commit/77f787a3b26ecfe3ff7e10d3e9498e1c620bfb46))
 
 ---
 
