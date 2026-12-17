@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.3-rc.928`](#v-1-3-3-rc-928) | 2026-12-17 <span class="time">01:21</span> | release candidate |  |
 | [`1.3.3-rc.927`](#v-1-3-3-rc-927) | 2026-12-16 <span class="time">10:45</span> | release candidate |  |
 | [`1.3.2`](#v-1-3-2) | 2026-12-14 <span class="time">16:55</span> | release |  |
 | [`1.3.2-rc.926`](#v-1-3-2-rc-926) | 2026-12-14 <span class="time">16:52</span> | release candidate |  |
@@ -921,6 +922,19 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-3-rc-928"></a>
+
+## registry-platform 1.3.3-rc.928 — 2026-12-17 <span class="time">01:21 UTC</span>
+
+_commit `5d8cd2a` · changes since 1.3.3-rc.927_
+<!-- build:1.3.3-rc.928 revision:5d8cd2a4f367d51ac0484854f6df7125f05cb78f ts:1797419014 -->
+
+**Chart:** [openg2p-registry 1.3.3-rc.928](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.3-rc.928.tgz)
+
+### Changes
+
+- [G2P-6052](https://openg2p.atlassian.net/browse/G2P-6052) Activity registers: rejecting a correction voids it and makes the activity it corrected current again, verification included; a current-state column the register no longer fills goes back to its default instead of keeping a figure that stopped applying; staff portal: warnings on a rejected or inactive activity are no longer labelled "Accepted with warnings", and the correction form says what a rejection does ([`5d8cd2a`](https://github.com/OpenG2P/registry-platform/commit/5d8cd2a4f367d51ac0484854f6df7125f05cb78f))
 
 <a id="v-1-3-3-rc-927"></a>
 
