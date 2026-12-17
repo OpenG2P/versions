@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.38`](#v-0-0-0-develop-38) | 2026-12-17 <span class="time">01:29</span> | develop |  |
 | [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:08</span> | release |  |
 | [`0.0.0-develop.37`](#v-0-0-0-develop-37) | 2026-12-14 <span class="time">17:04</span> | develop |  |
 | [`0.0.0-develop.34`](#v-0-0-0-develop-34) | 2026-12-14 <span class="time">05:19</span> | develop |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.14`](#v-0-0-0-develop-14) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.13`](#v-0-0-0-develop-13) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-11-26 | develop |  |
-| [`0.0.0-develop.10`](#v-0-0-0-develop-10) | 2026-11-24 | develop |  |
 
 # Releases
 
@@ -144,6 +144,19 @@ First release: the generic reference registry of field agents on Registry Platfo
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`a4f88aa`](https://github.com/OpenG2P/agents-registry/commit/a4f88aa1973c5092803a3c3bdc399096abbe41d5))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-38"></a>
+
+## agents-registry — develop 0.0.0-develop.38 (2026-12-17 <span class="time">01:29 UTC</span>)
+
+_commit `e568cd0` · changes since 0.0.0-develop.37_
+<!-- build:0.0.0-develop.38 revision:e568cd02c1bf651dd3285987f80a11e582b77b8b ts:1797470601 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.38](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.38.tgz)
+
+### Changes
+
+- [G2P-6052](https://openg2p.atlassian.net/browse/G2P-6052) [G2P-6059](https://openg2p.atlassian.net/browse/G2P-6059) [G2P-6060](https://openg2p.atlassian.net/browse/G2P-6060) [G2P-6061](https://openg2p.atlassian.net/browse/G2P-6061) [G2P-6062](https://openg2p.atlassian.net/browse/G2P-6062) [G2P-6063](https://openg2p.atlassian.net/browse/G2P-6063) [G2P-6064](https://openg2p.atlassian.net/browse/G2P-6064) Bumped up RP to 1.3.3-rc.928 (images and chart), staff portal UI built from RP branch 1.3 (was the 1.3.2 tag): activity types can require verified prior types, a rejected once-only activity must be corrected or voided first, rule messages use display names, context status history, a rejected correction restores the activity it corrected, current-state figures that no longer apply are cleared; staff portal: status filter and Columns menu on Current state, status history on a context page, Attached Documents shown only when a change request has documents ([`e568cd0`](https://github.com/OpenG2P/agents-registry/commit/e568cd02c1bf651dd3285987f80a11e582b77b8b))
 
 <a id="v-0-0-0-develop-37"></a>
 
@@ -431,19 +444,6 @@ _commit `6c180ff` · changes since 0.0.0-develop.10_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.856 ([`6c180ff`](https://github.com/OpenG2P/agents-registry/commit/6c180ffa2b456fdadb5afd814f938302e8c3870a))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff and agent portal UIs built in this repo: ui/staff-ui (from 1.2) and ui/agent-ui wrappers on registry-platform develop with overrides/; images in CI and the chart ([`5c1ca49`](https://github.com/OpenG2P/agents-registry/commit/5c1ca491182b778166ecb15375fa738961d1f453))
-
-<a id="v-0-0-0-develop-10"></a>
-
-## agents-registry — develop 0.0.0-develop.10 (2026-11-24)
-
-_commit `3f82c28` · changes since 0.0.0-develop.9_
-<!-- build:0.0.0-develop.10 revision:3f82c28b4a39c4af6b45a3146f04072ba0b6c8b4 ts:1795514880 -->
-
-**Chart:** [openg2p-agents-registry 0.0.0-develop.10](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.10.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Agents Registry theme: teal colours and an illustration of agents at work; admin's theme choice kept on upgrade; existing installs switched once ([`3f82c28`](https://github.com/OpenG2P/agents-registry/commit/3f82c28b4a39c4af6b45a3146f04072ba0b6c8b4))
 
 ---
 
