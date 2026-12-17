@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.85`](#v-0-0-0-develop-85) | 2026-12-17 <span class="time">10:07</span> | develop |  |
 | [`0.0.0-develop.83`](#v-0-0-0-develop-83) | 2026-12-17 <span class="time">01:27</span> | develop |  |
 | [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:09</span> | release |  |
 | [`0.0.0-develop.79`](#v-0-0-0-develop-79) | 2026-12-14 <span class="time">17:02</span> | develop |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.56`](#v-0-0-0-develop-56) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.55`](#v-0-0-0-develop-55) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-11-26 | develop |  |
-| [`0.0.0-develop.52`](#v-0-0-0-develop-52) | 2026-11-24 | develop |  |
 
 # Releases
 
@@ -148,6 +148,25 @@ First release: the crops-department registry of crops sown, an activity register
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.856 ([`dcaa791`](https://github.com/OpenG2P/crop-sown-registry/commit/dcaa7915cf5526372a8bfc9673643fb8eaf38cca))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-85"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.85 (2026-12-17 <span class="time">10:07 UTC</span>)
+
+_commit `c205bba` · changes since 0.0.0-develop.83_
+<!-- build:0.0.0-develop.85 revision:c205bba1651a8ebd1ed1cd8ebb601f0d9e7b8f61 ts:1797501210 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.85](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.85.tgz)
+
+### Summary
+
+- **Major:** Updated RP to version 1.3.3-rc.929, enforcing unique daily records for growth, pest, disease, or weed reports per growth stage, agent, or cause.
+- Documentation cleanup: Removed outdated links to the agri-stack repository, streamlining the README to focus solely on the registry's name and documentation link.
+
+### Changes
+
+- [G2P-6067](https://openg2p.atlassian.net/browse/G2P-6067) README: only the registry's name and a link to its documentation, as in the other registries; the old links into the agri-stack repository are gone ([`c205bba`](https://github.com/OpenG2P/crop-sown-registry/commit/c205bba1651a8ebd1ed1cd8ebb601f0d9e7b8f61))
+- [G2P-6066](https://openg2p.atlassian.net/browse/G2P-6066) Bumped up RP to 1.3.3-rc.929 (images and chart); growth observed, pest, disease or weed reported and crop damage reported can no longer be recorded twice on one day for the same growth stage, agent or cause ([`20385e4`](https://github.com/OpenG2P/crop-sown-registry/commit/20385e4608aee6e95eb0eb87040bf348862f5670))
 
 <a id="v-0-0-0-develop-83"></a>
 
@@ -450,19 +469,6 @@ _commit `dcaa791` · changes since 0.0.0-develop.52_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.856 ([`dcaa791`](https://github.com/OpenG2P/crop-sown-registry/commit/dcaa7915cf5526372a8bfc9673643fb8eaf38cca))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff and agent portal UIs built in this repo: ui/staff-ui (from 1.2) and ui/agent-ui wrappers on registry-platform develop with overrides/; images in CI and the chart ([`cb11d98`](https://github.com/OpenG2P/crop-sown-registry/commit/cb11d98d39c982a813ebc11aeb39ea8b092cff60))
-
-<a id="v-0-0-0-develop-52"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.52 (2026-11-24)
-
-_commit `d656c18` · changes since 0.0.0-develop.51_
-<!-- build:0.0.0-develop.52 revision:d656c18bc1baa4aba1519b2067d86d3d7b431148 ts:1795514908 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.52](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.52.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Crop Sown Registry theme: green colours and a crop-field illustration; admin's theme choice kept on upgrade; existing installs switched once ([`d656c18`](https://github.com/OpenG2P/crop-sown-registry/commit/d656c18bc1baa4aba1519b2067d86d3d7b431148))
 
 ---
 
