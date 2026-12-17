@@ -1,8 +1,8 @@
-# agri-stack
+# open-agri-stack
 
 _Published automatically._
 
-**Repository:** [github.com/OpenG2P/agri-stack](https://github.com/OpenG2P/agri-stack) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
+**Repository:** [github.com/OpenG2P/open-agri-stack](https://github.com/OpenG2P/open-agri-stack) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |

@@ -11,7 +11,6 @@ See the **[versioning & CI docs](https://docs.openg2p.org/operations/deployment/
 ### Services
 
 - **[agents-registry](./agents-registry/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/agents-registry)
-- **[agri-stack](./agri-stack/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/agri-stack)
 - **[audit-manager](./audit-manager/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/audit-manager)
 - **[awe](./awe/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/awe)
 - **[commons](./commons/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/commons)
@@ -31,6 +30,7 @@ See the **[versioning & CI docs](https://docs.openg2p.org/operations/deployment/
 - **[mowsa-nsr](./mowsa-nsr/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/mowsa-nsr)
 - **[mowsa-nsr-data](./mowsa-nsr-data/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/mowsa-nsr-data)
 - **[national-social-registry](./national-social-registry/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/national-social-registry)
+- **[open-agri-stack](./open-agri-stack/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/open-agri-stack)
 - **[openg2p-registry-dr-hh-extensions](./openg2p-registry-dr-hh-extensions/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/openg2p-registry-dr-hh-extensions)
 - **[partner-management](./partner-management/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/partner-management)
 - **[pbms](./pbms/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/pbms)
