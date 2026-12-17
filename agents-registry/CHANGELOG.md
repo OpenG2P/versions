@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.39`](#v-0-0-0-develop-39) | 2026-12-17 <span class="time">10:06</span> | develop |  |
 | [`0.0.0-develop.38`](#v-0-0-0-develop-38) | 2026-12-17 <span class="time">01:29</span> | develop |  |
 | [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:08</span> | release |  |
 | [`0.0.0-develop.37`](#v-0-0-0-develop-37) | 2026-12-14 <span class="time">17:04</span> | develop |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.15`](#v-0-0-0-develop-15) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.14`](#v-0-0-0-develop-14) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.13`](#v-0-0-0-develop-13) | 2026-11-28 | develop |  |
-| [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-11-26 | develop |  |
 
 # Releases
 
@@ -144,6 +144,19 @@ First release: the generic reference registry of field agents on Registry Platfo
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`a4f88aa`](https://github.com/OpenG2P/agents-registry/commit/a4f88aa1973c5092803a3c3bdc399096abbe41d5))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-39"></a>
+
+## agents-registry — develop 0.0.0-develop.39 (2026-12-17 <span class="time">10:06 UTC</span>)
+
+_commit `8a8c4f2` · changes since 0.0.0-develop.38_
+<!-- build:0.0.0-develop.39 revision:8a8c4f2645b2a373a33e1f866a193b06419daa8c ts:1797492714 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.39](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.39.tgz)
+
+### Changes
+
+- [G2P-6066](https://openg2p.atlassian.net/browse/G2P-6066) Bumped up RP to 1.3.3-rc.929 (images and chart); the same training course or certification can no longer be recorded twice on one day for an agent ([`8a8c4f2`](https://github.com/OpenG2P/agents-registry/commit/8a8c4f2645b2a373a33e1f866a193b06419daa8c))
 
 <a id="v-0-0-0-develop-38"></a>
 
@@ -424,26 +437,6 @@ _commit `a4f88aa` · changes since 0.0.0-develop.12_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`a4f88aa`](https://github.com/OpenG2P/agents-registry/commit/a4f88aa1973c5092803a3c3bdc399096abbe41d5))
-
-<a id="v-0-0-0-develop-12"></a>
-
-## agents-registry — develop 0.0.0-develop.12 (2026-11-26)
-
-_commit `6c180ff` · changes since 0.0.0-develop.10_
-<!-- build:0.0.0-develop.12 revision:6c180ffa2b456fdadb5afd814f938302e8c3870a ts:1795680709 -->
-
-**Chart:** [openg2p-agents-registry 0.0.0-develop.12](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.12.tgz)
-
-### Summary
-
-- **Major:** Integration of staff and agent portal UIs into the registry platform, with versioning updates and CI image support.
-- Enhanced CI/CD processes with updated chart configurations for better deployment management.
-- Registry platform version updated to 0.0.0-develop.856, reflecting ongoing development and feature enhancements.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.856 ([`6c180ff`](https://github.com/OpenG2P/agents-registry/commit/6c180ffa2b456fdadb5afd814f938302e8c3870a))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff and agent portal UIs built in this repo: ui/staff-ui (from 1.2) and ui/agent-ui wrappers on registry-platform develop with overrides/; images in CI and the chart ([`5c1ca49`](https://github.com/OpenG2P/agents-registry/commit/5c1ca491182b778166ecb15375fa738961d1f453))
 
 ---
 
