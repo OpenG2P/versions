@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.83`](#v-0-0-0-develop-83) | 2026-12-17 <span class="time">01:27</span> | develop |  |
 | [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:09</span> | release |  |
 | [`0.0.0-develop.79`](#v-0-0-0-develop-79) | 2026-12-14 <span class="time">17:02</span> | develop |  |
 | [`1.0.1`](#v-1-0-1) | 2026-12-13 <span class="time">12:58</span> | release |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.55`](#v-0-0-0-develop-55) | 2026-11-28 | develop |  |
 | [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-11-26 | develop |  |
 | [`0.0.0-develop.52`](#v-0-0-0-develop-52) | 2026-11-24 | develop |  |
-| [`0.0.0-develop.51`](#v-0-0-0-develop-51) | 2026-11-24 | develop |  |
 
 # Releases
 
@@ -148,6 +148,29 @@ First release: the crops-department registry of crops sown, an activity register
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.856 ([`dcaa791`](https://github.com/OpenG2P/crop-sown-registry/commit/dcaa7915cf5526372a8bfc9673643fb8eaf38cca))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-83"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.83 (2026-12-17 <span class="time">01:27 UTC</span>)
+
+_commit `3d7eab3` · changes since 0.0.0-develop.79_
+<!-- build:0.0.0-develop.83 revision:3d7eab38f6beb0805ab990558a8ffc58c07f5358 ts:1797470603 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.83](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.83.tgz)
+
+### Summary
+
+- **Major:** Updated Registry Platform to version 1.3.3-rc.928, introducing significant changes to activity management, including requirements for verified prior types and handling of rejected activities.
+- Enhanced staff portal functionality: added status filter and Columns menu for Current state, improved context status history display, and conditional visibility for Attached Documents based on change requests.
+- Improved data integrity: enforced verification of sowings before harvests, ensuring that rejected corrections maintain accurate activity records and that voided harvests do not retain figures.
+- Comprehensive testing enhancements: implemented tests for verifying sowings prior to harvests and validating the context status history table.
+
+### Changes
+
+- [G2P-6052](https://openg2p.atlassian.net/browse/G2P-6052) [G2P-6059](https://openg2p.atlassian.net/browse/G2P-6059) [G2P-6060](https://openg2p.atlassian.net/browse/G2P-6060) [G2P-6061](https://openg2p.atlassian.net/browse/G2P-6061) [G2P-6062](https://openg2p.atlassian.net/browse/G2P-6062) [G2P-6063](https://openg2p.atlassian.net/browse/G2P-6063) [G2P-6064](https://openg2p.atlassian.net/browse/G2P-6064) Bumped up RP to 1.3.3-rc.928 (images and chart), staff portal UI built from RP branch 1.3 (was the 1.3.2 tag): activity types can require verified prior types, a rejected once-only activity must be corrected or voided first, rule messages use display names, context status history, a rejected correction restores the activity it corrected, current-state figures that no longer apply are cleared; staff portal: status filter and Columns menu on Current state, status history on a context page, Attached Documents shown only when a change request has documents ([`3d7eab3`](https://github.com/OpenG2P/crop-sown-registry/commit/3d7eab38f6beb0805ab990558a8ffc58c07f5358))
+- [G2P-6052](https://openg2p.atlassian.net/browse/G2P-6052) [G2P-6060](https://openg2p.atlassian.net/browse/G2P-6060) [G2P-6062](https://openg2p.atlassian.net/browse/G2P-6062) [G2P-6063](https://openg2p.atlassian.net/browse/G2P-6063) Pin the Registry Platform build with the verified-sowing rule, the context status history, the Columns menu and corrections restored on rejection; test that a rejected harvest correction keeps the verified harvest and a voided harvest leaves no figures ([`f4aca50`](https://github.com/OpenG2P/crop-sown-registry/commit/f4aca50b484ff418154c939d96d41dfe8d8fec21))
+- [G2P-6060](https://openg2p.atlassian.net/browse/G2P-6060) [G2P-6062](https://openg2p.atlassian.net/browse/G2P-6062) [G2P-6063](https://openg2p.atlassian.net/browse/G2P-6063) Pin the Registry Platform build with the verified-sowing rule, the context status history and the Columns menu ([`49fef40`](https://github.com/OpenG2P/crop-sown-registry/commit/49fef40ec00be0b9cd9f368cf64c121b20ff989d))
+- [G2P-6060](https://openg2p.atlassian.net/browse/G2P-6060) [G2P-6062](https://openg2p.atlassian.net/browse/G2P-6062) [G2P-6063](https://openg2p.atlassian.net/browse/G2P-6063) Harvested needs a verified sowing; Current state shows farmer, plot, crop year, season, crop and stage by default; sample farmers whose sowings await verification have no harvest; tests verify sowings before harvests and create the context status history table ([`f5942a5`](https://github.com/OpenG2P/crop-sown-registry/commit/f5942a596e3e56ff4d78c5366c527761c9854d63))
 
 <a id="v-0-0-0-develop-79"></a>
 
@@ -440,19 +463,6 @@ _commit `d656c18` · changes since 0.0.0-develop.51_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Crop Sown Registry theme: green colours and a crop-field illustration; admin's theme choice kept on upgrade; existing installs switched once ([`d656c18`](https://github.com/OpenG2P/crop-sown-registry/commit/d656c18bc1baa4aba1519b2067d86d3d7b431148))
-
-<a id="v-0-0-0-develop-51"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.51 (2026-11-24)
-
-_commit `ec39167` · changes since 0.0.0-develop.50_
-<!-- build:0.0.0-develop.51 revision:ec39167f9b21349e7251da28961f9263b981179a ts:1795500023 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.51](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.51.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Cluster ID read-only in the form: section-editable removed from the Cluster section, also on existing installs; tests ([`ec39167`](https://github.com/OpenG2P/crop-sown-registry/commit/ec39167f9b21349e7251da28961f9263b981179a))
 
 ---
 
