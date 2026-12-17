@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.30`](#v-0-0-0-develop-30) | 2026-12-17 <span class="time">01:28</span> | develop |  |
 | [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:07</span> | release |  |
 | [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-12-14 <span class="time">17:03</span> | develop |  |
 | [`0.0.0-develop.25`](#v-0-0-0-develop-25) | 2026-12-14 <span class="time">05:18</span> | develop |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.7`](#v-0-0-0-develop-7) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.6`](#v-0-0-0-develop-6) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.5`](#v-0-0-0-develop-5) | 2026-11-28 | develop |  |
-| [`0.0.0-develop.4`](#v-0-0-0-develop-4) | 2026-11-26 | develop |  |
 
 # Releases
 
@@ -145,6 +145,27 @@ First release: the livestock-department registry of animals and their events (va
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample animals read from the pack's samples/animals.json (shared with the Farmer Registry's sample herds) instead of being derived in the loader; animal codes test runs in checks ([`5747ca8`](https://github.com/OpenG2P/live-stock-registry/commit/5747ca802fd268e231e9e8b4c8f94c01f6e62853))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-30"></a>
+
+## live-stock-registry — develop 0.0.0-develop.30 (2026-12-17 <span class="time">01:28 UTC</span>)
+
+_commit `8eebc2f` · changes since 0.0.0-develop.28_
+<!-- build:0.0.0-develop.30 revision:8eebc2f80e11c6d5d1459bb9b6f416d7e5f35d3c ts:1797470605 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.30](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.30.tgz)
+
+### Summary
+
+- **Major:** Upgraded RP to version 1.3.3-rc.928, introducing significant changes in the staff portal UI, including enhanced activity type management and improved status handling.
+- Enhanced activity management: implemented requirements for verified prior activity types, enforced correction or voiding of rejected once-only activities, and improved rule message clarity with display names.
+- Staff portal improvements: added status filter and Columns menu for Current state, integrated status history on context pages, and refined document visibility in change requests to show only when applicable.
+- Document management: aligned document field keys with their labels for consistency, ensuring accurate document retrieval in the staff portal and enforcing stricter validation on mismatched labels and keys.
+
+### Changes
+
+- [G2P-6052](https://openg2p.atlassian.net/browse/G2P-6052) [G2P-6059](https://openg2p.atlassian.net/browse/G2P-6059) [G2P-6060](https://openg2p.atlassian.net/browse/G2P-6060) [G2P-6061](https://openg2p.atlassian.net/browse/G2P-6061) [G2P-6062](https://openg2p.atlassian.net/browse/G2P-6062) [G2P-6063](https://openg2p.atlassian.net/browse/G2P-6063) [G2P-6064](https://openg2p.atlassian.net/browse/G2P-6064) Bumped up RP to 1.3.3-rc.928 (images and chart), staff portal UI built from RP branch 1.3 (was the 1.3.2 tag): activity types can require verified prior types, a rejected once-only activity must be corrected or voided first, rule messages use display names, context status history, a rejected correction restores the activity it corrected, current-state figures that no longer apply are cleared; staff portal: status filter and Columns menu on Current state, status history on a context page, Attached Documents shown only when a change request has documents ([`8eebc2f`](https://github.com/OpenG2P/live-stock-registry/commit/8eebc2f80e11c6d5d1459bb9b6f416d7e5f35d3c))
+- [G2P-6023](https://openg2p.atlassian.net/browse/G2P-6023) Animal documents show in their change request and on the record: each document field's key now matches its label, which the staff portal uses to find an uploaded document again; the definitions refuse a document field whose label and key differ ([`b92e5e7`](https://github.com/OpenG2P/live-stock-registry/commit/b92e5e78debb503af5c17849ac7087e3160e4f3e))
 
 <a id="v-0-0-0-develop-28"></a>
 
@@ -418,26 +439,6 @@ _commit `77f787a` · changes since 0.0.0-develop.4_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`77f787a`](https://github.com/OpenG2P/live-stock-registry/commit/77f787a3b26ecfe3ff7e10d3e9498e1c620bfb46))
-
-<a id="v-0-0-0-develop-4"></a>
-
-## live-stock-registry — develop 0.0.0-develop.4 (2026-11-26)
-
-_commit `5747ca8` · changes since 0.0.0-develop.2_
-<!-- build:0.0.0-develop.4 revision:5747ca802fd268e231e9e8b4c8f94c01f6e62853 ts:1795692291 -->
-
-**Chart:** [openg2p-livestock-registry 0.0.0-develop.4](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.4.tgz)
-
-### Summary
-
-- Data handling enhancement: Sample animals now read directly from `samples/animals.json`, aligning with the Farmer Registry's sample herds, improving consistency in animal code test runs.
-- Reporting improvements: Default Superset dashboards for Livestock Overview, Vaccination and Animal Health, and Sales and Deaths are now included, with the bundle managed via `scripts/build_dashboards.py` and deployed as a ConfigMap, enhancing reporting capabilities.
-- Cleanup functionality: Uninstalling the application now removes the release's dashboards, ensuring a cleaner environment post-uninstallation.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample animals read from the pack's samples/animals.json (shared with the Farmer Registry's sample herds) instead of being derived in the loader; animal codes test runs in checks ([`5747ca8`](https://github.com/OpenG2P/live-stock-registry/commit/5747ca802fd268e231e9e8b4c8f94c01f6e62853))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample Superset dashboards, loaded by default: Livestock Overview, Vaccination and Animal Health, Sales and Deaths on the reporting views (bundle built by scripts/build_dashboards.py, shipped as a ConfigMap for the platform's dashboards Job); occurred_month on lsr_rpt_event; uninstall removes the release's dashboards; tests ([`20ef13f`](https://github.com/OpenG2P/live-stock-registry/commit/20ef13f0853c93332c4a26b46616f31633780a92))
 
 ---
 
