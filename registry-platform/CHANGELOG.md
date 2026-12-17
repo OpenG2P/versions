@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.3-rc.929`](#v-1-3-3-rc-929) | 2026-12-17 <span class="time">09:59</span> | release candidate |  |
 | [`1.3.3-rc.928`](#v-1-3-3-rc-928) | 2026-12-17 <span class="time">01:21</span> | release candidate |  |
 | [`1.3.3-rc.927`](#v-1-3-3-rc-927) | 2026-12-16 <span class="time">10:45</span> | release candidate |  |
 | [`1.3.2`](#v-1-3-2) | 2026-12-14 <span class="time">16:55</span> | release |  |
@@ -922,6 +923,19 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-3-rc-929"></a>
+
+## registry-platform 1.3.3-rc.929 — 2026-12-17 <span class="time">09:59 UTC</span>
+
+_commit `84768c9` · changes since 1.3.3-rc.928_
+<!-- build:1.3.3-rc.929 revision:84768c9caee2491656d2120f27e2ced06147948c ts:1797492714 -->
+
+**Chart:** [openg2p-registry 1.3.3-rc.929](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.3-rc.929.tgz)
+
+### Changes
+
+- [G2P-6066](https://openg2p.atlassian.net/browse/G2P-6066) Activity registers: uniqueness fields can include occurred_on, the day the activity happened, so a type can allow one activity per day for the same values; the duplicate message names the fields by their titles and says to correct the existing activity ([`84768c9`](https://github.com/OpenG2P/registry-platform/commit/84768c9caee2491656d2120f27e2ced06147948c))
 
 <a id="v-1-3-3-rc-928"></a>
 
