@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.468`](#v-0-0-0-develop-468) | 2026-12-17 <span class="time">01:27</span> | develop |  |
 | [`1.4.2`](#v-1-4-2) | 2026-12-14 <span class="time">17:08</span> | release |  |
 | [`0.0.0-develop.467`](#v-0-0-0-develop-467) | 2026-12-14 <span class="time">17:04</span> | develop |  |
 | [`1.4.1`](#v-1-4-1) | 2026-12-13 <span class="time">12:56</span> | release |  |
@@ -29,7 +30,6 @@ _Published automatically._
 | [`0.0.0-develop.297`](#v-0-0-0-develop-297) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.296`](#v-0-0-0-develop-296) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.295`](#v-0-0-0-develop-295) | 2026-11-28 | develop |  |
-| [`0.0.0-develop.294`](#v-0-0-0-develop-294) | 2026-11-26 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-11-18 | release |  |
 | [`1.2.1-rc.347`](#v-1-2-1-rc-347) | 2026-11-18 | release candidate |  |
 | [`1.2.1-rc.345`](#v-1-2-1-rc-345) | 2026-11-17 | release candidate |  |
@@ -936,6 +936,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-468"></a>
+
+## farmer-registry — develop 0.0.0-develop.468 (2026-12-17 <span class="time">01:27 UTC</span>)
+
+_commit `032c451` · changes since 0.0.0-develop.467_
+<!-- build:0.0.0-develop.468 revision:032c45123dcce7fac31196eec4c18444fd5c182c ts:1797470599 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.468](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.468.tgz)
+
+### Changes
+
+- [G2P-6052](https://openg2p.atlassian.net/browse/G2P-6052) [G2P-6059](https://openg2p.atlassian.net/browse/G2P-6059) [G2P-6060](https://openg2p.atlassian.net/browse/G2P-6060) [G2P-6061](https://openg2p.atlassian.net/browse/G2P-6061) [G2P-6062](https://openg2p.atlassian.net/browse/G2P-6062) [G2P-6063](https://openg2p.atlassian.net/browse/G2P-6063) [G2P-6064](https://openg2p.atlassian.net/browse/G2P-6064) Bumped up RP to 1.3.3-rc.928 (images and chart), staff portal UI built from RP branch 1.3 (was the 1.3.2 tag): activity types can require verified prior types, a rejected once-only activity must be corrected or voided first, rule messages use display names, context status history, a rejected correction restores the activity it corrected, current-state figures that no longer apply are cleared; staff portal: status filter and Columns menu on Current state, status history on a context page, Attached Documents shown only when a change request has documents ([`032c451`](https://github.com/OpenG2P/farmer-registry/commit/032c45123dcce7fac31196eec4c18444fd5c182c))
+
 <a id="v-0-0-0-develop-467"></a>
 
 ## farmer-registry — develop 0.0.0-develop.467 (2026-12-14 <span class="time">17:04 UTC</span>)
@@ -1333,19 +1346,6 @@ _commit `8a4a7b4` · changes since 0.0.0-develop.294_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`8a4a7b4`](https://github.com/OpenG2P/farmer-registry/commit/8a4a7b4a214b815f6419fa33c1244d539ddc016a))
-
-<a id="v-0-0-0-develop-294"></a>
-
-## farmer-registry — develop 0.0.0-develop.294 (2026-11-26)
-
-_commit `134edc2` · changes since 0.0.0-develop.293_
-<!-- build:0.0.0-develop.294 revision:134edc2868753695ef706c01de50655250c2f35e ts:1795692275 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.294](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.294.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample herds from the pack's sample animals (openg2p-data samples/animals.json, the Livestock Registry's), with Master Data codes; livestocks.json fixture removed; bulk livestock type and breed as codes; db-seed fetches openg2p-data at build; herd test in checks ([`134edc2`](https://github.com/OpenG2P/farmer-registry/commit/134edc2868753695ef706c01de50655250c2f35e))
 
 ---
 
