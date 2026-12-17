@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.469`](#v-0-0-0-develop-469) | 2026-12-17 <span class="time">10:06</span> | develop |  |
 | [`0.0.0-develop.468`](#v-0-0-0-develop-468) | 2026-12-17 <span class="time">01:27</span> | develop |  |
 | [`1.4.2`](#v-1-4-2) | 2026-12-14 <span class="time">17:08</span> | release |  |
 | [`0.0.0-develop.467`](#v-0-0-0-develop-467) | 2026-12-14 <span class="time">17:04</span> | develop |  |
@@ -29,7 +30,6 @@ _Published automatically._
 | [`0.0.0-develop.298`](#v-0-0-0-develop-298) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.297`](#v-0-0-0-develop-297) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.296`](#v-0-0-0-develop-296) | 2026-11-29 | develop |  |
-| [`0.0.0-develop.295`](#v-0-0-0-develop-295) | 2026-11-28 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-11-18 | release |  |
 | [`1.2.1-rc.347`](#v-1-2-1-rc-347) | 2026-11-18 | release candidate |  |
 | [`1.2.1-rc.345`](#v-1-2-1-rc-345) | 2026-11-17 | release candidate |  |
@@ -936,6 +936,19 @@ _commit `7d86b26` · changes since 1.2.1-rc.182_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-469"></a>
+
+## farmer-registry — develop 0.0.0-develop.469 (2026-12-17 <span class="time">10:06 UTC</span>)
+
+_commit `6d45e0b` · changes since 0.0.0-develop.468_
+<!-- build:0.0.0-develop.469 revision:6d45e0bd187cd8bf06731f349630e4972ebbc924 ts:1797501677 -->
+
+**Chart:** [openg2p-farmer-registry 0.0.0-develop.469](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.469.tgz)
+
+### Changes
+
+- [G2P-6066](https://openg2p.atlassian.net/browse/G2P-6066) Bumped up RP to 1.3.3-rc.929 (images and chart) ([`6d45e0b`](https://github.com/OpenG2P/farmer-registry/commit/6d45e0bd187cd8bf06731f349630e4972ebbc924))
+
 <a id="v-0-0-0-develop-468"></a>
 
 ## farmer-registry — develop 0.0.0-develop.468 (2026-12-17 <span class="time">01:27 UTC</span>)
@@ -1333,19 +1346,6 @@ _commit `2c14086` · changes since 0.0.0-develop.295_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry Connector on by default (Redis DB 1); registry platform develop.859 ([`2c14086`](https://github.com/OpenG2P/farmer-registry/commit/2c14086f250b10ca9f566e2f419879844f44bb22))
-
-<a id="v-0-0-0-develop-295"></a>
-
-## farmer-registry — develop 0.0.0-develop.295 (2026-11-28)
-
-_commit `8a4a7b4` · changes since 0.0.0-develop.294_
-<!-- build:0.0.0-develop.295 revision:8a4a7b4a214b815f6419fa33c1244d539ddc016a ts:1795831250 -->
-
-**Chart:** [openg2p-farmer-registry 0.0.0-develop.295](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-0.0.0-develop.295.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`8a4a7b4`](https://github.com/OpenG2P/farmer-registry/commit/8a4a7b4a214b815f6419fa33c1244d539ddc016a))
 
 ---
 
