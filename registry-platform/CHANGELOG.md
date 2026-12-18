@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.2.4-rc.889`](#v-1-2-4-rc-889) | 2026-12-18 <span class="time">12:24</span> | release candidate |  |
 | [`1.2.3`](#v-1-2-3) | 2026-12-18 <span class="time">11:20</span> | release |  |
 | [`1.2.3-rc.887`](#v-1-2-3-rc-887) | 2026-12-18 <span class="time">11:18</span> | release candidate |  |
 | [`1.3.3-rc.929`](#v-1-3-3-rc-929) | 2026-12-17 <span class="time">09:59</span> | release candidate |  |
@@ -1420,6 +1421,25 @@ _commit `b19d18b` · changes since 1.3.0-rc.885_
 ### Changes
 
 - [G2P-6012](https://openg2p.atlassian.net/browse/G2P-6012) test(functional): replace MinIO with Garage in compose gate ([`b6402a0`](https://github.com/OpenG2P/registry-platform/commit/b6402a01b4fa2059c65f3d161f42eedeba889620))
+
+<a id="v-1-2-4-rc-889"></a>
+
+## registry-platform 1.2.4-rc.889 — 2026-12-18 <span class="time">12:24 UTC</span>
+
+_commit `017a654` · changes since 1.2.3_
+<!-- build:1.2.4-rc.889 revision:017a654d771f60f81a160d2fafba3ff61e410c07 ts:1797596337 -->
+
+**Chart:** [openg2p-registry 1.2.4-rc.889](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.2.4-rc.889.tgz)
+
+### Summary
+
+- **Major:** Reverted merge of 'develop' into '1.2', restoring previous state and ensuring stability in the release branch.
+- Updated `staff-ui` to version `1.2.1-dev.1` for npm development publishing, aligning UI components with the latest changes.
+
+### Changes
+
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.2.1-dev.1 ([`017a654`](https://github.com/OpenG2P/registry-platform/commit/017a654d771f60f81a160d2fafba3ff61e410c07))
+- Revert "Merge branch 'develop' into 1.2" ([`c0ea45f`](https://github.com/OpenG2P/registry-platform/commit/c0ea45f126020c69e70ef2ba1c615a5fa3dc7911))
 
 <a id="v-1-2-3-rc-887"></a>
 
