@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/id-generator](https://github.com/OpenG2P/id-generator) · **Container images:** [Container Registry](https://hub.docker.com/r/openg2p/openg2p-id-generator)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.1.3-rc.52`](#v-1-1-3-rc-52) | 2026-12-18 <span class="time">10:44</span> | release candidate |  |
 | [`1.1.2`](#v-1-1-2) | 2026-09-01 | release |  |
 | [`1.1.2-rc.48`](#v-1-1-2-rc-48) | 2026-09-01 | release candidate |  |
 | [`1.1.1`](#v-1-1-1) | 2026-09-01 | release |  |
@@ -89,6 +90,26 @@ _commit `e5a012a` · changes since release v1.0.0_
 - [G2P-5335](https://openg2p.atlassian.net/browse/G2P-5335) New CI implemented. ([`e5a012a`](https://github.com/OpenG2P/id-generator/commit/e5a012acc38a1eb2e4c3f672426564826f3dadd4))
 
 # Release candidates
+
+<a id="v-1-1-3-rc-52"></a>
+
+## id-generator 1.1.3-rc.52 — 2026-12-18 <span class="time">10:44 UTC</span>
+
+_commit `84f8ea8` · changes since 1.1.2_
+<!-- build:1.1.3-rc.52 revision:84f8ea8f8e2b54208a87dde7594b576e541133e4 ts:1797590472 -->
+
+**Chart:** [openg2p-id-generator 1.1.3-rc.52](https://openg2p.github.io/openg2p-helm/openg2p-id-generator-1.1.3-rc.52.tgz)
+
+### Summary
+
+- New feature: introduced a batch ID issuance endpoint and added configuration options for `max_issue_batch_size` and raised pool defaults.
+- Performance enhancement: optimized ID insertion by implementing multi-row statements for batch processing.
+
+### Changes
+
+- [G2P-6071](https://openg2p.atlassian.net/browse/G2P-6071) feat(api): add batch ID issuance endpoint ([`6d18736`](https://github.com/OpenG2P/id-generator/commit/6d187368afbaf21432b0527e71dd2379ced1b247))
+- [G2P-6071](https://openg2p.atlassian.net/browse/G2P-6071) feat(config): add max_issue_batch_size and raise pool defaults ([`168fe8e`](https://github.com/OpenG2P/id-generator/commit/168fe8eb1c4d5742a2c4c63e9f354e804dc5dbc2))
+- [G2P-6071](https://openg2p.atlassian.net/browse/G2P-6071) perf(pool): batch ID inserts via multi-row statements ([`57acd5a`](https://github.com/OpenG2P/id-generator/commit/57acd5a94a4bba804f5192fb43725f386245c286))
 
 <a id="v-1-1-2-rc-48"></a>
 
