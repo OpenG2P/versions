@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.88`](#v-0-0-0-develop-88) | 2026-12-19 <span class="time">02:51</span> | develop |  |
 | [`0.0.0-develop.85`](#v-0-0-0-develop-85) | 2026-12-17 <span class="time">10:07</span> | develop |  |
 | [`0.0.0-develop.83`](#v-0-0-0-develop-83) | 2026-12-17 <span class="time">01:27</span> | develop |  |
 | [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:09</span> | release |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.57`](#v-0-0-0-develop-57) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.56`](#v-0-0-0-develop-56) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.55`](#v-0-0-0-develop-55) | 2026-11-28 | develop |  |
-| [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-11-26 | develop |  |
 
 # Releases
 
@@ -148,6 +148,28 @@ First release: the crops-department registry of crops sown, an activity register
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.856 ([`dcaa791`](https://github.com/OpenG2P/crop-sown-registry/commit/dcaa7915cf5526372a8bfc9673643fb8eaf38cca))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-88"></a>
+
+## crop-sown-registry — develop 0.0.0-develop.88 (2026-12-19 <span class="time">02:51 UTC</span>)
+
+_commit `f7059e5` · changes since 0.0.0-develop.85_
+<!-- build:0.0.0-develop.88 revision:f7059e5512125b09922bb69085e14b6fe6a8f741 ts:1797648437 -->
+
+**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.88](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.88.tgz)
+
+### Summary
+
+- **Major:** Upgraded RP to version 1.3.3-rc.932, enhancing image and chart functionalities.
+- User interface update: Cluster Name is now integrated into the first column of the cluster list, streamlining the display for existing installations.
+- Crop season management improvements: Enforced one farmer per season, corrected woreda adjustments, and ensured no growing stage without a current sowing. Added validation for sowing dates and locations, and made computed yield figures read-only.
+- Summary and performance views now accurately reflect crop seasons, with warnings for invalid sowing conditions and rounded summary figures.
+
+### Changes
+
+- [G2P-6068](https://openg2p.atlassian.net/browse/G2P-6068) [G2P-6069](https://openg2p.atlassian.net/browse/G2P-6069) [G2P-6070](https://openg2p.atlassian.net/browse/G2P-6070) [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Bumped up RP to 1.3.3-rc.932 (images and chart) ([`f7059e5`](https://github.com/OpenG2P/crop-sown-registry/commit/f7059e5512125b09922bb69085e14b6fe6a8f741))
+- [G2P-6070](https://openg2p.atlassian.net/browse/G2P-6070) Cluster list: Cluster Name is no longer a separate column, since the first column already shows the cluster's name; an upgrade brings existing installs to the same columns ([`13ed948`](https://github.com/OpenG2P/crop-sown-registry/commit/13ed9488ca90ad62c39973a48fb4c64fce6ebe5b))
+- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Crop seasons: one farmer per season, a corrected woreda moves the season, no growing stage without a current sowing, replaced seasons counted once in the summary and the performance views, an Other crop, pest or damage cause needs its name, Replaces crop season only on the plan and the sowing, warnings for a sowing in another woreda and for a date outside the crop year, the computed yield is read-only, summary figures rounded; the smoke test follows the verified-sowing rule ([`3064f95`](https://github.com/OpenG2P/crop-sown-registry/commit/3064f95b04ccef19fd0c36a359bcf494b77fa718))
 
 <a id="v-0-0-0-develop-85"></a>
 
@@ -449,26 +471,6 @@ _commit `4e3f3fe` · changes since 0.0.0-develop.54_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`4e3f3fe`](https://github.com/OpenG2P/crop-sown-registry/commit/4e3f3fe4f40c06123ffa6ecb153124f8ac760296))
-
-<a id="v-0-0-0-develop-54"></a>
-
-## crop-sown-registry — develop 0.0.0-develop.54 (2026-11-26)
-
-_commit `dcaa791` · changes since 0.0.0-develop.52_
-<!-- build:0.0.0-develop.54 revision:dcaa7915cf5526372a8bfc9673643fb8eaf38cca ts:1795680721 -->
-
-**Chart:** [openg2p-crop-sown-registry 0.0.0-develop.54](https://openg2p.github.io/openg2p-helm/openg2p-crop-sown-registry-0.0.0-develop.54.tgz)
-
-### Summary
-
-- **Major:** Introduction of the registry platform version 0.0.0-develop.856, establishing a foundational backend for the application.
-- UI enhancements: Development of staff and agent portal UIs as wrappers around the registry platform, incorporating custom overrides and image support in CI.
-- CI improvements: Updates to the CI pipeline to accommodate new UI components and ensure seamless integration with the registry platform.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform 0.0.0-develop.856 ([`dcaa791`](https://github.com/OpenG2P/crop-sown-registry/commit/dcaa7915cf5526372a8bfc9673643fb8eaf38cca))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Staff and agent portal UIs built in this repo: ui/staff-ui (from 1.2) and ui/agent-ui wrappers on registry-platform develop with overrides/; images in CI and the chart ([`cb11d98`](https://github.com/OpenG2P/crop-sown-registry/commit/cb11d98d39c982a813ebc11aeb39ea8b092cff60))
 
 ---
 
