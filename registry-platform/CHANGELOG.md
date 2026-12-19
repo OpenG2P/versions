@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.3-rc.932`](#v-1-3-3-rc-932) | 2026-12-19 <span class="time">02:45</span> | release candidate |  |
 | [`1.2.4-rc.889`](#v-1-2-4-rc-889) | 2026-12-18 <span class="time">12:24</span> | release candidate |  |
 | [`1.2.3`](#v-1-2-3) | 2026-12-18 <span class="time">11:20</span> | release |  |
 | [`1.2.3-rc.887`](#v-1-2-3-rc-887) | 2026-12-18 <span class="time">11:18</span> | release candidate |  |
@@ -1114,6 +1115,28 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-3-rc-932"></a>
+
+## registry-platform 1.3.3-rc.932 — 2026-12-19 <span class="time">02:45 UTC</span>
+
+_commit `4336129` · changes since 1.3.3-rc.929_
+<!-- build:1.3.3-rc.932 revision:4336129fabaf1232042fcc1a265972f339add4f6 ts:1797648000 -->
+
+**Chart:** [openg2p-registry 1.3.3-rc.932](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.3-rc.932.tgz)
+
+### Summary
+
+- UI enhancements: improved register lists with dynamic ID labeling, optimized field display for search results, and refined layout for change requests with aligned labels and conditional document display.
+- Activity management improvements: implemented safer idempotency keys, enhanced correction processes with rule re-checks, and addressed various flow issues across activity screens.
+- Dependency updates: synchronized versions for `staff-ui` and `ui-widgets`, including updates to package-lock files to reflect changes in dependencies.
+- Testing additions: introduced new integration tests for activity corrections to ensure robustness and reliability.
+
+### Changes
+
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.2.1-dev.2 ([`4336129`](https://github.com/OpenG2P/registry-platform/commit/4336129fabaf1232042fcc1a265972f339add4f6))
+- [G2P-6070](https://openg2p.atlassian.net/browse/G2P-6070) Register lists: the ID column takes the register's label for its ID and a field the name or ID column already shows is not repeated; names and values wrap instead of widening the list past the screen; search results carry each field's display label ([`cde0a2c`](https://github.com/OpenG2P/registry-platform/commit/cde0a2c756c7d4711531710fab50539e24de9209))
+- [G2P-6068](https://openg2p.atlassian.net/browse/G2P-6068) [G2P-6069](https://openg2p.atlassian.net/browse/G2P-6069) [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Change requests: aligned labels and columns, Attached Documents only when there are documents; activity registers: safer idempotency keys and corrections, rejecting a correction re-checks the rules, replaced contexts counted once; activity screens: fixes from a review of every flow ([`4d24c2c`](https://github.com/OpenG2P/registry-platform/commit/4d24c2c055e08805598ff5c03125c0fda35ef99a))
 
 <a id="v-1-3-3-rc-929"></a>
 
