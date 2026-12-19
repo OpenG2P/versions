@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.40`](#v-0-0-0-develop-40) | 2026-12-19 <span class="time">02:53</span> | develop |  |
 | [`0.0.0-develop.39`](#v-0-0-0-develop-39) | 2026-12-17 <span class="time">10:06</span> | develop |  |
 | [`0.0.0-develop.38`](#v-0-0-0-develop-38) | 2026-12-17 <span class="time">01:29</span> | develop |  |
 | [`1.0.2`](#v-1-0-2) | 2026-12-14 <span class="time">17:08</span> | release |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.17`](#v-0-0-0-develop-17) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.15`](#v-0-0-0-develop-15) | 2026-11-29 | develop |  |
 | [`0.0.0-develop.14`](#v-0-0-0-develop-14) | 2026-11-29 | develop |  |
-| [`0.0.0-develop.13`](#v-0-0-0-develop-13) | 2026-11-28 | develop |  |
 
 # Releases
 
@@ -144,6 +144,19 @@ First release: the generic reference registry of field agents on Registry Platfo
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`a4f88aa`](https://github.com/OpenG2P/agents-registry/commit/a4f88aa1973c5092803a3c3bdc399096abbe41d5))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-40"></a>
+
+## agents-registry — develop 0.0.0-develop.40 (2026-12-19 <span class="time">02:53 UTC</span>)
+
+_commit `c031adc` · changes since 0.0.0-develop.39_
+<!-- build:0.0.0-develop.40 revision:c031adc92e42c8c6f9817185c5bd1d03bc2f2933 ts:1797648442 -->
+
+**Chart:** [openg2p-agents-registry 0.0.0-develop.40](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.40.tgz)
+
+### Changes
+
+- [G2P-6068](https://openg2p.atlassian.net/browse/G2P-6068) [G2P-6069](https://openg2p.atlassian.net/browse/G2P-6069) [G2P-6070](https://openg2p.atlassian.net/browse/G2P-6070) [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Bumped up RP to 1.3.3-rc.932 (images and chart) ([`c031adc`](https://github.com/OpenG2P/agents-registry/commit/c031adc92e42c8c6f9817185c5bd1d03bc2f2933))
 
 <a id="v-0-0-0-develop-39"></a>
 
@@ -424,19 +437,6 @@ _commit `5dd3a77` · changes since 0.0.0-develop.13_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry Connector on by default (Redis DB 3; hostname and partner API service from the platform defaults); registry platform develop.859 ([`5dd3a77`](https://github.com/OpenG2P/agents-registry/commit/5dd3a77010204b9c855f0b9825980e302c945947))
-
-<a id="v-0-0-0-develop-13"></a>
-
-## agents-registry — develop 0.0.0-develop.13 (2026-11-28)
-
-_commit `a4f88aa` · changes since 0.0.0-develop.12_
-<!-- build:0.0.0-develop.13 revision:a4f88aa1973c5092803a3c3bdc399096abbe41d5 ts:1795831269 -->
-
-**Chart:** [openg2p-agents-registry 0.0.0-develop.13](https://openg2p.github.io/openg2p-helm/openg2p-agents-registry-0.0.0-develop.13.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.858 (DCI search at /dci/registry/sync/search again; consent subject fields per register) ([`a4f88aa`](https://github.com/OpenG2P/agents-registry/commit/a4f88aa1973c5092803a3c3bdc399096abbe41d5))
 
 ---
 
