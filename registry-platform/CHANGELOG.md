@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.886`](#v-0-0-0-develop-886) | 2026-12-21 <span class="time">13:26</span> | develop |  |
 | [`1.3.3-rc.932`](#v-1-3-3-rc-932) | 2026-12-19 <span class="time">02:45</span> | release candidate |  |
 | [`1.2.4-rc.889`](#v-1-2-4-rc-889) | 2026-12-18 <span class="time">12:24</span> | release candidate |  |
 | [`1.2.3`](#v-1-2-3) | 2026-12-18 <span class="time">11:20</span> | release |  |
@@ -61,7 +62,6 @@ _Published automatically._
 | [`1.2.2-rc.683`](#v-1-2-2-rc-683) | 2026-11-06 | release candidate |  |
 | [`0.0.0-develop.716`](#v-0-0-0-develop-716) | 2026-11-06 | develop |  |
 | [`0.0.0-develop.625`](#v-0-0-0-develop-625) | 2026-10-28 | develop |  |
-| [`0.0.0-develop.621`](#v-0-0-0-develop-621) | 2026-10-21 | develop |  |
 | [`1.2.1`](#v-1-2-1) | 2026-09-07 | release |  |
 | [`1.2.1-rc.462`](#v-1-2-1-rc-462) | 2026-09-04 | release candidate |  |
 | [`1.2.1-rc.447`](#v-1-2-1-rc-447) | 2026-09-04 | release candidate |  |
@@ -2210,6 +2210,29 @@ _commit `9b41f96` · changes since v1.0.0_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-886"></a>
+
+## registry-platform — develop 0.0.0-develop.886 (2026-12-21 <span class="time">13:26 UTC</span>)
+
+_commit `0381272` · changes since 0.0.0-develop.881_
+<!-- build:0.0.0-develop.886 revision:03812727c7d8cb59f313c03116e572b8fd4dde49 ts:1797859358 -->
+
+**Chart:** [openg2p-registry 0.0.0-develop.886](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.886.tgz)
+
+### Summary
+
+- UI enhancements: updated styling for DateInputWidget and fixed layout issues in DialogTableWidget for date segments.
+- Dynamic functionality: implemented dynamic register href generation in StatsCard based on purpose.
+- Data integrity: resolved self-matching issues in register deduplication.
+- Dependency updates: synchronized staff-ui to version 1.1.9-dev.28 and updated package-lock files for ui-widgets and staff-ui.
+
+### Changes
+
+- [G2P-6075](https://openg2p.atlassian.net/browse/G2P-6075) fix(ui-widgets): update DateInputWidget styling and fix DialogTableWidget layout for date segments ([`58134f8`](https://github.com/OpenG2P/registry-platform/commit/58134f84e8b2279edeaa8db2075551f219493442))
+- [G2P-6022](https://openg2p.atlassian.net/browse/G2P-6022): support dynamic register href generation based on purpose in StatsCard ([`3195b91`](https://github.com/OpenG2P/registry-platform/commit/3195b91c625b55157cf891ee92600173f7c87fbc))
+- [G2P-6016](https://openg2p.atlassian.net/browse/G2P-6016): Fix self-matching in register deduplication ([`e6a0b95`](https://github.com/OpenG2P/registry-platform/commit/e6a0b95c431f3a581f42936a9d646af9e1c296ad))
+- chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.28 [skip ci] ([`144a0e7`](https://github.com/OpenG2P/registry-platform/commit/144a0e725535d3f69ca51536f7ce42037c60bbf1))
+
 <a id="v-0-0-0-develop-881"></a>
 
 ## registry-platform — develop 0.0.0-develop.881 (2026-12-07)
@@ -2697,30 +2720,6 @@ _commit `98223a1` · changes since 0.0.0-develop.621_
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Partner API: consent by lookup for idtype-value searches without a consent (consentSubjectIdTypes mapping); consent, token and released scopes in audit events; sanity policy allows partner consents ([`a28f362`](https://github.com/OpenG2P/registry-platform/commit/a28f362bcda7db3efe256132bab7b37edde7cf2c))
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Data scope catalogue readable unsigned by default (Partner Management offers scopes as a checklist); values and Rancher text explain what it exposes and how to turn it off ([`8a6d06f`](https://github.com/OpenG2P/registry-platform/commit/8a6d06f360264335d0e293c8c2384a781778f0bc))
 - chore(ui-widgets): version for npm dev publish, sync staff-ui @1.1.9-dev.15 [skip ci] ([`e3e52e1`](https://github.com/OpenG2P/registry-platform/commit/e3e52e1d56fd5a21b51f47c156bd4a80a328ace7))
-
-<a id="v-0-0-0-develop-621"></a>
-
-## registry-platform — develop 0.0.0-develop.621 (2026-10-21)
-
-_commit `0620eb2` · changes since 0.0.0-develop.615_
-<!-- build:0.0.0-develop.621 revision:0620eb26f2c0189f8f7fe71947ee8d16149d0ad4 ts:1792488506 -->
-
-**Chart:** [openg2p-registry 0.0.0-develop.621](https://openg2p.github.io/openg2p-helm/openg2p-registry-0.0.0-develop.621.tgz)
-
-### Summary
-
-- Enhancements to partner management: seeded partner access policies and removed the cm-seed job and CM environment.
-- Registry database seeding improvements: sample images now skipped with a warning instead of failing, and form descriptions updated for clarity on catalogue release, beneficiary login setup, and data scope catalogue access.
-- Registry chart form updates: renamed data scope catalogue switch for clarity, added plain descriptions for signature checks, consent enforcement, and sanity tests, and clarified beneficiary login setup instructions.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sanity seeds the partner's access policy in Partner Management (cm-seed job and CM env removed) ([`0620eb2`](https://github.com/OpenG2P/registry-platform/commit/0620eb26f2c0189f8f7fe71947ee8d16149d0ad4))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) registry db-seed: sample images skipped with a warning when a registry ships none (no longer fails the seed); form descriptions: pinned catalogue release, beneficiary login setup, unsigned data scope catalogue read, sample images ([`cde2b80`](https://github.com/OpenG2P/registry-platform/commit/cde2b808cb5a18a1fb044ea2872ee252d3218a14))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) registry chart form: data scope catalogue switch renamed "Allow Unsigned Read of Data Scope Catalogue", with a plain description ([`c34ac73`](https://github.com/OpenG2P/registry-platform/commit/c34ac7377f2d77690d90893fb1de6fb1f251921b))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) registry chart form: plain descriptions for signature check, consent enforcement and sanity tests ([`4fa2ada`](https://github.com/OpenG2P/registry-platform/commit/4fa2ada67196f2ab93a6857357180588dcc8d907))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) registry chart form: beneficiary login setup — plain label and description (leave on; what it sets up; when to turn off) ([`67d2e1e`](https://github.com/OpenG2P/registry-platform/commit/67d2e1e2f468944f5222049c56c134474a8a2852))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) registry chart form: Pinned Catalogue Release says what to enter (a release name, usually empty) and that the staff UI still shows the latest versions ([`cd6776f`](https://github.com/OpenG2P/registry-platform/commit/cd6776f63f80e521bdfa6d684d54f8d3b5992d47))
 
 ---
 
