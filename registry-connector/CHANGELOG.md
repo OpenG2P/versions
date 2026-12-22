@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.16`](#v-0-0-0-develop-16) | 2026-12-22 <span class="time">05:32</span> | develop |  |
 | [`1.1.0`](#v-1-1-0) | 2026-12-13 <span class="time">01:31</span> | release |  |
 | [`0.0.0-develop.13`](#v-0-0-0-develop-13) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-11-29 | develop |  |
@@ -119,6 +120,25 @@ _commit `c535ba0` · changes since 0.0.0-develop.11_
 _No new commits since 0.0.0-develop.11._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-16"></a>
+
+## registry-connector — develop 0.0.0-develop.16 (2026-12-22 <span class="time">05:32 UTC</span>)
+
+_commit `8f4eb97` · changes since 0.0.0-develop.13_
+<!-- build:0.0.0-develop.16 revision:8f4eb9722b9b3c6351371822458241092f51214e ts:1797917376 -->
+
+**Chart:** [registry-connector 0.0.0-develop.16](https://openg2p.github.io/openg2p-helm/registry-connector-0.0.0-develop.16.tgz)
+
+### Summary
+
+- New feature: implemented source-agnostic document pull and review fixes, enhancing flexibility in document handling.
+- Enhanced document retrieval: added support for ODK attachment fetching, improving integration with ODK sources.
+
+### Changes
+
+- feat: source-agnostic document pull and review fixes ([`72d0ddb`](https://github.com/OpenG2P/registry-connector/commit/72d0ddb26d6987860ea1f66ca5ef33575b364255))
+- feat: document pull support with ODK attachment fetcher ([`e6fc3c5`](https://github.com/OpenG2P/registry-connector/commit/e6fc3c5302e80a9706ee0c2dbddf2ac230a879eb))
 
 <a id="v-0-0-0-develop-13"></a>
 
