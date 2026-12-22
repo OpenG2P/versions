@@ -1,0 +1,4 @@
+name=g2p-advisor
+kind=service
+repo=https://github.com/OpenG2P/g2p-advisor
+images=https://hub.docker.com/r/openg2p/openg2p-mcp-server

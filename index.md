@@ -18,6 +18,7 @@ See the **[versioning & CI docs](https://docs.openg2p.org/operations/deployment/
 - **[crop-sown-registry](./crop-sown-registry/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/crop-sown-registry)
 - **[disability-registry](./disability-registry/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/disability-registry)
 - **[farmer-registry](./farmer-registry/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/farmer-registry)
+- **[g2p-advisor](./g2p-advisor/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/g2p-advisor)
 - **[g2p-bridge](./g2p-bridge/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/g2p-bridge)
 - **[g2p-insights](./g2p-insights/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/g2p-insights)
 - **[iam](./iam/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/iam)
