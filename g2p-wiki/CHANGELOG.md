@@ -1,0 +1,61 @@
+# g2p-wiki
+
+_Published automatically._
+
+**Repository:** [github.com/OpenG2P/g2p-wiki](https://github.com/OpenG2P/g2p-wiki) · **Container images:** [Container Registry](https://hub.docker.com/r/openg2p/openg2p-wiki-content)
+
+| Version | Published (UTC) | Type | Notes |
+| --- | --- | --- | --- |
+| [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-22 <span class="time">01:26</span> | develop |  |
+
+# Develop builds
+
+<a id="v-0-0-0-develop-63"></a>
+
+## g2p-wiki — develop 0.0.0-develop.63 (2026-12-22 <span class="time">01:26 UTC</span>)
+
+_commit `fc8e809` · changes since the start (showing the latest 20 commits)_
+<!-- build:0.0.0-develop.63 revision:fc8e809aa8e9151fe04c10ed0d10afe0bd16ed20 ts:1797902188 -->
+
+### Summary
+
+- **Major:** New MCP workflows introduced, including design-training-program and tutor, enhancing training capabilities with tailored programmes and interactive lessons.
+- Enhancements to source synthesis: parallel processing with a bounded worker pool, usage logging, and a non-destructive JSON contradiction scan to improve efficiency and tracking.
+- Expanded persona elicitation: added operator taxonomy and a comprehensive gap triage pipeline, alongside a shared GapRecord schema for better feedback and synthesis management.
+- CLI improvements: reduced overhead in claude CLI calls, implemented a timeout feature, and disabled auto-update in update.sh for better control during execution.
+- Integration updates: GitLab added as a repo source, allowing ingestion from both GitHub and GitLab, and pointing gitbook source to sibling documentation for streamlined access.
+- Miscellaneous updates: MPL-2.0 license declared in package metadata, and various cleanups including removal of obsolete files and adjustments to logging and persistence behavior.
+
+### Changes
+
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Publish wiki content image for the MCP server through central openg2p-packaging CI; commit raw/ sources so the image can serve them; remove GitLab ingest, superseded backfill scripts and stray __MACOSX/root package files ([`fc8e809`](https://github.com/OpenG2P/g2p-wiki/commit/fc8e809aa8e9151fe04c10ed0d10afe0bd16ed20))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Add MCP training workflows: design-training-program (tailored programmes with labs and assessments) and tutor (interactive lessons) ([`e5e41c8`](https://github.com/OpenG2P/g2p-wiki/commit/e5e41c8562b715ab77c7a0d3486e2b0e5f9b9849))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Add MCP workflows (requirements-analysis, customise-registry) with public-URL citations; triage collects field gaps; add agent-report and retrieval-struggle gap sources ([`91418e3`](https://github.com/OpenG2P/g2p-wiki/commit/91418e37d310b82cdd40f340de2793a92415c795))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Lean claude CLI calls (37K→&lt;1K overhead/call); usage log (npm run usage) and CLI timeout; incremental entity synthesis; cross refresh pass; non-destructive JSON contradiction scan; drop retired docs anchor; disable CLI auto-update in update.sh; refresh concept pages ([`03fd9f3`](https://github.com/OpenG2P/g2p-wiki/commit/03fd9f305645e63de5e4f581ecf0b3922e3cb758))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Add per-call usage log (npm run usage) and CLI timeout; skip unchanged repos in entity synthesis; add cross refresh pass for un-regenerated pages; make contradiction scan JSON and non-destructive; drop retired docs anchor; disable CLI auto-update in update.sh; refresh concept pages ([`5929998`](https://github.com/OpenG2P/g2p-wiki/commit/59299988ae3266ac088a9045e95b27d85c847abf))
+- Updated. ([`797745c`](https://github.com/OpenG2P/g2p-wiki/commit/797745cf4362b0c17f9db67848aa1518eb5b4c29))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Point gitbook source at ../openg2p-documentation (sibling checkout) ([`93cd7f0`](https://github.com/OpenG2P/g2p-wiki/commit/93cd7f0562413c7b14415e6e2e12a3cdd0100657))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Declare MPL-2.0 licence in package metadata ([`5cf4c21`](https://github.com/OpenG2P/g2p-wiki/commit/5cf4c210d947450bfe997b2d0dd576ea6307b658))
+- [G2P-4268](https://openg2p.atlassian.net/browse/G2P-4268) Add persona cost instrumentation, iteration cap, regression mode, and incremental persistence ([`9b01f7c`](https://github.com/OpenG2P/g2p-wiki/commit/9b01f7c95fdaece246db7d49ea410a364c0200e7))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Parallelise source synthesis with a bounded worker pool (SYNTH_CONCURRENCY, default 4). Pages updated. ([`63e235f`](https://github.com/OpenG2P/g2p-wiki/commit/63e235f9e6b4816ac56fe9369b0a4b6e5aa5fcb2))
+- Updated ([`c3a2946`](https://github.com/OpenG2P/g2p-wiki/commit/c3a294613fee2fbe46c32db134b4a93a58ed6b04))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Guard cross synthesis stale-cleanup with a deletion threshold (LLM under-production was wiping established concept pages) ([`a76bf09`](https://github.com/OpenG2P/g2p-wiki/commit/a76bf0971c383f1ff8689b6ce61664b2d9546445))
+- Updated. ([`0e25ae3`](https://github.com/OpenG2P/g2p-wiki/commit/0e25ae396668cf0fc9ab1143aa5e828f0edd39ee))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Broaden elicitation to all personas (evaluator/developer/operator taxonomy) + gap triage pipeline ([`2ad015f`](https://github.com/OpenG2P/g2p-wiki/commit/2ad015f9667d18ede3ecef2d52e9b80d63a9d6d1))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Add persona-elicitation gap pipeline: operator taxonomy + persona-generate + triage (collect→classify→rollup) ([`e54eb3e`](https://github.com/OpenG2P/g2p-wiki/commit/e54eb3ea03891f4b47c46d0f302830b99d06af7a))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Add shared GapRecord schema for the elicit gap pipeline (feedback + persona + taxonomy-scan → source-fix/synthesis-fix/lesson sinks) ([`9bacc36`](https://github.com/OpenG2P/g2p-wiki/commit/9bacc3660d1643f8d5ff2659337b7d403b560660))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Don't persist cross-state on 0-page runs (prevents skip-forever after a failed generation) ([`c9048c7`](https://github.com/OpenG2P/g2p-wiki/commit/c9048c7a8366d8dab77806c69f26fcb4d32239b5))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Exempt append-only log.md from lint frontmatter-completeness check ([`9fb7602`](https://github.com/OpenG2P/g2p-wiki/commit/9fb7602067440ee5668dbc90824796bbfefb9561))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Add GitLab as a repo source (gitlab_repos); ingest:repos now covers GitHub + GitLab ([`42859b4`](https://github.com/OpenG2P/g2p-wiki/commit/42859b4db934eafe0c49c02bf8cad93027a768a6))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Restructuring for specifying sources at one place. ([`d405395`](https://github.com/OpenG2P/g2p-wiki/commit/d405395fbb9af36effbe0292d49dcad7639b4c41))
+
+---
+
+> **What's shown here.** This catalogue lists **every stable release**, plus
+> the **latest 20 develop builds** and the **latest 10 release
+> candidates** per release line -- candidates are KEPT after their release
+> ships, as the audit trail of the release run. Older develop builds and
+> release candidates are pruned as they are superseded. Those versions
+> still exist in the container and Helm
+> registries — they are simply not listed here. This page is generated
+> automatically from commit history; do not edit it by hand.

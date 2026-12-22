@@ -21,6 +21,7 @@ See the **[versioning & CI docs](https://docs.openg2p.org/operations/deployment/
 - **[g2p-advisor](./g2p-advisor/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/g2p-advisor)
 - **[g2p-bridge](./g2p-bridge/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/g2p-bridge)
 - **[g2p-insights](./g2p-insights/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/g2p-insights)
+- **[g2p-wiki](./g2p-wiki/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/g2p-wiki)
 - **[iam](./iam/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/iam)
 - **[id-generator](./id-generator/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/id-generator)
 - **[keycloak-init](./keycloak-init/CHANGELOG)** · [repository ↗](https://github.com/OpenG2P/keycloak-init)

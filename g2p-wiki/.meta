@@ -1,0 +1,4 @@
+name=g2p-wiki
+kind=service
+repo=https://github.com/OpenG2P/g2p-wiki
+images=https://hub.docker.com/r/openg2p/openg2p-wiki-content
