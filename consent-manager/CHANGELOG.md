@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.1.1-rc.121`](#v-1-1-1-rc-121) | 2026-12-22 <span class="time">08:53</span> | release candidate |  |
 | [`1.1.0`](#v-1-1-0) | 2026-12-13 <span class="time">02:13</span> | release |  |
 | [`1.1.1-rc.119`](#v-1-1-1-rc-119) | 2026-12-22 <span class="time">06:27</span> | release candidate |  |
 | [`0.0.0-develop.119`](#v-0-0-0-develop-119) | 2026-12-13 <span class="time">02:07</span> | develop |  |
@@ -315,6 +316,19 @@ Links
 - [G2P-5335](https://openg2p.atlassian.net/browse/G2P-5335) ci: replace docker-build + helm-publish with central build-publish workflow ([`0a508a6`](https://github.com/OpenG2P/consent-manager/commit/0a508a6e8ecbbb33d5b1d6ad898c28e409c051b1))
 
 # Release candidates
+
+<a id="v-1-1-1-rc-121"></a>
+
+## consent-manager 1.1.1-rc.121 — 2026-12-22 <span class="time">08:53 UTC</span>
+
+_commit `6d01158` · changes since 1.1.1-rc.119_
+<!-- build:1.1.1-rc.121 revision:6d01158c386643b99e85db4f288bf4761eaf01d3 ts:1797929372 -->
+
+**Chart:** [openg2p-consent-manager 1.1.1-rc.121](https://openg2p.github.io/openg2p-helm/openg2p-consent-manager-1.1.1-rc.121.tgz)
+
+### Changes
+
+- [G2P-6078](https://openg2p.atlassian.net/browse/G2P-6078) fix(auth): resolve national ID from eSignet userinfo ([`981a4b5`](https://github.com/OpenG2P/consent-manager/commit/981a4b5b6d68bc99b6f2d6c7f778b9c9774a78a7))
 
 <a id="v-1-1-1-rc-119"></a>
 
