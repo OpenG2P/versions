@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/pbms](https://github.com/OpenG2P/pbms) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-12-23 <span class="time">03:56</span> | develop |  |
 | [`4.0.0-rc.22`](#v-4-0-0-rc-22) | 2026-11-02 | release candidate |  |
 | [`0.0.0-develop.22`](#v-0-0-0-develop-22) | 2026-11-02 | develop |  |
 | [`0.0.0-develop.20`](#v-0-0-0-develop-20) | 2026-11-02 | develop |  |
@@ -28,6 +29,31 @@ _commit `032d6d7` · changes since 0.0.0-develop.22_
 _No new commits since 0.0.0-develop.22._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-31"></a>
+
+## pbms — develop 0.0.0-develop.31 (2026-12-23 <span class="time">03:56 UTC</span>)
+
+_commit `6de378c` · changes since 0.0.0-develop.22_
+<!-- build:0.0.0-develop.31 revision:6de378c8b8252fc7c0974ea4aad2ab65753a0346 ts:1797997938 -->
+
+**Chart:** [openg2p-pbms-platform 0.0.0-develop.31](https://openg2p.github.io/openg2p-helm/openg2p-pbms-platform-0.0.0-develop.31.tgz)
+
+### Summary
+
+- **Major:** Migrated authentication to iam-core, replacing Keymanager with Partner Management signing.
+- Enhanced Helm configuration by enabling S3 credentials retrieval from commons secret.
+- Updated documentation with new example environment configurations for registry adapter URLs and general settings.
+- Updated pyupgrade version and refined pre-commit exclusions and imports.
+
+### Changes
+
+- chore: update pyupgrade version and fix pre-commit exclusions and imports ([`0048394`](https://github.com/OpenG2P/pbms/commit/0048394f87d89f994d0f15e550ce1dc85e1a0287))
+- [G2P-6079](https://openg2p.atlassian.net/browse/G2P-6079) feat: replace Keymanager with Partner Management signing ([`f89e078`](https://github.com/OpenG2P/pbms/commit/f89e07862dfd639336017b4f584f1c2dd6f142e2))
+- refactor: migrate authentication to iam-core and update dependency versions ([`ac487ed`](https://github.com/OpenG2P/pbms/commit/ac487ed6d9fd2700c6b8f552a2f8d7b2acfdf61c))
+- [G2P-6011](https://openg2p.atlassian.net/browse/G2P-6011) feat(helm): read S3 creds from commons secret ([`34974e1`](https://github.com/OpenG2P/pbms/commit/34974e17215a2916c1b7be3d4ef912240428161e))
+- docs: update example env for registry adapter URLs ([`91cd2d4`](https://github.com/OpenG2P/pbms/commit/91cd2d479bb8ad1b3c88738a78b8037b08cef402))
+- [G2P-5803](https://openg2p.atlassian.net/browse/G2P-5803) docs: update example env ([`7913e07`](https://github.com/OpenG2P/pbms/commit/7913e07456f9ad129e64d02dba7d14c94784e6b2))
 
 <a id="v-0-0-0-develop-22"></a>
 
