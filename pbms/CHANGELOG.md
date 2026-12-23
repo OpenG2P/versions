@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.33`](#v-0-0-0-develop-33) | 2026-12-23 <span class="time">06:33</span> | develop |  |
 | [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-12-23 <span class="time">03:56</span> | develop |  |
 | [`4.0.0-rc.22`](#v-4-0-0-rc-22) | 2026-11-02 | release candidate |  |
 | [`0.0.0-develop.22`](#v-0-0-0-develop-22) | 2026-11-02 | develop |  |
@@ -29,6 +30,19 @@ _commit `032d6d7` · changes since 0.0.0-develop.22_
 _No new commits since 0.0.0-develop.22._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-33"></a>
+
+## pbms — develop 0.0.0-develop.33 (2026-12-23 <span class="time">06:33 UTC</span>)
+
+_commit `b708a14` · changes since 0.0.0-develop.31_
+<!-- build:0.0.0-develop.33 revision:b708a1468e3747d5ec4480f62a2e0ed3938e2e3a ts:1798007321 -->
+
+**Chart:** [openg2p-pbms-platform 0.0.0-develop.33](https://openg2p.github.io/openg2p-helm/openg2p-pbms-platform-0.0.0-develop.33.tgz)
+
+### Changes
+
+- fix(celery): use celery[redis] extra - kombu&gt;=5.7 imports packaging in the redis transport ([`3895539`](https://github.com/OpenG2P/pbms/commit/3895539585045ddfe769f86410b3aee6c1549192))
 
 <a id="v-0-0-0-develop-31"></a>
 
