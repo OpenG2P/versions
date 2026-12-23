@@ -4,8 +4,9 @@ _Published automatically._
 
 **Repository:** [github.com/OpenG2P/mowsa-nsr](https://github.com/OpenG2P/mowsa-nsr) · **Container images:** [Container Registry](https://hub.docker.com/u/openg2p)
 
-| Version | Date | Type | Notes |
+| Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.2.1-rc.355`](#v-1-2-1-rc-355) | 2026-12-23 <span class="time">12:03</span> | release candidate |  |
 | [`1.2.1-rc.348`](#v-1-2-1-rc-348) | 2026-12-04 | release candidate |  |
 | [`1.2.1-rc.346`](#v-1-2-1-rc-346) | 2026-11-27 | release candidate |  |
 | [`1.2.1-rc.343`](#v-1-2-1-rc-343) | 2026-11-05 | release candidate |  |
@@ -15,7 +16,6 @@ _Published automatically._
 | [`1.2.1-rc.335`](#v-1-2-1-rc-335) | 2026-10-08 | release candidate |  |
 | [`1.2.1-rc.334`](#v-1-2-1-rc-334) | 2026-10-07 | release candidate |  |
 | [`1.2.1-rc.332`](#v-1-2-1-rc-332) | 2026-10-07 | release candidate |  |
-| [`1.2.1-rc.329`](#v-1-2-1-rc-329) | 2026-09-25 | release candidate |  |
 | [`1.2.0`](#v-1-2-0) | 2026-09-04 | release |  |
 | [`1.2.0-rc.304`](#v-1-2-0-rc-304) | 2026-09-03 | release candidate |  |
 | [`1.2.0-rc.303`](#v-1-2-0-rc-303) | 2026-09-03 | release candidate |  |
@@ -161,6 +161,28 @@ _AI summary unavailable — re-run the workflow with `changelog_regenerate=1.2.0
 
 # Release candidates
 
+<a id="v-1-2-1-rc-355"></a>
+
+## mowsa-nsr 1.2.1-rc.355 — 2026-12-23 <span class="time">12:03 UTC</span>
+
+_commit `8377d28` · changes since 1.2.1-rc.348_
+<!-- build:1.2.1-rc.355 revision:8377d282d42c40a27ff8e8d828868db8ffc0d365 ts:1798027219 -->
+
+**Chart:** [mowsa-nsr 1.2.1-rc.355](https://openg2p.github.io/openg2p-helm/mowsa-nsr-1.2.1-rc.355.tgz)
+
+### Summary
+
+_AI summary unavailable — re-run the workflow with `changelog_regenerate=1.2.1-rc.355` to generate it._
+
+### Changes
+
+- Add AWE metadata to db-seed, activate approval policies, update individual vulnerability section widget visibility, and fix inbound template conflict resolution ([`b509932`](https://github.com/OpenG2P/mowsa-nsr/commit/b509932062bd541d913e55259279dd7eaf356663))
+- Update RP_VERSION to 1.2.4-rc.889 across Dockerfiles and Helm chart dependencies, update S3/object store configurations, and migrate MinIO environment variables to generic S3 variables in db-seed ([`dc66b33`](https://github.com/OpenG2P/mowsa-nsr/commit/dc66b333137118a176d639778b0bb058ba78d5fe))
+- [G2P-5571](https://openg2p.atlassian.net/browse/G2P-5571) Add individual JSONL and CSV import mechanisms, templates, and language translations, and remove obsolete WebSub/ODK templates and VC configurations ([`05d1633`](https://github.com/OpenG2P/mowsa-nsr/commit/05d16335a8702a8dd00a4a76db3b19cc2a35be13))
+- [G2P-6074](https://openg2p.atlassian.net/browse/G2P-6074) Clear High Mobility Indicator, PLW Status, and PLW Date when parent fields change ([`0ed3132`](https://github.com/OpenG2P/mowsa-nsr/commit/0ed313230a20cc3708baa3cd28616b142894c673))
+- [G2P-5095](https://openg2p.atlassian.net/browse/G2P-5095) in household intake record name is not being created. Make the record name for household the household head name, make room_count required ([`5657ce2`](https://github.com/OpenG2P/mowsa-nsr/commit/5657ce2c817e9acca3dc586d77f61d70bf20486a))
+- [G2P-6017](https://openg2p.atlassian.net/browse/G2P-6017) NSR- PLW Status should only visible for Females only,  Update register sections, UI tab sections, and language translation configurations ([`f74c400`](https://github.com/OpenG2P/mowsa-nsr/commit/f74c400f1b95d892e479fa52e2125077433e3226))
+
 <a id="v-1-2-1-rc-348"></a>
 
 ## mowsa-nsr 1.2.1-rc.348 — 2026-12-04
@@ -292,19 +314,6 @@ _AI summary unavailable — re-run the workflow with `changelog_regenerate=1.2.1
 
 - modify SQL metadata for g2p_attribute_values and g2p_attributes to enhance attribute definitions, and improve language translations for better clarity in the UI. ([`94a169f`](https://github.com/OpenG2P/mowsa-nsr/commit/94a169fa7c129f44d4e8d90fcc529c95ffcf4cf0))
 - Update SQL metadata for g2p_register_schemas and g2p_register_sections to include 'record_status' field in household and individual program enrollments ([`f87976c`](https://github.com/OpenG2P/mowsa-nsr/commit/f87976c0e55a3cf221328b7a34aa3601bc7a45c8))
-
-<a id="v-1-2-1-rc-329"></a>
-
-## mowsa-nsr 1.2.1-rc.329 — 2026-09-25
-
-_commit `bbbcfdc` · changes since 1.2.1-rc.327_
-<!-- build:1.2.1-rc.329 revision:bbbcfdcd7da144cc2e9ab409fdba8741aa1252a6 ts:1790359923 -->
-
-**Chart:** [mowsa-nsr 1.2.1-rc.329](https://openg2p.github.io/openg2p-helm/mowsa-nsr-1.2.1-rc.329.tgz)
-
-### Changes
-
-- Add psycopg[binary] dependency to pyproject.toml for PostgreSQL support. ([`cf6b2ef`](https://github.com/OpenG2P/mowsa-nsr/commit/cf6b2ef6a0838e07e5f7fb81b99160e6cd5021ba))
 
 <a id="v-1-2-0-rc-304"></a>
 
