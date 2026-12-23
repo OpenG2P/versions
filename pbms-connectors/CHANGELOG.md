@@ -6,12 +6,26 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.37`](#v-0-0-0-develop-37) | 2026-12-23 <span class="time">06:41</span> | develop |  |
 | [`0.0.0-develop.35`](#v-0-0-0-develop-35) | 2026-12-23 <span class="time">04:04</span> | develop |  |
 | [`0.0.0-develop.30`](#v-0-0-0-develop-30) | 2026-11-10 | develop |  |
 | [`0.0.0-develop.28`](#v-0-0-0-develop-28) | 2026-11-02 | develop |  |
 | [`0.0.0-develop.18`](#v-0-0-0-develop-18) | 2026-11-02 | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-37"></a>
+
+## pbms-connectors — develop 0.0.0-develop.37 (2026-12-23 <span class="time">06:41 UTC</span>)
+
+_commit `fc31d49` · changes since 0.0.0-develop.35_
+<!-- build:0.0.0-develop.37 revision:fc31d49ca903ac20dbf759f6d8da031491c4b43e ts:1798007886 -->
+
+**Chart:** [openg2p-pbms 0.0.0-develop.37](https://openg2p.github.io/openg2p-helm/openg2p-pbms-0.0.0-develop.37.tgz)
+
+### Changes
+
+- chore: pin openg2p-pbms-platform to 0.0.0-develop.33 ([`a6b05b2`](https://github.com/OpenG2P/pbms-connectors/commit/a6b05b262baf49eb984e789d4bf761b2569da8fc))
 
 <a id="v-0-0-0-develop-35"></a>
 
