@@ -6,10 +6,22 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.66`](#v-0-0-0-develop-66) | 2026-12-24 <span class="time">00:51</span> | develop |  |
 | [`0.0.0-develop.65`](#v-0-0-0-develop-65) | 2026-12-22 <span class="time">11:55</span> | develop |  |
 | [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-22 <span class="time">01:26</span> | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-66"></a>
+
+## g2p-wiki — develop 0.0.0-develop.66 (2026-12-24 <span class="time">00:51 UTC</span>)
+
+_commit `09976e3` · changes since 0.0.0-develop.65_
+<!-- build:0.0.0-develop.66 revision:09976e36e496ba14f2dc219cf85cd71c10789c8f ts:1798073256 -->
+
+### Changes
+
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Workflows: do what the user asks outside the method, but say what differs and what is not backed by OpenG2P sources; never invent facts, steps or commands ([`09976e3`](https://github.com/OpenG2P/g2p-wiki/commit/09976e36e496ba14f2dc219cf85cd71c10789c8f))
 
 <a id="v-0-0-0-develop-65"></a>
 
