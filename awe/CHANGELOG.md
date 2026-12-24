@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.111`](#v-0-0-0-develop-111) | 2026-12-24 <span class="time">04:01</span> | develop |  |
 | [`1.3.0`](#v-1-3-0) | 2026-12-13 <span class="time">02:18</span> | release |  |
 | [`0.0.0-develop.109`](#v-0-0-0-develop-109) | 2026-12-13 <span class="time">02:09</span> | develop |  |
 | [`0.0.0-develop.108`](#v-0-0-0-develop-108) | 2026-12-13 <span class="time">00:49</span> | develop |  |
@@ -409,6 +410,19 @@ _commit `27c7f19` · changes since 1.1.0_
 - Update version to 1.1.0 in Chart.yaml, pyproject.toml, package.json, and package-lock.json ([`e5a25b4`](https://github.com/OpenG2P/awe/commit/e5a25b441a5d04671b55f035b126c0a0c7ab5632))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-111"></a>
+
+## awe — develop 0.0.0-develop.111 (2026-12-24 <span class="time">04:01 UTC</span>)
+
+_commit `dc4d45a` · changes since 0.0.0-develop.109_
+<!-- build:0.0.0-develop.111 revision:dc4d45a260d19270d34aaa4b285d3d8dfb5c1229 ts:1798084747 -->
+
+**Chart:** [openg2p-awe 0.0.0-develop.111](https://openg2p.github.io/openg2p-helm/openg2p-awe-0.0.0-develop.111.tgz)
+
+### Changes
+
+- [G2P-6082](https://openg2p.atlassian.net/browse/G2P-6082) Update client ID references from awe-admin-portal to awe-staff across configuration and scripts ([`1d56381`](https://github.com/OpenG2P/awe/commit/1d5638171b959f83ce70f2ca8651adaf3f9646e3))
 
 <a id="v-0-0-0-develop-109"></a>
 
