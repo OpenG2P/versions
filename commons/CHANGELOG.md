@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.428`](#v-0-0-0-develop-428) | 2026-12-24 <span class="time">04:01</span> | develop |  |
 | [`2.4.1`](#v-2-4-1) | 2026-12-13 <span class="time">13:06</span> | release |  |
 | [`0.0.0-develop.424`](#v-0-0-0-develop-424) | 2026-12-13 <span class="time">12:55</span> | develop |  |
 | [`2.4.0`](#v-2-4-0) | 2026-12-13 <span class="time">11:53</span> | release |  |
@@ -27,7 +28,6 @@ _Published automatically._
 | [`0.0.0-develop.346`](#v-0-0-0-develop-346) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.345`](#v-0-0-0-develop-345) | 2026-11-27 | develop |  |
 | [`0.0.0-develop.344`](#v-0-0-0-develop-344) | 2026-11-27 | develop |  |
-| [`0.0.0-develop.342`](#v-0-0-0-develop-342) | 2026-11-23 | develop |  |
 | [`2.3.4-rc.268`](#v-2-3-4-rc-268) | 2026-11-18 | release candidate |  |
 | [`2.3.4-rc.264`](#v-2-3-4-rc-264) | 2026-11-18 | release candidate |  |
 | [`2.3.4`](#v-2-3-4) | 2026-11-18 | release |  |
@@ -915,6 +915,26 @@ _commit `ffabcdc` · changes since 2.2.1_
 
 # Develop builds
 
+<a id="v-0-0-0-develop-428"></a>
+
+## commons — develop 0.0.0-develop.428 (2026-12-24 <span class="time">04:01 UTC</span>)
+
+_commit `13238ef` · changes since 0.0.0-develop.424_
+<!-- build:0.0.0-develop.428 revision:13238efb5c91b52b7152af62109b440c5f2f773d ts:1798084725 -->
+
+**Charts:** [openg2p-commons-base 0.0.0-develop.428](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.428.tgz) · [openg2p-commons-services 0.0.0-develop.428](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.428.tgz)
+
+### Summary
+
+- Keycloak updates: revised client references and updated client IDs and roles for agent and staff portals to enhance authentication management.
+- Caching enhancement: added redis-bene-profile configuration to the Helm chart for improved beneficiary profile caching.
+
+### Changes
+
+- Update Keycloak client references in staff portal configuration and uninstall script ([`d48d4cf`](https://github.com/OpenG2P/commons/commit/d48d4cf5681f4ab55b0085132f13b95261cb432c))
+- Update Keycloak client IDs and roles for agent and staff portals ([`6c61eda`](https://github.com/OpenG2P/commons/commit/6c61eda6cba7cdb11e7b7f277bb468463da704ec))
+- [G2P-6025](https://openg2p.atlassian.net/browse/G2P-6025) Add redis-bene-profile configuration to Helm chart for beneficiary profile caching ([`a68e59b`](https://github.com/OpenG2P/commons/commit/a68e59b1a6295db3a06ea4d536713f6b8f2a905f))
+
 <a id="v-0-0-0-develop-424"></a>
 
 ## commons — develop 0.0.0-develop.424 (2026-12-13 <span class="time">12:55 UTC</span>)
@@ -1255,25 +1275,6 @@ _commit `c3fcf2b` · changes since 0.0.0-develop.342_
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: consent-manager develop.96, partner-management develop.41 (consent templates and the use-case catalogue from http://composite-api) ([`c3fcf2b`](https://github.com/OpenG2P/commons/commit/c3fcf2b1491d3fda80527f2a1d8ff22a2a2355eb))
 - Bumped up all versions. ([`70528ae`](https://github.com/OpenG2P/commons/commit/70528ae3b363ac83e7bcf428e4409770b64613f6))
-
-<a id="v-0-0-0-develop-342"></a>
-
-## commons — develop 0.0.0-develop.342 (2026-11-23)
-
-_commit `56935af` · changes since 0.0.0-develop.340_
-<!-- build:0.0.0-develop.342 revision:56935af950cea26b8def15b1ad4cb2804056abd9 ts:1795404214 -->
-
-**Charts:** [openg2p-commons-base 0.0.0-develop.342](https://openg2p.github.io/openg2p-helm/openg2p-commons-base-0.0.0-develop.342.tgz) · [openg2p-commons-services 0.0.0-develop.342](https://openg2p.github.io/openg2p-helm/openg2p-commons-services-0.0.0-develop.342.tgz)
-
-### Summary
-
-- New feature: Agents Registry lists introduced in Commons Services for better management of master data.
-- Enhanced functionality: Consent Manager now includes an option for "Allow Assisted Confirmation (no form)?" to streamline user consent processes.
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Master Data 0.0.0-develop.128 (Agents Registry lists) ([`56935af`](https://github.com/OpenG2P/commons/commit/56935af950cea26b8def15b1ad4cb2804056abd9))
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Commons Services: Consent Manager question "Allow Assisted Confirmation (no form)?" ([`8b65f6e`](https://github.com/OpenG2P/commons/commit/8b65f6e27fb1135b4db5dea2387c40b81eb65285))
 
 ---
 
