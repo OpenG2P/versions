@@ -6,12 +6,26 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.69`](#v-0-0-0-develop-69) | 2026-12-25 <span class="time">02:06</span> | develop |  |
 | [`0.0.0-develop.68`](#v-0-0-0-develop-68) | 2026-12-25 <span class="time">01:59</span> | develop |  |
 | [`0.0.0-develop.66`](#v-0-0-0-develop-66) | 2026-12-24 <span class="time">00:51</span> | develop |  |
 | [`0.0.0-develop.65`](#v-0-0-0-develop-65) | 2026-12-22 <span class="time">11:55</span> | develop |  |
 | [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-22 <span class="time">01:26</span> | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-69"></a>
+
+## g2p-wiki — develop 0.0.0-develop.69 (2026-12-25 <span class="time">02:06 UTC</span>)
+
+_commit `13a9f8c` · changes since 0.0.0-develop.68_
+<!-- build:0.0.0-develop.69 revision:13a9f8cdd6899b931aa0cf0ea738b61430da163c ts:1798164121 -->
+
+**Chart:** [openg2p-mcp-server 0.0.0-develop.69](https://openg2p.github.io/openg2p-helm/openg2p-mcp-server-0.0.0-develop.69.tgz)
+
+### Changes
+
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) MCP chart: allow ChatGPT sign-in addresses by default; point tools README to the documentation ([`13a9f8c`](https://github.com/OpenG2P/g2p-wiki/commit/13a9f8cdd6899b931aa0cf0ea738b61430da163c))
 
 <a id="v-0-0-0-develop-68"></a>
 
