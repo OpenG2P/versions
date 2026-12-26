@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.71`](#v-0-0-0-develop-71) | 2026-12-26 <span class="time">07:35</span> | develop |  |
 | [`0.0.0-develop.69`](#v-0-0-0-develop-69) | 2026-12-25 <span class="time">02:06</span> | develop |  |
 | [`0.0.0-develop.68`](#v-0-0-0-develop-68) | 2026-12-25 <span class="time">01:59</span> | develop |  |
 | [`0.0.0-develop.66`](#v-0-0-0-develop-66) | 2026-12-24 <span class="time">00:51</span> | develop |  |
@@ -13,6 +14,25 @@ _Published automatically._
 | [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-22 <span class="time">01:26</span> | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-71"></a>
+
+## g2p-wiki — develop 0.0.0-develop.71 (2026-12-26 <span class="time">07:35 UTC</span>)
+
+_commit `014ff70` · changes since 0.0.0-develop.69_
+<!-- build:0.0.0-develop.71 revision:014ff70a3eeae422b649faf72ab37c20fffa5ca1 ts:1798270322 -->
+
+**Chart:** [openg2p-mcp-server 0.0.0-develop.71](https://openg2p.github.io/openg2p-helm/openg2p-mcp-server-0.0.0-develop.71.tgz)
+
+### Summary
+
+- Workflow enhancements: added method notes to workflows for clarity and feedback solicitation.
+- Keycloak updates: changed the realm display name to "MCP" for better identification.
+
+### Changes
+
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Workflows: end with a method note (workflow used, changes from the method, parts not from OpenG2P sources) and ask once for feedback ([`014ff70`](https://github.com/OpenG2P/g2p-wiki/commit/014ff70a3eeae422b649faf72ab37c20fffa5ca1))
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) MCP chart: change the Keycloak realm display name to "MCP" ([`58d8fad`](https://github.com/OpenG2P/g2p-wiki/commit/58d8fad4a0a2247e0b682f0d78af34b2a676ce44))
 
 <a id="v-0-0-0-develop-69"></a>
 
