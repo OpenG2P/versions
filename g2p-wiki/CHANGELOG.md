@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.72`](#v-0-0-0-develop-72) | 2026-12-27 <span class="time">01:17</span> | develop |  |
 | [`0.0.0-develop.71`](#v-0-0-0-develop-71) | 2026-12-26 <span class="time">07:35</span> | develop |  |
 | [`0.0.0-develop.69`](#v-0-0-0-develop-69) | 2026-12-25 <span class="time">02:06</span> | develop |  |
 | [`0.0.0-develop.68`](#v-0-0-0-develop-68) | 2026-12-25 <span class="time">01:59</span> | develop |  |
@@ -14,6 +15,19 @@ _Published automatically._
 | [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-22 <span class="time">01:26</span> | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-72"></a>
+
+## g2p-wiki — develop 0.0.0-develop.72 (2026-12-27 <span class="time">01:17 UTC</span>)
+
+_commit `3a24246` · changes since 0.0.0-develop.71_
+<!-- build:0.0.0-develop.72 revision:3a24246e989c6359f049cb3de62bcde8e2623e6b ts:1798333995 -->
+
+**Chart:** [openg2p-mcp-server 0.0.0-develop.72](https://openg2p.github.io/openg2p-helm/openg2p-mcp-server-0.0.0-develop.72.tgz)
+
+### Changes
+
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) MCP server: ask for feedback once per topic and at the end of workflows; report at most one documentation gap per task; shorten server instructions so that clients don't cut them off; leave closed gaps out of the triage report ([`3a24246`](https://github.com/OpenG2P/g2p-wiki/commit/3a24246e989c6359f049cb3de62bcde8e2623e6b))
 
 <a id="v-0-0-0-develop-71"></a>
 
