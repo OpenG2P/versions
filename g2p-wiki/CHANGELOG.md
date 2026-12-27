@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.74`](#v-0-0-0-develop-74) | 2026-12-27 <span class="time">16:16</span> | develop |  |
 | [`0.0.0-develop.73`](#v-0-0-0-develop-73) | 2026-12-27 <span class="time">12:32</span> | develop |  |
 | [`0.0.0-develop.72`](#v-0-0-0-develop-72) | 2026-12-27 <span class="time">01:17</span> | develop |  |
 | [`0.0.0-develop.71`](#v-0-0-0-develop-71) | 2026-12-26 <span class="time">07:35</span> | develop |  |
@@ -16,6 +17,19 @@ _Published automatically._
 | [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-22 <span class="time">01:26</span> | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-74"></a>
+
+## g2p-wiki — develop 0.0.0-develop.74 (2026-12-27 <span class="time">16:16 UTC</span>)
+
+_commit `b4bbbec` · changes since 0.0.0-develop.73_
+<!-- build:0.0.0-develop.74 revision:b4bbbecb115e28d4c51c8a5bc0a05bfdd8f3d641 ts:1798387404 -->
+
+**Chart:** [openg2p-mcp-server 0.0.0-develop.74](https://openg2p.github.io/openg2p-helm/openg2p-mcp-server-0.0.0-develop.74.tgz)
+
+### Changes
+
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Remove the registry use case implementation playbook, its MCP tool and copy script; point workflows to "Building a Registry" ([`b4bbbec`](https://github.com/OpenG2P/g2p-wiki/commit/b4bbbecb115e28d4c51c8a5bc0a05bfdd8f3d641))
 
 <a id="v-0-0-0-develop-73"></a>
 
