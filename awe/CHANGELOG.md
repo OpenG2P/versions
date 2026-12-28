@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.113`](#v-0-0-0-develop-113) | 2026-12-28 <span class="time">11:49</span> | develop |  |
 | [`0.0.0-develop.111`](#v-0-0-0-develop-111) | 2026-12-24 <span class="time">04:01</span> | develop |  |
 | [`1.3.0`](#v-1-3-0) | 2026-12-13 <span class="time">02:18</span> | release |  |
 | [`0.0.0-develop.109`](#v-0-0-0-develop-109) | 2026-12-13 <span class="time">02:09</span> | develop |  |
@@ -410,6 +411,19 @@ _commit `27c7f19` · changes since 1.1.0_
 - Update version to 1.1.0 in Chart.yaml, pyproject.toml, package.json, and package-lock.json ([`e5a25b4`](https://github.com/OpenG2P/awe/commit/e5a25b441a5d04671b55f035b126c0a0c7ab5632))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-113"></a>
+
+## awe — develop 0.0.0-develop.113 (2026-12-28 <span class="time">11:49 UTC</span>)
+
+_commit `c7a5b5b` · changes since 0.0.0-develop.111_
+<!-- build:0.0.0-develop.113 revision:c7a5b5b36c2422fdf43ccac53da082005210b33e ts:1798458380 -->
+
+**Chart:** [openg2p-awe 0.0.0-develop.113](https://openg2p.github.io/openg2p-helm/openg2p-awe-0.0.0-develop.113.tgz)
+
+### Changes
+
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Remove documentation from the repo; README now only links to the docs site ([`801c632`](https://github.com/OpenG2P/awe/commit/801c6323ea02c72cbcdf0e4c757b11302d4b4bcd))
 
 <a id="v-0-0-0-develop-111"></a>
 
