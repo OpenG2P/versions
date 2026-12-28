@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.53`](#v-0-0-0-develop-53) | 2026-12-28 <span class="time">02:12</span> | develop |  |
 | [`1.1.3`](#v-1-1-3) | 2026-12-18 <span class="time">11:19</span> | release |  |
 | [`1.1.3-rc.52`](#v-1-1-3-rc-52) | 2026-12-18 <span class="time">10:44</span> | release candidate |  |
 | [`1.1.2`](#v-1-1-2) | 2026-09-01 | release |  |
@@ -174,6 +175,30 @@ _commit `6afff1c` · changes since 0.0.0-develop.47_
 _No new commits since 0.0.0-develop.47._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-53"></a>
+
+## id-generator — develop 0.0.0-develop.53 (2026-12-28 <span class="time">02:12 UTC</span>)
+
+_commit `27df3c0` · changes since 0.0.0-develop.47_
+<!-- build:0.0.0-develop.53 revision:27df3c02e70208816e8e271bd1e95069cc6c7995 ts:1798423775 -->
+
+**Chart:** [openg2p-id-generator 0.0.0-develop.53](https://openg2p.github.io/openg2p-helm/openg2p-id-generator-0.0.0-develop.53.tgz)
+
+### Summary
+
+- **Major:** New feature: added batch ID issuance endpoint with configurable max issue batch size and raised pool defaults for improved performance.
+- Performance enhancement: optimized ID pool operations with batch inserts using multi-row statements.
+- Documentation updates: corrected ID space estimates and moved relevant documentation out of the main codebase.
+- Dependency update: image tag upgraded to version 1.1.2.
+
+### Changes
+
+- [G2P-6087](https://openg2p.atlassian.net/browse/G2P-6087) Correct ID space estimates, fix false exhaustion, move docs out ([`27df3c0`](https://github.com/OpenG2P/id-generator/commit/27df3c02e70208816e8e271bd1e95069cc6c7995))
+- [G2P-6071](https://openg2p.atlassian.net/browse/G2P-6071) feat(api): add batch ID issuance endpoint ([`6d18736`](https://github.com/OpenG2P/id-generator/commit/6d187368afbaf21432b0527e71dd2379ced1b247))
+- [G2P-6071](https://openg2p.atlassian.net/browse/G2P-6071) feat(config): add max_issue_batch_size and raise pool defaults ([`168fe8e`](https://github.com/OpenG2P/id-generator/commit/168fe8eb1c4d5742a2c4c63e9f354e804dc5dbc2))
+- [G2P-6071](https://openg2p.atlassian.net/browse/G2P-6071) perf(pool): batch ID inserts via multi-row statements ([`57acd5a`](https://github.com/OpenG2P/id-generator/commit/57acd5a94a4bba804f5192fb43725f386245c286))
+- Update image tag to version 1.1.2 ([`ebf72ed`](https://github.com/OpenG2P/id-generator/commit/ebf72eda719326b9a2be5cefbccd89deda0d9c3c))
 
 <a id="v-0-0-0-develop-47"></a>
 
