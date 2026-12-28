@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.3-rc.935`](#v-1-3-3-rc-935) | 2026-12-28 <span class="time">12:05</span> | release candidate |  |
 | [`1.3.3-rc.934`](#v-1-3-3-rc-934) | 2026-12-28 <span class="time">06:17</span> | release candidate |  |
 | [`0.0.0-develop.886`](#v-0-0-0-develop-886) | 2026-12-21 <span class="time">13:26</span> | develop |  |
 | [`1.3.3-rc.932`](#v-1-3-3-rc-932) | 2026-12-19 <span class="time">02:45</span> | release candidate |  |
@@ -1116,6 +1117,19 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-3-rc-935"></a>
+
+## registry-platform 1.3.3-rc.935 — 2026-12-28 <span class="time">12:05 UTC</span>
+
+_commit `9d22665` · changes since 1.3.3-rc.934_
+<!-- build:1.3.3-rc.935 revision:9d22665c21cf2a6800ecfddcbb15e7e2679fce74 ts:1798459170 -->
+
+**Chart:** [openg2p-registry 1.3.3-rc.935](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.3-rc.935.tgz)
+
+### Changes
+
+- [G2P-6072](https://openg2p.atlassian.net/browse/G2P-6072) [G2P-6073](https://openg2p.atlassian.net/browse/G2P-6073) Activity registers: a register's own rules can read the registry's records and know which activity a correction replaces; they are checked again before a rejected correction brings the original back ([`9d22665`](https://github.com/OpenG2P/registry-platform/commit/9d22665c21cf2a6800ecfddcbb15e7e2679fce74))
 
 <a id="v-1-3-3-rc-934"></a>
 
