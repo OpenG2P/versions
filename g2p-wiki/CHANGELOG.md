@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.76`](#v-0-0-0-develop-76) | 2026-12-28 <span class="time">11:30</span> | develop |  |
 | [`0.0.0-develop.75`](#v-0-0-0-develop-75) | 2026-12-28 <span class="time">01:35</span> | develop |  |
 | [`0.0.0-develop.74`](#v-0-0-0-develop-74) | 2026-12-27 <span class="time">16:16</span> | develop |  |
 | [`0.0.0-develop.73`](#v-0-0-0-develop-73) | 2026-12-27 <span class="time">12:32</span> | develop |  |
@@ -18,6 +19,19 @@ _Published automatically._
 | [`0.0.0-develop.63`](#v-0-0-0-develop-63) | 2026-12-22 <span class="time">01:26</span> | develop |  |
 
 # Develop builds
+
+<a id="v-0-0-0-develop-76"></a>
+
+## g2p-wiki — develop 0.0.0-develop.76 (2026-12-28 <span class="time">11:30 UTC</span>)
+
+_commit `a77478a` · changes since 0.0.0-develop.75_
+<!-- build:0.0.0-develop.76 revision:a77478a96a2a8fd76c856e394cb1481244bfad0c ts:1798457211 -->
+
+**Chart:** [openg2p-mcp-server 0.0.0-develop.76](https://openg2p.github.io/openg2p-helm/openg2p-mcp-server-0.0.0-develop.76.tgz)
+
+### Changes
+
+- [G2P-4691](https://openg2p.atlassian.net/browse/G2P-4691) Full wiki update; count API endpoints exactly from the specs; close four contradictions ([`a77478a`](https://github.com/OpenG2P/g2p-wiki/commit/a77478a96a2a8fd76c856e394cb1481244bfad0c))
 
 <a id="v-0-0-0-develop-75"></a>
 
