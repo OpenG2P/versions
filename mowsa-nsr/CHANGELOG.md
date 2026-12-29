@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.2.1-rc.357`](#v-1-2-1-rc-357) | 2026-12-29 <span class="time">05:50</span> | release candidate |  |
 | [`1.2.1-rc.355`](#v-1-2-1-rc-355) | 2026-12-23 <span class="time">12:03</span> | release candidate |  |
 | [`1.2.1-rc.348`](#v-1-2-1-rc-348) | 2026-12-04 | release candidate |  |
 | [`1.2.1-rc.346`](#v-1-2-1-rc-346) | 2026-11-27 | release candidate |  |
@@ -15,7 +16,6 @@ _Published automatically._
 | [`1.2.1-rc.338`](#v-1-2-1-rc-338) | 2026-10-27 | release candidate |  |
 | [`1.2.1-rc.335`](#v-1-2-1-rc-335) | 2026-10-08 | release candidate |  |
 | [`1.2.1-rc.334`](#v-1-2-1-rc-334) | 2026-10-07 | release candidate |  |
-| [`1.2.1-rc.332`](#v-1-2-1-rc-332) | 2026-10-07 | release candidate |  |
 | [`1.2.0`](#v-1-2-0) | 2026-09-04 | release |  |
 | [`1.2.0-rc.304`](#v-1-2-0-rc-304) | 2026-09-03 | release candidate |  |
 | [`1.2.0-rc.303`](#v-1-2-0-rc-303) | 2026-09-03 | release candidate |  |
@@ -161,6 +161,19 @@ _AI summary unavailable — re-run the workflow with `changelog_regenerate=1.2.0
 
 # Release candidates
 
+<a id="v-1-2-1-rc-357"></a>
+
+## mowsa-nsr 1.2.1-rc.357 — 2026-12-29 <span class="time">05:50 UTC</span>
+
+_commit `27a0fc9` · changes since 1.2.1-rc.355_
+<!-- build:1.2.1-rc.357 revision:27a0fc96113517bf4c88d5b137cd9afb174fd97b ts:1798523274 -->
+
+**Chart:** [mowsa-nsr 1.2.1-rc.357](https://openg2p.github.io/openg2p-helm/mowsa-nsr-1.2.1-rc.357.tgz)
+
+### Changes
+
+- Update RP_VERSION to 1.2.4-rc.894 across Dockerfiles and Helm chart dependencies ([`2eec94a`](https://github.com/OpenG2P/mowsa-nsr/commit/2eec94a0be12ba3b95285454be46e87c466d7e09))
+
 <a id="v-1-2-1-rc-355"></a>
 
 ## mowsa-nsr 1.2.1-rc.355 — 2026-12-23 <span class="time">12:03 UTC</span>
@@ -296,24 +309,6 @@ _commit `14f4d35` · changes since 1.2.1-rc.332_
 ### Changes
 
 - Update RP_VERSION to 1.2.2-rc.544 in Dockerfiles and Chart.yaml for all services to align with the latest registry version. ([`e0e3c08`](https://github.com/OpenG2P/mowsa-nsr/commit/e0e3c0891b81fc8b9812d1ac3c9905c07d9e2163))
-
-<a id="v-1-2-1-rc-332"></a>
-
-## mowsa-nsr 1.2.1-rc.332 — 2026-10-07
-
-_commit `63a8c0a` · changes since 1.2.1-rc.329_
-<!-- build:1.2.1-rc.332 revision:63a8c0a3bc24bb244b31044b99cefc90ce771d49 ts:1791373605 -->
-
-**Chart:** [mowsa-nsr 1.2.1-rc.332](https://openg2p.github.io/openg2p-helm/mowsa-nsr-1.2.1-rc.332.tgz)
-
-### Summary
-
-_AI summary unavailable — re-run the workflow with `changelog_regenerate=1.2.1-rc.332` to generate it._
-
-### Changes
-
-- modify SQL metadata for g2p_attribute_values and g2p_attributes to enhance attribute definitions, and improve language translations for better clarity in the UI. ([`94a169f`](https://github.com/OpenG2P/mowsa-nsr/commit/94a169fa7c129f44d4e8d90fcc529c95ffcf4cf0))
-- Update SQL metadata for g2p_register_schemas and g2p_register_sections to include 'record_status' field in household and individual program enrollments ([`f87976c`](https://github.com/OpenG2P/mowsa-nsr/commit/f87976c0e55a3cf221328b7a34aa3601bc7a45c8))
 
 <a id="v-1-2-0-rc-304"></a>
 
