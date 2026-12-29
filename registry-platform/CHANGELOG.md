@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.2.4-rc.894`](#v-1-2-4-rc-894) | 2026-12-29 <span class="time">05:41</span> | release candidate |  |
 | [`1.3.3-rc.935`](#v-1-3-3-rc-935) | 2026-12-28 <span class="time">12:05</span> | release candidate |  |
 | [`1.3.3-rc.934`](#v-1-3-3-rc-934) | 2026-12-28 <span class="time">06:17</span> | release candidate |  |
 | [`0.0.0-develop.886`](#v-0-0-0-develop-886) | 2026-12-21 <span class="time">13:26</span> | develop |  |
@@ -1472,6 +1473,29 @@ _commit `b19d18b` · changes since 1.3.0-rc.885_
 ### Changes
 
 - [G2P-6012](https://openg2p.atlassian.net/browse/G2P-6012) test(functional): replace MinIO with Garage in compose gate ([`b6402a0`](https://github.com/OpenG2P/registry-platform/commit/b6402a01b4fa2059c65f3d161f42eedeba889620))
+
+<a id="v-1-2-4-rc-894"></a>
+
+## registry-platform 1.2.4-rc.894 — 2026-12-29 <span class="time">05:41 UTC</span>
+
+_commit `965af9b` · changes since 1.2.4-rc.889_
+<!-- build:1.2.4-rc.894 revision:965af9b031c2e5576a55532e65ab9f158ca03229 ts:1798522596 -->
+
+**Chart:** [openg2p-registry 1.2.4-rc.894](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.2.4-rc.894.tgz)
+
+### Summary
+
+- **Major:** New partner API feature: added document endpoints and implemented document linking for ingestion.
+- Build updates: integrated fastapi-common 1.4.0 and iam-core 1.5.0 into service images.
+- Testing enhancements: fixed consent DCI search to template keys, improving test coverage and reliability.
+- Codebase expansion: introduced 12 new files related to the partner API documents, including controllers, helpers, and schemas.
+
+### Changes
+
+- fix(tests): consent DCI search to template keys ([`34e2fa8`](https://github.com/OpenG2P/registry-platform/commit/34e2fa840ab0196fc69ed64c59ba631618ca1dec))
+- build: fastapi-common 1.4.0 for iam-core 1.5.0 ([`d4b2073`](https://github.com/OpenG2P/registry-platform/commit/d4b2073d6cf18b2ba5bbb0c2d7dbc592dc9197f2))
+- build: iam-core 1.5.0 in the service images ([`facd99e`](https://github.com/OpenG2P/registry-platform/commit/facd99e5fdd03647fa6ffbe6c9bbf6d487fd1069))
+- feat(partner-api): partner document endpoints and ingest document linking ([`6049c49`](https://github.com/OpenG2P/registry-platform/commit/6049c4911e956bea2c17fc0653d9453cb6d7bec2))
 
 <a id="v-1-2-4-rc-889"></a>
 
