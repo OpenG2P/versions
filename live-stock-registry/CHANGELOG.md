@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.33`](#v-0-0-0-develop-33) | 2026-12-29 <span class="time">10:27</span> | develop |  |
 | [`0.0.0-develop.32`](#v-0-0-0-develop-32) | 2026-12-19 <span class="time">02:52</span> | develop |  |
 | [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-12-17 <span class="time">10:05</span> | develop |  |
 | [`0.0.0-develop.30`](#v-0-0-0-develop-30) | 2026-12-17 <span class="time">01:28</span> | develop |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.10`](#v-0-0-0-develop-10) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.9`](#v-0-0-0-develop-9) | 2026-11-30 | develop |  |
 | [`0.0.0-develop.8`](#v-0-0-0-develop-8) | 2026-11-30 | develop |  |
-| [`0.0.0-develop.7`](#v-0-0-0-develop-7) | 2026-11-29 | develop |  |
 
 # Releases
 
@@ -145,6 +145,19 @@ First release: the livestock-department registry of animals and their events (va
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample animals read from the pack's samples/animals.json (shared with the Farmer Registry's sample herds) instead of being derived in the loader; animal codes test runs in checks ([`5747ca8`](https://github.com/OpenG2P/live-stock-registry/commit/5747ca802fd268e231e9e8b4c8f94c01f6e62853))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-33"></a>
+
+## live-stock-registry — develop 0.0.0-develop.33 (2026-12-29 <span class="time">10:27 UTC</span>)
+
+_commit `0a97644` · changes since 0.0.0-develop.32_
+<!-- build:0.0.0-develop.33 revision:0a97644dfb7f6af25cde43d15d4147fe86f0b413 ts:1798539709 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.33](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.33.tgz)
+
+### Changes
+
+- [G2P-6072](https://openg2p.atlassian.net/browse/G2P-6072) [G2P-6073](https://openg2p.atlassian.net/browse/G2P-6073) Bumped up RP to 1.3.3-rc.935 (images and chart); livestock events: an animal already sold can be sold again only by its new registered owner; no event on or after the day the animal died, earlier ones still accepted with a warning; no event before its birth ([`0a97644`](https://github.com/OpenG2P/live-stock-registry/commit/0a97644dfb7f6af25cde43d15d4147fe86f0b413))
 
 <a id="v-0-0-0-develop-32"></a>
 
@@ -426,19 +439,6 @@ _commit `a1448ed` · changes since 0.0.0-develop.7_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.862 ("Pull submissions from ODK Central" in the form, for registries with activity registers) ([`a1448ed`](https://github.com/OpenG2P/live-stock-registry/commit/a1448edca8229d409bb04758216cd4e9378b8344))
-
-<a id="v-0-0-0-develop-7"></a>
-
-## live-stock-registry — develop 0.0.0-develop.7 (2026-11-29)
-
-_commit `f14da87` · changes since 0.0.0-develop.6_
-<!-- build:0.0.0-develop.7 revision:f14da876e4e5d62cac944a747e44dfdd03fbdaf5 ts:1795944520 -->
-
-**Chart:** [openg2p-livestock-registry 0.0.0-develop.7](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.7.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.861 (agent portal and beneficiary API images with the notification connector; staff UI without the unused npm package) ([`f14da87`](https://github.com/OpenG2P/live-stock-registry/commit/f14da876e4e5d62cac944a747e44dfdd03fbdaf5))
 
 ---
 
