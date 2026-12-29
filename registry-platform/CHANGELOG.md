@@ -7,6 +7,7 @@ _Published automatically._
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
 | [`1.2.4-rc.894`](#v-1-2-4-rc-894) | 2026-12-29 <span class="time">05:41</span> | release candidate |  |
+| [`1.3.3-rc.937`](#v-1-3-3-rc-937) | 2026-12-29 <span class="time">05:43</span> | release candidate |  |
 | [`1.3.3-rc.935`](#v-1-3-3-rc-935) | 2026-12-28 <span class="time">12:05</span> | release candidate |  |
 | [`1.3.3-rc.934`](#v-1-3-3-rc-934) | 2026-12-28 <span class="time">06:17</span> | release candidate |  |
 | [`0.0.0-develop.886`](#v-0-0-0-develop-886) | 2026-12-21 <span class="time">13:26</span> | develop |  |
@@ -1118,6 +1119,19 @@ same commit and *promoted* (retagged), not rebuilt. No code changed between them
 - [G2P-5153](https://openg2p.atlassian.net/browse/G2P-5153) Refactor IAM permission handling and authentication cookie management ([`8a6abe5`](https://github.com/OpenG2P/registry-platform/commit/8a6abe5de479bf2647f89b31fbfa62989114ef3e))
 
 # Release candidates
+
+<a id="v-1-3-3-rc-937"></a>
+
+## registry-platform 1.3.3-rc.937 — 2026-12-29 <span class="time">05:43 UTC</span>
+
+_commit `c272a87` · changes since 1.3.3-rc.935_
+<!-- build:1.3.3-rc.937 revision:c272a87b45f46e6ae5e286004164db628147ac8e ts:1798522585 -->
+
+**Chart:** [openg2p-registry 1.3.3-rc.937](https://openg2p.github.io/openg2p-helm/openg2p-registry-1.3.3-rc.937.tgz)
+
+### Changes
+
+- feat(partner-api): partner document endpoints and ingest document linking ([`0935c4c`](https://github.com/OpenG2P/registry-platform/commit/0935c4c281397357b379ccdf277a723b5b9166e6))
 
 <a id="v-1-3-3-rc-935"></a>
 
