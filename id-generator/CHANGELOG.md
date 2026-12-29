@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.54`](#v-0-0-0-develop-54) | 2026-12-29 <span class="time">10:27</span> | develop |  |
 | [`0.0.0-develop.53`](#v-0-0-0-develop-53) | 2026-12-28 <span class="time">02:12</span> | develop |  |
 | [`1.1.3`](#v-1-1-3) | 2026-12-18 <span class="time">11:19</span> | release |  |
 | [`1.1.3-rc.52`](#v-1-1-3-rc-52) | 2026-12-18 <span class="time">10:44</span> | release candidate |  |
@@ -175,6 +176,19 @@ _commit `6afff1c` · changes since 0.0.0-develop.47_
 _No new commits since 0.0.0-develop.47._
 
 # Develop builds
+
+<a id="v-0-0-0-develop-54"></a>
+
+## id-generator — develop 0.0.0-develop.54 (2026-12-29 <span class="time">10:27 UTC</span>)
+
+_commit `e32943e` · changes since 0.0.0-develop.53_
+<!-- build:0.0.0-develop.54 revision:e32943ed19dc1547be3e60c2bb051c7a6e9ee65d ts:1798539848 -->
+
+**Chart:** [openg2p-id-generator 0.0.0-develop.54](https://openg2p.github.io/openg2p-helm/openg2p-id-generator-0.0.0-develop.54.tgz)
+
+### Changes
+
+- [G2P-6087](https://openg2p.atlassian.net/browse/G2P-6087) Fix config overrides, restart on config change and test order ([`e32943e`](https://github.com/OpenG2P/id-generator/commit/e32943ed19dc1547be3e60c2bb051c7a6e9ee65d))
 
 <a id="v-0-0-0-develop-53"></a>
 
