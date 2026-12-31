@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.3.0-rc.313`](#v-1-3-0-rc-313) | 2026-12-31 <span class="time">09:27</span> | release candidate |  |
 | [`1.3.0-rc.252`](#v-1-3-0-rc-252) | 2026-12-31 <span class="time">06:42</span> | release candidate |  |
 | [`0.0.0-develop.252`](#v-0-0-0-develop-252) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.250`](#v-0-0-0-develop-250) | 2026-10-28 | develop |  |
@@ -270,6 +271,61 @@ _commit `ddfda05` · first release_
 - Initial commit ([`c2126d7`](https://github.com/OpenG2P/national-social-registry/commit/c2126d7e3adbd68af0bdbf579b67cb53cfd8ae49))
 
 # Release candidates
+
+<a id="v-1-3-0-rc-313"></a>
+
+## national-social-registry 1.3.0-rc.313 — 2026-12-31 <span class="time">09:27 UTC</span>
+
+_commit `93b245e` · changes since 1.3.0-rc.252_
+<!-- build:1.3.0-rc.313 revision:93b245eb5030a203fce5791b5aa2ba32a79a123a ts:1798709082 -->
+
+**Chart:** [openg2p-nsr 1.3.0-rc.313](https://openg2p.github.io/openg2p-helm/openg2p-nsr-1.3.0-rc.313.tgz)
+
+### Summary
+
+- **Major:** Upgrade to registry platform 1.3, introducing platform dashboards, S3 object store integration, and IAM without hooks; subsequent pinning to version 1.3.2.
+- Database improvements: Fixed ON CONFLICT clauses in SQL string literals, updated g2p_register_sections to use section_id as the ON CONFLICT key, and added ON CONFLICT DO UPDATE to configuration SQL files.
+- Feature enhancements: Integrated Housing & Services sections into household_housing_services_tab, improved gender filter display names, and switched static dropdowns to the Master Data API.
+- Testing and CI updates: Removed the NSR e2e sanity image in favor of smoke checks, established unit tests for various household rules, and set up automatic testing on every push.
+- Code quality improvements: Created a README for the NSR extension, removed placeholder passwords from connection strings, and rejected invalid dropdown codes at save time.
+- Miscellaneous fixes: Adjusted the gender filter from OTHERS to OTHER, ensured household members match declared sizes on form submission, and marked household heads appropriately in the bulk generator.
+
+### Changes
+
+- Chart for registry platform 1.3: platform dashboards Job, S3 object store, IAM without hooks ([`9099e5a`](https://github.com/OpenG2P/national-social-registry/commit/9099e5aa6c32c7f963002545ac3d43619923920d))
+- Drop the NSR e2e sanity image: registry platform 1.3 has smoke checks only ([`9f27c2a`](https://github.com/OpenG2P/national-social-registry/commit/9f27c2ab25908a75a3a15584a5339d878350b84c))
+- Pin registry platform 1.3.2 (was 1.2.3-rc.728) ([`36579ff`](https://github.com/OpenG2P/national-social-registry/commit/36579ff8189f66e3744c510a33ba2a052da2656d))
+- Pin registry platform to 1.2.3-rc.728 ([`2b26118`](https://github.com/OpenG2P/national-social-registry/commit/2b26118ac067494e57e0367ec366990ffad00593))
+- Fix ON CONFLICT clauses inserted inside SQL string literals ([`db81473`](https://github.com/OpenG2P/national-social-registry/commit/db81473c63df84fd5edf747d5954c5cf97c1181f))
+- NSR-14 Use section_id as the ON CONFLICT key for g2p_register_sections ([`2167061`](https://github.com/OpenG2P/national-social-registry/commit/2167061da53d87db7996ab425f1e51c54bb3fe9e))
+- NSR-39 Attach the Housing &amp; Services sections to household_housing_services_tab ([`57e26d0`](https://github.com/OpenG2P/national-social-registry/commit/57e26d08b7e0c2327f2fd53de1e0ed048add588c))
+- NSR-10 Show Master Data display names in the gender filter ([`7f981e0`](https://github.com/OpenG2P/national-social-registry/commit/7f981e0b9394a3f3141da95cba065c3f771ed2aa))
+- NSR-36 Write a useful README for the NSR extension ([`5a9ae3b`](https://github.com/OpenG2P/national-social-registry/commit/5a9ae3b9d11eb2a85caf76d53db7f5420e46f8e8))
+- NSR-35 Remove the placeholder password from the dashboards connection string ([`2b593d5`](https://github.com/OpenG2P/national-social-registry/commit/2b593d52e6855a697ec96467400e114527b28454))
+- NSR-22 Load the domain models first in the unit tests (conftest.py) ([`4bd1562`](https://github.com/OpenG2P/national-social-registry/commit/4bd1562970d8347f2c9ceebd2c92511b3f2fcdec))
+- NSR-26 Run the NSR extension unit tests on every push ([`06036ef`](https://github.com/OpenG2P/national-social-registry/commit/06036ef04de8d7dc0f69ec084237ddf75e440765))
+- NSR-25 Unit test: relationship-to-head and single-head rules ([`4f3c5a6`](https://github.com/OpenG2P/national-social-registry/commit/4f3c5a6a0cd981e82e761a936b9a07b37c2a36f5))
+- NSR-24 Unit test: the household-submit size check ([`cfdfc4e`](https://github.com/OpenG2P/national-social-registry/commit/cfdfc4efd27a8ec9a44d37e73e6419c1eb9e7bb0))
+- NSR-23 Unit test: household size counts are recalculated correctly ([`fc404b6`](https://github.com/OpenG2P/national-social-registry/commit/fc404b6adabcd062086d5baaedc68d476c5f3066))
+- NSR-22 Create the unit-test folder for the NSR extension ([`d720c6e`](https://github.com/OpenG2P/national-social-registry/commit/d720c6e99bec2cd26b200654af44ce1670f686b8))
+- NSR-21 Set husband_dead only when the household's husband dies ([`d5b8203`](https://github.com/OpenG2P/national-social-registry/commit/d5b8203a3a02f5e3335be87711cdaa7c6155108a))
+- NSR-20 Check household members match the declared household size on form submit ([`1e4ef19`](https://github.com/OpenG2P/national-social-registry/commit/1e4ef1981a3be9963374a5460db4b310d0ee2214))
+- NSR-19 Allow only one head per household ([`12e9553`](https://github.com/OpenG2P/national-social-registry/commit/12e95536e9151aedda10162b2eedfc6d5473ff5b))
+- Add ON CONFLICT DO UPDATE to configuration SQL files ([`c4a0c49`](https://github.com/OpenG2P/national-social-registry/commit/c4a0c4964db42c35ebb46f6004dd82d7a47d4905))
+- NSR-18 Require relationship_to_head for every household member except the head ([`7e53aa8`](https://github.com/OpenG2P/national-social-registry/commit/7e53aa8a9feba0a9699ac47181c8a90b75cc7e9f))
+- Remove local code lists and loadAttributes setting ([`866271e`](https://github.com/OpenG2P/national-social-registry/commit/866271e40ddee9cfb6ff8bdfe4cb97f35e6f8c95))
+- Fix gender filter OTHERS to OTHER ([`33a94e1`](https://github.com/OpenG2P/national-social-registry/commit/33a94e18f04c4c86d4acd7ef8f452f80ed201825))
+- NSR-17 Reject invalid dropdown codes at save time, not at approval ([`cfbf2e2`](https://github.com/OpenG2P/national-social-registry/commit/cfbf2e2cf3b55fc359386c3d5cc5b8a2dee15323))
+- Switch NSR static dropdowns to Master Data API ([`810eda0`](https://github.com/OpenG2P/national-social-registry/commit/810eda0fcd8136f3bc862c2a840c7489172d39eb))
+- NSR-16 Show a readable name for delete requests in the change-request list ([`f7e2f6b`](https://github.com/OpenG2P/national-social-registry/commit/f7e2f6b8a702b73cb536dc3e52d0781cc5eccfd5))
+- Add Helm fixes for iam-register and db-seed resources ([`ac313f4`](https://github.com/OpenG2P/national-social-registry/commit/ac313f41276c9c269148ae90691b33d9f2d026db))
+- NSR-15 Keep approved address_line_1/2 edits: add G2PAddressLinesSchema to household and individual schemas ([`f4033a9`](https://github.com/OpenG2P/national-social-registry/commit/f4033a90c417fc40bf9576dd960e80960df19f38))
+- NSR-11 Bulk generator reads code lists from Master Data API instead of g2p_attribute_values ([`863e55a`](https://github.com/OpenG2P/national-social-registry/commit/863e55aa9fe60a0a074635e0daa19fce76da0369))
+- NSR-07 Leave the head's relationship empty in the bulk generator; add is_head label ([`95988ee`](https://github.com/OpenG2P/national-social-registry/commit/95988ee5d7871e248a7a6dd857c0b32257c8fdc2))
+- Make iam-register job a regular resource for Rancher ([`f1dbbba`](https://github.com/OpenG2P/national-social-registry/commit/f1dbbba76f654864dcb73e4b04f42ab52a01753d))
+- Update celery-beat to process default celery queue ([`102fb7e`](https://github.com/OpenG2P/national-social-registry/commit/102fb7e5ed6649d7b79356b0b539bb232f6c80f6))
+- NSR-07 Mark household head with is_head and remove SELF from RelationshipToHeadEnum ([`5b225b7`](https://github.com/OpenG2P/national-social-registry/commit/5b225b7ffa6c8570e176ea0ef8675bd2136f31e9))
+- Pin registry platform to 1.2.2-rc.557 ([`b24b8e7`](https://github.com/OpenG2P/national-social-registry/commit/b24b8e720c54fdd5ce3312c1e95c79f03ed4342d))
 
 <a id="v-1-3-0-rc-252"></a>
 
