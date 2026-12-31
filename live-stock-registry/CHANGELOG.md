@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`0.0.0-develop.34`](#v-0-0-0-develop-34) | 2026-12-31 <span class="time">04:38</span> | develop |  |
 | [`0.0.0-develop.33`](#v-0-0-0-develop-33) | 2026-12-29 <span class="time">10:27</span> | develop |  |
 | [`0.0.0-develop.32`](#v-0-0-0-develop-32) | 2026-12-19 <span class="time">02:52</span> | develop |  |
 | [`0.0.0-develop.31`](#v-0-0-0-develop-31) | 2026-12-17 <span class="time">10:05</span> | develop |  |
@@ -28,7 +29,6 @@ _Published automatically._
 | [`0.0.0-develop.12`](#v-0-0-0-develop-12) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.10`](#v-0-0-0-develop-10) | 2026-12-08 | develop |  |
 | [`0.0.0-develop.9`](#v-0-0-0-develop-9) | 2026-11-30 | develop |  |
-| [`0.0.0-develop.8`](#v-0-0-0-develop-8) | 2026-11-30 | develop |  |
 
 # Releases
 
@@ -145,6 +145,19 @@ First release: the livestock-department registry of animals and their events (va
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Sample animals read from the pack's samples/animals.json (shared with the Farmer Registry's sample herds) instead of being derived in the loader; animal codes test runs in checks ([`5747ca8`](https://github.com/OpenG2P/live-stock-registry/commit/5747ca802fd268e231e9e8b4c8f94c01f6e62853))
 
 # Develop builds
+
+<a id="v-0-0-0-develop-34"></a>
+
+## live-stock-registry — develop 0.0.0-develop.34 (2026-12-31 <span class="time">04:38 UTC</span>)
+
+_commit `d15da4b` · changes since 0.0.0-develop.33_
+<!-- build:0.0.0-develop.34 revision:d15da4bdd82bfd0215632585e6a136fd66bd766a ts:1798613989 -->
+
+**Chart:** [openg2p-livestock-registry 0.0.0-develop.34](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.34.tgz)
+
+### Changes
+
+- [G2P-6072](https://openg2p.atlassian.net/browse/G2P-6072) Livestock events: the new registered owner can sell an animal again on the day they bought it; the limit of one sale per day is removed, as a second sale by anyone else is already refused ([`d15da4b`](https://github.com/OpenG2P/live-stock-registry/commit/d15da4bdd82bfd0215632585e6a136fd66bd766a))
 
 <a id="v-0-0-0-develop-33"></a>
 
@@ -426,19 +439,6 @@ _commit `1bea409` · changes since 0.0.0-develop.8_
 ### Changes
 
 - [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.863 (Registry Connector queues in the registry's own Redis); connector Redis DB setting removed ([`1bea409`](https://github.com/OpenG2P/live-stock-registry/commit/1bea409e715d67575c681aae370fd341b3e39b63))
-
-<a id="v-0-0-0-develop-8"></a>
-
-## live-stock-registry — develop 0.0.0-develop.8 (2026-11-30)
-
-_commit `a1448ed` · changes since 0.0.0-develop.7_
-<!-- build:0.0.0-develop.8 revision:a1448edca8229d409bb04758216cd4e9378b8344 ts:1796004417 -->
-
-**Chart:** [openg2p-livestock-registry 0.0.0-develop.8](https://openg2p.github.io/openg2p-helm/openg2p-livestock-registry-0.0.0-develop.8.tgz)
-
-### Changes
-
-- [G2P-5719](https://openg2p.atlassian.net/browse/G2P-5719) Registry platform develop.862 ("Pull submissions from ODK Central" in the form, for registries with activity registers) ([`a1448ed`](https://github.com/OpenG2P/live-stock-registry/commit/a1448edca8229d409bb04758216cd4e9378b8344))
 
 ---
 
