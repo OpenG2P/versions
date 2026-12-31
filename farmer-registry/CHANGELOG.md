@@ -6,6 +6,7 @@ _Published automatically._
 
 | Version | Published (UTC) | Type | Notes |
 | --- | --- | --- | --- |
+| [`1.2.2-rc.359`](#v-1-2-2-rc-359) | 2026-12-31 <span class="time">02:52</span> | release candidate |  |
 | [`0.0.0-develop.470`](#v-0-0-0-develop-470) | 2026-12-19 <span class="time">02:51</span> | develop |  |
 | [`0.0.0-develop.469`](#v-0-0-0-develop-469) | 2026-12-17 <span class="time">10:06</span> | develop |  |
 | [`0.0.0-develop.468`](#v-0-0-0-develop-468) | 2026-12-17 <span class="time">01:27</span> | develop |  |
@@ -622,6 +623,25 @@ _commit `7055a71` · first release_
 - Initial commit ([`6e3cf83`](https://github.com/OpenG2P/farmer-registry/commit/6e3cf838809c5522a8b0cda15b87f726683ec175))
 
 # Release candidates
+
+<a id="v-1-2-2-rc-359"></a>
+
+## farmer-registry 1.2.2-rc.359 — 2026-12-31 <span class="time">02:52 UTC</span>
+
+_commit `a971a9f` · changes since 1.2.2-rc.356_
+<!-- build:1.2.2-rc.359 revision:a971a9f30f28d1abe3aa745fb935bea66d47a41d ts:1798685307 -->
+
+**Chart:** [openg2p-farmer-registry 1.2.2-rc.359](https://openg2p.github.io/openg2p-helm/openg2p-farmer-registry-1.2.2-rc.359.tgz)
+
+### Summary
+
+- **Major:** Updated Dockerfiles and Helm chart to version 1.2.4-rc.894, introducing new configurations and optimizations.
+- Added support for S3 object store settings, enhancing storage options for the application.
+
+### Changes
+
+- add S3 object store settings ([`94cbea6`](https://github.com/OpenG2P/farmer-registry/commit/94cbea6c5c2894971346d6eda32305a12a585cd9))
+- Update Dockerfiles and Helm chart version to 1.2.4-rc.894 ([`af3b03c`](https://github.com/OpenG2P/farmer-registry/commit/af3b03c125b996bfd56f8fbf36c8d25c733674c8))
 
 <a id="v-1-2-2-rc-356"></a>
 
